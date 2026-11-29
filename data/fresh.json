@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T21:32:07.353Z",
+ "updated": "2026-11-29T21:52:12.452Z",
  "sources": [
   {
    "name": "NYU ITP / IMA opportunities",
@@ -59,7 +59,7 @@
    "name": "Remote OK",
    "url": "https://remoteok.com",
    "ok": true,
-   "count": 72
+   "count": 70
   },
   {
    "name": "SimplifyJobs new-grad list",
@@ -89,17 +89,17 @@
      "location": "London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA"
     }
    ],
-   "checked": "2026-11-28T21:01:13.775Z"
+   "checked": "2026-11-29T21:21:24.597Z"
   },
   "outreachy": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-11-28T21:01:14.195Z"
+   "checked": "2026-11-29T21:21:25.003Z"
   },
   "gsoc": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-11-28T21:01:14.351Z"
+   "checked": "2026-11-29T21:21:25.134Z"
   },
   "mlh-fellowship": {
    "open": true,
@@ -111,97 +111,103 @@
      "url": "https://fellowship.mlh.com/"
     }
    ],
-   "checked": "2026-11-28T21:01:14.690Z"
+   "checked": "2026-11-29T21:21:25.404Z"
   },
   "codepath-instructor": {
    "open": false,
    "reason": "no matching postings on their jobs board",
-   "checked": "2026-11-28T21:01:14.753Z"
+   "checked": "2026-11-29T21:21:25.451Z"
   },
   "venture-for-america": {
    "open": false,
    "reason": "page didn't load for our check (fetch failed)",
-   "checked": "2026-11-28T21:01:17.031Z"
+   "checked": "2026-11-29T21:21:27.493Z"
   },
   "techcongress": {
    "open": false,
    "reason": "page says it's closed",
-   "checked": "2026-11-28T21:01:17.491Z"
+   "checked": "2026-11-29T21:21:27.831Z"
   },
   "loc-junior-fellows": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-11-28T21:01:17.542Z"
+   "checked": "2026-11-29T21:21:27.854Z"
   },
   "smithsonian-internships": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-11-28T21:01:17.542Z"
+   "checked": "2026-11-29T21:21:27.855Z"
   },
   "fulbright": {
    "open": false,
    "reason": "page says it's closed",
-   "checked": "2026-11-28T21:01:17.801Z"
+   "checked": "2026-11-29T21:21:28.258Z"
   },
   "craft-research-fund": {
    "open": false,
    "reason": "page says it's closed",
-   "checked": "2026-11-28T21:01:17.938Z"
+   "checked": "2026-11-29T21:21:28.336Z"
   },
   "warhol-arts-writers": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-11-28T21:01:18.580Z"
+   "checked": "2026-11-29T21:21:29.094Z"
   },
   "pasold": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-11-28T21:01:18.580Z"
+   "checked": "2026-11-29T21:21:29.094Z"
   },
   "met-costume-institute": {
    "open": false,
    "reason": "page didn't load for our check (429)",
-   "checked": "2026-11-28T21:01:18.810Z"
+   "checked": "2026-11-29T21:21:29.139Z"
   },
   "arttable-fellowship": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-11-28T21:01:18.891Z"
+   "checked": "2026-11-29T21:21:29.185Z"
   },
   "processing-fellowship": {
    "open": false,
    "reason": "the open window's end date has passed",
-   "checked": "2026-11-28T21:01:19.150Z"
+   "checked": "2026-11-29T21:21:29.352Z"
   },
   "eyebeam-agency": {
    "open": false,
    "reason": "deadline has passed",
-   "checked": "2026-11-28T21:01:19.503Z"
+   "checked": "2026-11-29T21:21:29.451Z"
   },
   "solitude-web-residencies": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-11-28T21:01:19.503Z"
+   "checked": "2026-11-29T21:21:29.451Z"
   },
   "lacma-art-tech": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-11-28T21:01:19.696Z"
+   "checked": "2026-11-29T21:21:29.497Z"
   },
   "rhizome-microgrants": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-11-28T21:01:19.780Z"
+   "checked": "2026-11-29T21:21:29.558Z"
   },
   "creative-capital": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-11-28T21:01:19.970Z"
+   "checked": "2026-11-29T21:21:29.659Z"
   },
   "fashion-trust-us": {
-   "open": false,
-   "reason": "page no longer mentions this call",
-   "checked": "2026-11-28T21:01:20.503Z"
+   "open": true,
+   "reason": "open until 2026-12-01",
+   "listings": [
+    {
+     "title": "Fashion Trust U.S. Awards",
+     "url": "https://fashiontrustus.com/apply"
+    }
+   ],
+   "checked": "2026-11-29T21:21:30.057Z"
   },
   "outschool": {
    "open": true,
@@ -212,7 +218,7 @@
      "url": "https://teach.outschool.com/"
     }
    ],
-   "checked": "2026-11-28T21:01:20.785Z"
+   "checked": "2026-11-29T21:21:30.390Z"
   },
   "smithsonian-transcription": {
    "open": true,
@@ -223,7 +229,7 @@
      "url": "https://transcription.si.edu/"
     }
    ],
-   "checked": "2026-11-28T21:01:20.848Z"
+   "checked": "2026-11-29T21:21:30.468Z"
   },
   "loc-by-the-people": {
    "open": true,
@@ -234,7 +240,7 @@
      "url": "https://crowd.loc.gov/"
     }
    ],
-   "checked": "2026-11-28T21:01:20.908Z"
+   "checked": "2026-11-29T21:21:30.499Z"
   },
   "zooniverse": {
    "open": true,
@@ -245,7 +251,7 @@
      "url": "https://www.zooniverse.org/projects?discipline=arts"
     }
    ],
-   "checked": "2026-11-28T21:01:21.223Z"
+   "checked": "2026-11-29T21:21:30.981Z"
   }
  },
  "removed": {
@@ -253,21 +259,25 @@
    "no link to an actual application": 8,
    "news round-up, not a listing": 9,
    "charges an application / entry fee": 1,
-   "scam red flags": 2,
+   "scam red flags": 3,
    "no sign on the page that it's open": 7,
    "page blocks automated checks and has no future deadline we can confirm": 3,
    "deadline passed": 13,
    "application page is dead": 2,
    "application page says it's closed": 1,
    "job page says it's closed": 2,
-   "scam cross-check not finished yet": 49,
-   "called a scam on Reddit / Hacker News": 1
+   "scam cross-check not finished yet": 39
   },
   "flagged": [
    {
     "title": "ON::View Artist Residency",
     "org": "",
     "why": "charges an application / entry fee"
+   },
+   {
+    "title": "Data Engineer",
+    "org": "Branch",
+    "why": "scam red flags: MLM / commission-only"
    },
    {
     "title": "Product Manager - New Vertical (ex-founder or ex-private equity)",
@@ -280,6 +290,81 @@
     "why": "scam red flags: asks you to pay to start"
    },
    {
+    "title": "Product Manager, Consumer",
+    "org": "DeleteMe",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Manager Software Test Automation",
+    "org": "Veracyte",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Bioinformatics Scientist (Oncology Product Development)",
+    "org": "Natera",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Product Manager",
+    "org": "Solace",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Manager, Engineering - Product",
+    "org": "ClickUp",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Community Strategy Manager - Hawaii",
+    "org": "Unite Us",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "ML Ops Infrastructure Engineer",
+    "org": "Deepgram",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Support Engineering Manager - NAMER",
+    "org": "Ashby",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Mid-Market Solutions Engineering Manager",
+    "org": "Ashby",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Enterprise Solutions Engineering Manager",
+    "org": "Ashby",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Applied Data Scientist / Machine Learning Engineer (Decision Intelligence)",
+    "org": "WorkWave",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Algorithms Engineer",
+    "org": "QuinStreet",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Product Support Specialist - Americas",
+    "org": "Ashby",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Backend Engineer",
+    "org": "Dispatch",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Supervisor Field Services",
+    "org": "Verra Mobility",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
     "title": "GM, VPP & Standalone Storage",
     "org": "Palmetto Clean Technology",
     "why": "scam cross-check not finished yet (retried tomorrow)"
@@ -290,68 +375,13 @@
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Full Stack Engineer",
-    "org": "Scopely",
+    "title": "Appointment Setter",
+    "org": "Convertros",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Digital Web Research Analyst",
-    "org": "Veeam Software",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Growth Engineer",
-    "org": "Cresta",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "AI Solutions Engineer",
-    "org": "Ramp",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Machine Learning Engineer, Core Engineering",
-    "org": "Pinterest",
-    "why": "called a scam on Reddit / Hacker News (4 posts)"
-   },
-   {
-    "title": "Security Engineer, Infrastructure Security",
-    "org": "OpenAI",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Security Engineer, Agent Security",
-    "org": "OpenAI",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "ChatGPT Performance Engineer",
-    "org": "OpenAI",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Technical Threat Investigator, Threat Intel Engineering",
-    "org": "OpenAI",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Electrician Career Coach",
-    "org": "CourseCareers",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "HVAC Career Coach",
-    "org": "CourseCareers",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Sales Development Representative Career Coach",
-    "org": "CourseCareers",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Clinical Product Manager (PhD/PsyD)",
-    "org": "Lyra Health",
+    "title": "Logistics Analyst",
+    "org": "Vultr",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
@@ -387,16 +417,6 @@
    {
     "title": "Content Reviewer - United States",
     "org": "TELUS Digital",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Subject Matter Expert (SME) - Matter Intelligence",
-    "org": "Pear VC",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Manager, Sales Engineering",
-    "org": "Socket",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
@@ -448,25 +468,123 @@
     "title": "Analyst – Marketing Analytics",
     "org": "Marketbridge",
     "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Business Insights Assistant – Entry Level - Start Your Career",
-    "org": "AO Globe Life",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Clinical Informatics Analyst",
-    "org": "Circuit Clinical",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Data Science Extern",
-    "org": "BetterHelp",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
    }
   ]
  },
  "items": [
+  {
+   "id": "f-15ug10k",
+   "title": "Product Development Associate (US)",
+   "org": "YipitData",
+   "url": "https://jobicy.com/jobs/157738-product-development-associate-us",
+   "source": "Jobicy",
+   "sourceUrl": "https://jobicy.com",
+   "kind": "job",
+   "jobType": "Full-Time",
+   "fields": [
+    "tech",
+    "art",
+    "research"
+   ],
+   "pay": "paid",
+   "where": "remote",
+   "whereNote": "USA",
+   "payNote": "",
+   "deadline": null,
+   "date": "2026-11-29T03:30:21+00:00",
+   "blurb": "About Us: YipitData is the leading market research and analytics firm for the disruptive economy and most recently raised $475M from The Carlyle Group at a valuation of over $1B. Every day, our proprietary technology analyzes billions of…",
+   "fullText": "About Us:\nYipitData is the leading market research and analytics firm for the disruptive economy and most recently raised $475M from The Carlyle Group at a valuation of over $1B. Every day, our proprietary technology analyzes billions of alternative data points to uncover actionable insights across sectors like software, AI, cloud, e-commerce, ridesharing, and payments.\nOur data and research teams transform raw data into strategic intelligence, delivering accurate, timely, and deeply contextualized analysis that our customers—ranging from the world’s top investment funds to Fortune 500 companies—depend on to drive high-stakes decisions. From sourcing and licensing novel datasets to rigorous analysis and expert narrative framing, our teams ensure clients get not just data, but clarity and confidence.\nWe operate globally with offices in the US (NYC, Austin, Miami, Mountain View), APAC (Hong Kong, Shanghai, Beijing, Guangzhou, Singapore), and India. Our award-winning, people-centric culture—recognized by Inc. as a Best Workplace for three consecutive years—emphasizes transparency, ownership, and continuous mastery.\nWhat It’s Like to Work at YipitData:\nYipitData isn’t a place for coasting—it’s a launchpad for ambitious, impact-driven professionals.\nFrom day one, you’ll take the lead on meaningful work, accelerate your growth, and gain exposure that shapes careers.\nWhy Top Talent Chooses YipitData:\n• Ownership That Matters : You’ll lead high-impact projects with real business outcomes\n• Rapid Growth : We compress years of learning into months\n• Merit Over Titles : Trust and responsibility are earned through execution, not tenure\n• Velocity with Purpose: We move fast, support each other, and aim high—always with purpose and intention\nIf your ambition is matched by your work ethic—and you're hungry for a place where growth, impact, and ownership are the norm—YipitData might be the opportunity you’ve been waiting for.\nAbout The Role:\nWe're looking for a Product Development Associate to join our New Product Development (NPD) team. This role is ideal for someone who enjoys working with data, solving open-ended problems, and evaluating new datasets and product opportunities. As a Product Development Associate, you'll play a key role in assessing third-party datasets, supporting new product development efforts, and helping identify opportunities that create value for our clients and business. You'll work closely with engineering, partnerships, and business stakeholders to drive projects from idea through evaluation and recommendation.\nWhile a highly independent individual contributor role that offers significant autonomy, you will have access to all the support and collaboration needed to drive your work forward. You'll often be given a problem rather than a prescribed solution and will be expected to determine the best approach, analysis, and path forward. We expect East/West Coast/etc. work hours.\nAs Our Product Development Associate You Will:\n• Evaluate and build upon third-party datasets to assess quality, business value, and potential use cases.\n• Define key questions, success metrics, and analytical frameworks for open-ended projects.\n• Conduct quantitative analyses and translate findings into actionable recommendations.\n• Support the development and improvement of new products, datasets, and data-driven initiatives.\n• Work alongside other analysts to plan, develop, and execute complex projects.\n• Prioritize high-impact opportunities and drive progress with as much autonomy as possible.\n• Explore new use cases, methodologies, and applications for datasets and products.\n• Leverage AI tools, LLMs, and automation to improve research, analysis, and productivity.\n• Contribute to team knowledge, tooling, and operational efficiency.\n• Collaborate effectively across engineering, partnerships, product, and business teams.\nYou Are Likely To Succeed If you:\n• Have 2–4 years of experience in data analytics, data science, alternative data, or a related field.\n• Possess strong SQL and/or PySpark skills and are comfortable working with large datasets. Have experience with modern data platforms such as Databricks.\n• Can translate ambiguous business questions into structured analyses and insights.\n• Demonstrate strong judgment and use data to support recommendations and decision-making.\n• Are comfortable using AI tools and LLMs to improve efficiency while maintaining independent critical thinking.\n• Thrive in open-ended environments with high ownership and autonomy.\n• Communicate clearly and work effectively with technical and non-technical stakeholders or have experience partnering cross-functionally with engineering and business teams.\n• Are curious, experimental, and excited to uncover new opportunities.\nWhat We Offer:\nOur compensation package includes comprehensive benefits, perks, and a competitive salary:\n• We care about your personal life, and we mean it. We offer flexible work hours, flexible vacation, a generous 401K match, parental leave, team events, wellness budget, learning reimbursement, and more!\n• Your growth at YipitData is determined by the impact that you are making, not by tenure, unnecessary facetime, or office politics. Everyone at YipitData is empowered to learn, self-improve, and master their skills in an environment focused on ownership, respect, and trust. See more on our high-impact, high-opportunity work environment above!\n• The annual base compensation for this position is anticipated to be up to $135K . The final offer may be determined by a number of factors, including, but not limited to, the applicant's experience, knowledge, skills, abilities, as well as internal team benchmarks.\nThe total compensation package includes a mix of base, equity, and benefits.\nThis role may be performed fully remotely within the United States. Please note that our US headquarters are located in NYC. Income may be subject to New York State tax withholding.\nPlease note that for this position, we are not able to consider candidates who currently or in the future will require visa sponsorship.\nWe are committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, marital status, disability, gender, gender identity or expression, or veteran status. We are proud to be an equal opportunity employer.\nJob Applicant Privacy Notice",
+   "tags": [
+    "data",
+    "sql",
+    "data analysis",
+    "ai",
+    "product",
+    "privacy",
+    "craft",
+    "merchandising",
+    "research"
+   ],
+   "rep": "job",
+   "verifyNote": "posted 1 day(s) ago and still listed as active",
+   "checked": "2026-11-29T21:21:47.442Z",
+   "repNote": "no posts calling “YipitData” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-22)",
+   "firstSeen": "2026-11-29T21:52:12.452Z"
+  },
+  {
+   "id": "f-695lv4",
+   "title": "Cloud Support Engineer",
+   "org": "Canonical",
+   "url": "https://jobicy.com/jobs/151889-cloud-support-engineer-2",
+   "source": "Jobicy",
+   "sourceUrl": "https://jobicy.com",
+   "kind": "job",
+   "jobType": "Full-Time",
+   "fields": [
+    "tech"
+   ],
+   "pay": "paid",
+   "where": "remote",
+   "whereNote": "Anywhere",
+   "payNote": "",
+   "deadline": null,
+   "date": "2026-11-29T03:01:03+00:00",
+   "blurb": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data…",
+   "fullText": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1100+ colleagues in 75+ countries and very few office based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution.\nThe company is founder led, profitable and growing.\nWe are hiring a Cloud Support Engineer to build a career with Canonical and support the technical needs of customers leveraging Ubuntu and open source products. If you have an affinity for open source development and a passion for technology, then you will enjoy working with some of the best people in the industry at Canonical.\nWhile our engineers regularly solve deeply interesting, complex technical problems - from triaging cloud environments to root-cause analysis on unseen Linux kernel crashes - this is fundamentally a role rooted in human connection. You will act as a trusted peer and technical guide to external engineering teams, translating intricate open-source challenges into clear, empathetic solutions. We are rapidly expanding and looking for brilliant problem solvers who are just as passionate about building strong, collaborative relationships with customers as they are about the next generation of Canonical solutions.\nLocation: This is a globally remote role.\nThe role entails\n• Empathetic Engagement: Partner directly with customers across remote sessions, ticketing,, and live conversations to deeply understand and resolve their technical roadblocks.\n• Collaborative Problem Solving: Work hand-in-hand with internal engineering teams and regional peer groups to bridge the gap between complex code fixes and real-world customer satisfaction.\n• True Ownership: Manage your support cases with a strong sense of personal integrity, ensuring commitments are honored and customer expectations are communicated transparently and predictably.\n• Ubuntu Lifecycle Guidance: Develop a rich understanding of the Ubuntu development process, empowering you to give customers clear, human context regarding timelines for engineering fixes.\n• Knowledge Advocacy: Author and maintain accessible knowledge base articles, ensuring lessons learned are shared openly to elevate the entire open-source community.\n• Operational Reliability: Participate in a regular weekend working rotation to maintain seamless, high-touch continuity of care for our global partners.\nWhat are we looking for in you\n• Communication Excellence: Exceptional written and spoken English, with a natural ability to convey technical complexity clearly, warmly, and compellingly.\n• The Soft-Skill Edge: A genuine passion for helping people, paired with the emotional intelligence to navigate high-stakes technical situations with composure and empathy.\n• Academic Dedication: Exceptional academic track record from both high school and university.\n• Educational Background: An undergraduate degree in a technical subject or a compelling narrative about your alternative chosen path.\n• Driven Mindset: A proven track record of going above-and-beyond expectations to deliver meaningful, outstanding results for teams or customers.\n• Linux & Cloud Familiarity: Practical, hands-on experience supporting Linux systems, with an exposure to three or more of the following:\n• Virtualization & Cloud: Using KVM or OpenStack.\n• Containers: primarily Docker, LXD/LXC, or Kubernetes.\n• Storage Ecosystems: Block, object, and network storage technologies.\n• System Networking: Navigating bonding, firewalls, bridging, switching, or MTU tuning.\n• Analytical Curiosity: A strong troubleshooting mindset—the ability to look into stack traces or logs, identify OS/application-level bugs, and strategically guide the customer through next steps.\n• Development Fundamentals: Basic programming logic in any language to help parse code and collaborate effectively with Canonical Engineering teams.\nWhat we offer colleagues\nWe consider geographical location, experience, and performance in shaping compensation worldwide. We revisit compensation annually (and more often for graduates and associates) to ensure we recognise outstanding performance. In addition to base pay, we offer a performance-driven annual bonus or commission. We provide all team members with additional benefits, which reflect our values and ideals. We balance our programs to meet local needs and ensure fairness globally.\n• Distributed work environment with twice-yearly team sprints in person\n• Personal learning and development budget of USD 2,000 per year\n• Annual compensation review\n• Recognition rewards\n• Annual holiday leave\n• Maternity and paternity leave\n• Employee Assistance Programme\n• Opportunity to travel to new locations to meet colleagues\n• Priority Pass, and travel upgrades for long haul company events\nAbout Canonical\nCanonical is a pioneering tech firm at the forefront of the global move to open source. As the company that publishes Ubuntu, one of the most important open source projects and the platform for AI, IoT and the cloud, we are changing the world of software. We recruit on a global basis and set a very high standard for people joining the company. We expect excellence - in order to succeed, we need to be the best at what we do. Most colleagues at Canonical have worked from home since its inception in 2004.​ Working here is a step into the future, and will challenge you to think differently, work smarter, learn new skills, and raise your game.\nCanonical is an equal opportunity employer\nWe are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products. Whatever your identity, we will give your application fair consideration.\n#LI-remote",
+   "tags": [
+    "coding",
+    "data",
+    "open source",
+    "software engineering",
+    "ai",
+    "startup"
+   ],
+   "rep": "job",
+   "verifyNote": "posted 1 day(s) ago and still listed as active",
+   "checked": "2026-11-29T21:21:47.442Z",
+   "repNote": "no posts calling “Canonical” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-18)",
+   "firstSeen": "2026-11-29T21:52:12.452Z"
+  },
+  {
+   "id": "f-kl24fy",
+   "title": "Threat Intelligence Analyst, Crypto (Transnational Crime Organizations)",
+   "org": "TRM Labs",
+   "url": "https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-crypto-transnational-crime-organizations-trm-labs-1138233",
+   "source": "Remote OK",
+   "sourceUrl": "https://remoteok.com",
+   "kind": "job",
+   "jobType": "",
+   "fields": [
+    "tech",
+    "art",
+    "research"
+   ],
+   "pay": "paid",
+   "where": "remote",
+   "whereNote": "US Only",
+   "payNote": "$85,770–$168,333 / yr",
+   "deadline": null,
+   "date": "2026-11-28T00:00:44+00:00",
+   "blurb": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct…",
+   "fullText": "Build a Safer World.\nTRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure.\nAbout the role\nWe're looking for a Blockchain Intelligence Analyst to operate as a high-judgment, high-autonomy individual contributor specializing in transnational criminal organisations. You will use blockchain analytics, open-source and closed-source intelligence, and cryptocurrency attribution to trace the proceeds of drug trafficking, identify the networks that move them, and produce intelligence that helps TRM and its partners disrupt illicit drug activity.\nThis is not a people-management role. We're looking for an experienced analyst who can independently lead complex investigations, develop high-confidence assessments, uncover novel attribution, and raise the team's tradecraft through technical expertise and example. This role will require proactive work with law enforcement partners, often picking up a stalled investigation, finding what was missed, and linking it to other cases.\nYou should be equally comfortable tracing funds across blockchains, identifying laundering and cash-out infrastructure, correlating on-chain and off-chain signals, and turning fragmented data into clear, defensible intelligence that enables partners to make informed operational decisions.\nThe impact you will have\n• Produce finished intelligence on transnational criminal organisations, vendors, facilitators and laundering pathways, including actor profiles, lead packages and attribution assessments suitable for investigative, executive and partner audiences.\n• Lead complex end-to-end blockchain investigations from initial seed indicators, such as addresses, transactions, exchange exposure and infrastructure leads, through to full attribution.\n• Trace illicit proceeds across multiple blockchains, bridges, mixers, peel chains and nested services, identifying controllers, counterparties and cash-out points, including OTC desks, ATM networks and cash-to-crypto services.\n• Correlate on-chain activity with OSINT, closed-source intelligence and off-chain identity or infrastructure signals to build a complete picture of how transnational criminal organisations operate and move value.\n• Own investigative work-streams from discovery through validation and written production, drafting intelligence that is source-cited, auditable and operationally useful.\n• Build and maintain strong working relationships with law enforcement partners, so that our intelligence reflects real investigative tradecraft and gets used.\n• Help strengthen TRM's transnational criminal organisations coverage by contributing new attributions, refining investigative methodology and improving repeatable workflows.\n• Support briefings, partner engagements and capability-building sessions where tracing and attribution tradecraft must be explained clearly and credibly.\nWhat success looks like\n• You generate meaningful attribution and investigative leads in cases where the answers are not obvious and the financial trail is deliberately obscured.\n• You consistently produce finished intelligence that partners trust and use.\n• Your work helps TRM and its partners move faster on high-priority narcotics activity without sacrificing rigor, auditability or defensibility.\n• You improve team capability by mentoring peers, refining tradecraft and strengthening repeatable workflows.\nWhat we're looking for\n• Professional experience: 5+ years in blockchain intelligence, crypto investigations, financial-crime or narcotics investigations, threat intelligence, or a comparable senior analytical role.\n• Blockchain tracing expertise: deep hands-on experience tracing funds across multiple blockchains and through laundering or obfuscation techniques such as mixers, chain-hopping, bridges, peel chains and layered cash-out behavior.\n• Investigative tradecraft: demonstrated ability to independently run complex investigations and synthesize findings into clear written intelligence products, including assessments, lead packages, fund-flow analysis and attribution reporting.\n• Strong communication: especially the ability to turn technically complex findings into understandable, actionable intelligence for government and private-sector audiences.\n• Judgment and execution: sound judgment and curiosity, and the ability to operate in a fast-moving environment where outputs must still stand up to scrutiny.\n• AI fluency: experience using AI tools and large language models to accelerate research and augment analytical workflows, with the ability to critically evaluate AI-generated outputs for accuracy and relevance.\nPreferred qualifications\n• Experience in government, national security, law enforcement, or a mature private-sector investigations or threat intelligence program.\n• Familiarity with darknet markets, drug-trafficking networks, OTC and ATM laundering\n• Familiarity with OSINT and with combining blockchain activity with off-chain signals and adversary behavior.\n• Comfort with modern investigative tooling, including AI and structured data environments such as TRM, Maltego, Palantir or similar platforms.\nAbout the Team\n• The team operates within TRMâs Blockchain Intelligence organization, alongside threat intelligence analysts, on-chain investigators, and law enforcement partners\n• Blockchain Intelligence Analysts are the operational core, converting on-chain tracing and off-chain intelligence into attribution and actionable leads on transnational criminal organizations\n• Distributed team with an async-first approach via Slack and Notion, plus structured syncs for alignment\n• High autonomy, high standards, low bureaucracy. Youâll work directly with analysts, engineers, and customers who depend on your output\nÂ\nTeam Operating Rhythms\n• Weekly team syncs to align on priorities and review active casework\n• Regular async updates via Slack on active investigations, attribution work, and leads in flight\n• Primary time zone overlap: Working hours should overlap with both UK and US business hours\n• All output documented in Notion and TRMâs investigative tools\n• Surge availability expected when partners need a fast turnaround\nÂ\nJoin Our Mission\nWe seek people whose work matters, who build with speed and rigor, and who take pride in protecting others through their craft. If youâre excited by TRMâs mission but donât check every box, apply anyway.\nÂ\nBuild to protect civilization. Letâs do it together.\nApplication Instructions\nIf youâre interested in joining TRM, we encourage you to apply directly. Every application is reviewed by our Talent team.\nBefore applying, review the job description carefully and highlight the experience and impact that best demonstrate the required qualifications. Please also provide thoughtful and accurate answers to the application questions, as these will be used to evaluate your skills and qualifications for the role.\nIf you send your resume directly to someone at TRM, we canât guarantee it will reach the appropriate hiring team. Applying directly is the best way to ensure your application will be considered.\nInterviewing with TRM\nOur process is designed to understand how you think, solve problems, and deliver impact, while allowing you to evaluate TRM. Most interview processes include a case study, an AI skills assessment, and a Leadership Principles interview.\n• Recruiter Intro: Qualifications, motivations, and alignment with the role.\n• Hiring Manager: Deep dive into your relevant experience, skills, and impact.\n• First Round: 1â2 interviews focused on the skills most critical to the role.\n• Final Round: Hands-on case study. This is usually a panel-style session where we go deeper into your craft, problem-solving, and alignment with",
+   "tags": [
+    "policy",
+    "data",
+    "privacy",
+    "craft",
+    "mentoring",
+    "research",
+    "software engineering",
+    "coding",
+    "ai",
+    "open source"
+   ],
+   "rep": "job",
+   "verifyNote": "posted 2 day(s) ago and still listed as active",
+   "checked": "2026-11-29T21:21:47.442Z",
+   "repNote": "no posts calling “TRM Labs” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-26)",
+   "firstSeen": "2026-11-29T21:52:12.452Z"
+  },
   {
    "id": "f-10tl0q0",
    "title": "Developer Advocate",
@@ -500,87 +618,8 @@
     "research"
    ],
    "rep": "job",
-   "verifyNote": "posted 0 day(s) ago and still listed as active",
-   "checked": "2026-11-28T21:01:36.491Z",
-   "repNote": "no posts calling “Elevenlabs” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-13)",
-   "firstSeen": "2026-11-28T21:32:07.353Z"
-  },
-  {
-   "id": "f-tcbp1k",
-   "title": "Threat Intelligence Analyst, Crypto (Transnational Crime Organizations)",
-   "org": "TRM Labs",
-   "url": "https://jobicy.com/jobs/164605-threat-intelligence-analyst-crypto-transnational-crime-organizations",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "job",
-   "jobType": "Full-Time",
-   "fields": [
-    "tech",
-    "art",
-    "research"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "EMEA,  USA",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-11-28T04:08:16+00:00",
-   "blurb": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct…",
-   "fullText": "Build a Safer World.\nTRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure.\nAbout the role\nWe're looking for a Blockchain Intelligence Analyst to operate as a high-judgment, high-autonomy individual contributor specializing in transnational criminal organisations. You will use blockchain analytics, open-source and closed-source intelligence, and cryptocurrency attribution to trace the proceeds of drug trafficking, identify the networks that move them, and produce intelligence that helps TRM and its partners disrupt illicit drug activity.\nThis is not a people-management role. We're looking for an experienced analyst who can independently lead complex investigations, develop high-confidence assessments, uncover novel attribution, and raise the team's tradecraft through technical expertise and example. This role will require proactive work with law enforcement partners, often picking up a stalled investigation, finding what was missed, and linking it to other cases.\nYou should be equally comfortable tracing funds across blockchains, identifying laundering and cash-out infrastructure, correlating on-chain and off-chain signals, and turning fragmented data into clear, defensible intelligence that enables partners to make informed operational decisions.\nThe impact you will have\n•\nProduce finished intelligence on transnational criminal organisations, vendors, facilitators and laundering pathways, including actor profiles, lead packages and attribution assessments suitable for investigative, executive and partner audiences.\n•\nLead complex end-to-end blockchain investigations from initial seed indicators, such as addresses, transactions, exchange exposure and infrastructure leads, through to full attribution.\n•\nTrace illicit proceeds across multiple blockchains, bridges, mixers, peel chains and nested services, identifying controllers, counterparties and cash-out points, including OTC desks, ATM networks and cash-to-crypto services.\n•\nCorrelate on-chain activity with OSINT, closed-source intelligence and off-chain identity or infrastructure signals to build a complete picture of how transnational criminal organisations operate and move value.\n•\nOwn investigative work-streams from discovery through validation and written production, drafting intelligence that is source-cited, auditable and operationally useful.\n•\nBuild and maintain strong working relationships with law enforcement partners, so that our intelligence reflects real investigative tradecraft and gets used.\n•\nHelp strengthen TRM's transnational criminal organisations coverage by contributing new attributions, refining investigative methodology and improving repeatable workflows.\n•\nSupport briefings, partner engagements and capability-building sessions where tracing and attribution tradecraft must be explained clearly and credibly.\nWhat success looks like\n•\nYou generate meaningful attribution and investigative leads in cases where the answers are not obvious and the financial trail is deliberately obscured.\n•\nYou consistently produce finished intelligence that partners trust and use.\n•\nYour work helps TRM and its partners move faster on high-priority narcotics activity without sacrificing rigor, auditability or defensibility.\n•\nYou improve team capability by mentoring peers, refining tradecraft and strengthening repeatable workflows.\nWhat we're looking for\n•\nProfessional experience: 5+ years in blockchain intelligence, crypto investigations, financial-crime or narcotics investigations, threat intelligence, or a comparable senior analytical role.\n•\nBlockchain tracing expertise: deep hands-on experience tracing funds across multiple blockchains and through laundering or obfuscation techniques such as mixers, chain-hopping, bridges, peel chains and layered cash-out behavior.\n•\nInvestigative tradecraft: demonstrated ability to independently run complex investigations and synthesize findings into clear written intelligence products, including assessments, lead packages, fund-flow analysis and attribution reporting.\n•\nStrong communication: especially the ability to turn technically complex findings into understandable, actionable intelligence for government and private-sector audiences.\n•\nJudgment and execution: sound judgment and curiosity, and the ability to operate in a fast-moving environment where outputs must still stand up to scrutiny.\n•\nAI fluency: experience using AI tools and large language models to accelerate research and augment analytical workflows, with the ability to critically evaluate AI-generated outputs for accuracy and relevance.\nPreferred qualifications\n•\nExperience in government, national security, law enforcement, or a mature private-sector investigations or threat intelligence program.\n•\nFamiliarity with darknet markets, drug-trafficking networks, OTC and ATM laundering\n•\nFamiliarity with OSINT and with combining blockchain activity with off-chain signals and adversary behavior.\n•\nComfort with modern investigative tooling, including AI and structured data environments such as TRM, Maltego, Palantir or similar platforms.\nAbout the Team\n•\nThe team operates within TRM’s Blockchain Intelligence organization, alongside threat intelligence analysts, on-chain investigators, and law enforcement partners\n•\nBlockchain Intelligence Analysts are the operational core, converting on-chain tracing and off-chain intelligence into attribution and actionable leads on transnational criminal organizations\n•\nDistributed team with an async-first approach via Slack and Notion, plus structured syncs for alignment\n•\nHigh autonomy, high standards, low bureaucracy. You’ll work directly with analysts, engineers, and customers who depend on your output\nTeam Operating Rhythms\n•\nWeekly team syncs to align on priorities and review active casework\n•\nRegular async updates via Slack on active investigations, attribution work, and leads in flight\n•\nPrimary time zone overlap: Working hours should overlap with both UK and US business hours\n•\nAll output documented in Notion and TRM’s investigative tools\n•\nSurge availability expected when partners need a fast turnaround\nJoin Our Mission\nWe seek people whose work matters, who build with speed and rigor, and who take pride in protecting others through their craft. If you’re excited by TRM’s mission but don’t check every box, apply anyway.\nBuild to protect civilization. Let’s do it together.\nApplication Instructions\nIf you’re interested in joining TRM, we encourage you to apply directly. Every application is reviewed by our Talent team.\nBefore applying, review the job description carefully and highlight the experience and impact that best demonstrate the required qualifications. Please also provide thoughtful and accurate answers to the application questions, as these will be used to evaluate your skills and qualifications for the role.\nIf you send your resume directly to someone at TRM, we can’t guarantee it will reach the appropriate hiring team. Applying directly is the best way to ensure your application will be considered.\nInterviewing with TRM\nOur process is designed to understand how you think, solve problems, and deliver impact, while allowing you to evaluate TRM. Most interview processes include a case study, an AI skills assessment, and a Leadership Principles interview.\n•\nRecruiter Intro: Qualifications, motivations, and alignment with the role.\n•\nHiring Manager: Deep dive into your relevant experience, skills, and impact.\n•\nFirst Round: 1–2 interviews focused on the skills most critical to the role.\n•\nFinal Round: Hands-on case study. This is usually a panel-style session where we go deeper into your craft, problem-solving, and alignment with TRM.\n•\nReferences: Former",
-   "tags": [
-    "policy",
-    "privacy",
-    "data",
-    "craft",
-    "mentoring",
-    "research",
-    "ai",
-    "open source",
-    "qualitative",
-    "history"
-   ],
-   "rep": "job",
    "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-11-28T21:01:36.491Z",
-   "repNote": "no posts calling “TRM Labs” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-26)",
-   "firstSeen": "2026-11-28T21:32:07.353Z"
-  },
-  {
-   "id": "f-175xdpc",
-   "title": "Full-Stack Engineer (Frontend Leaning) - Studio",
-   "org": "Elevenlabs",
-   "url": "https://jobicy.com/jobs/157529-full-stack-engineer-frontend-leaning-studio",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "job",
-   "jobType": "Full-Time",
-   "fields": [
-    "tech",
-    "art",
-    "research"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Bulgaria,  Poland,  UK,  USA",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-11-28T03:25:38+00:00",
-   "blurb": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of…",
-   "fullText": "About ElevenLabs\nElevenLabs is an AI research and product company transforming how we interact with technology.\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always.\nWe have expanded from voice into three main platforms:\n•\nElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale.\n•\nElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages.\n•\nElevenAPI gives developers access to our leading AI audio foundational models.\nEverything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you.\nHow we work\n•\nHigh-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy.\n•\nImpact not job titles: We don’t have job titles. Instead, it’s about the impact you have. No task is above or beneath you.\n•\nAI first: We use AI to move faster with higher-quality results. We do this across the whole company—from engineering to growth to operations.\n•\nExcellence everywhere: Everything we do should match the quality of our AI models.\n•\nGlobal team: We prioritize your talent, not your location.\nWhat we offer\n•\nInnovative culture: You’ll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of what’s possible.\n•\nGrowth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities.\n•\nLearning & development : ElevenLabs proactively supports professional development through an annual discretionary stipend.\n•\nSocial travel : We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose.\n•\nAnnual company offsite: Each year, we bring the entire team together in a new location - past offsites have included Croatia and Italy.\n•\nCo-working : If you’re not located near one of our main hubs, we offer a monthly co-working stipend.\nAbout the role\nYou’ll build the tools that make Studio a video editor people want to live in. These include transitions, color grading and elements libraries all built on top of our in-house engine. You’ll also build presets, so a user can get the effect they want without tweaking 20 individual controls.\nThe work mixes greenfield features with polish on the existing editor. An example of the polish is letting editors coming from Premiere Pro or Final Cut Pro rebind their keyboard shortcuts in one step. You’ll write proposals, get fast feedback, and own features through launch, including the marketing moment.\nYou’re a product-minded, frontend-leaning full-stack engineer. Deep backend skills aren’t required.\nRequirements\n•\nStrong frontend engineer who has built complex, interactive UIs.\n•\nEnough full-stack ability to work across the stack, but deep backend expertise isn’t needed.\n•\nEvidence of product responsibility: side projects, open source, or product-facing work.\n•\nThrives in a fast-moving, startup-style environment, and takes ownership with minimal hand-holding.\nWe are an equal opportunity employer and do not discriminate on the basis of race, religion, national origin, gender, sexual orientation, age, veteran status, disability or other legally protected statuses.",
-   "tags": [
-    "web development",
-    "video",
-    "software engineering",
-    "ai",
-    "open source",
-    "product",
-    "startup",
-    "social media",
-    "research"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-11-28T21:01:36.491Z",
+   "checked": "2026-11-29T21:21:47.442Z",
    "repNote": "no posts calling “Elevenlabs” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-13)",
    "firstSeen": "2026-11-28T21:32:07.353Z"
   },
@@ -613,7 +652,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-28T21:01:50.285Z",
+   "checked": "2026-11-29T21:21:59.045Z",
    "repNote": "no posts calling “xAI” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-17)",
    "firstSeen": "2026-11-28T21:32:07.353Z"
   },
@@ -644,7 +683,7 @@
    ],
    "rep": "call",
    "verifyNote": "application page is live; open until 2027-01-24",
-   "checked": "2026-11-28T21:01:27.407Z",
+   "checked": "2026-11-29T21:21:37.125Z",
    "repNote": "no posts calling “lincolncenter” a scam on Reddit (r/Scams, r/artbusiness) or Hacker News (checked 2026-11-26)",
    "firstSeen": "2026-11-26T22:57:08.717Z"
   },
@@ -671,7 +710,7 @@
    "tags": [],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-28T21:01:44.272Z",
+   "checked": "2026-11-29T21:21:54.019Z",
    "repNote": "no posts calling “Utilidata” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-25)",
    "firstSeen": "2026-11-25T23:08:18.621Z"
   },
@@ -700,7 +739,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-28T21:01:39.676Z",
+   "checked": "2026-11-29T21:21:48.868Z",
    "repNote": "no posts calling “Multi Media” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-25)",
    "firstSeen": "2026-11-25T23:08:18.621Z"
   },
@@ -729,7 +768,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-28T21:01:48.481Z",
+   "checked": "2026-11-29T21:21:57.259Z",
    "repNote": "no posts calling “USAble Life” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-11-24T23:36:02.641Z"
   },
@@ -759,7 +798,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-28T21:01:46.875Z",
+   "checked": "2026-11-29T21:21:56.472Z",
    "repNote": "no posts calling “Milliman” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-11-24T01:31:04.009Z"
   },
@@ -789,7 +828,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-28T21:01:45.555Z",
+   "checked": "2026-11-29T21:21:55.960Z",
    "repNote": "no posts calling “neurohire.ai” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-11-24T01:31:04.009Z"
   },
@@ -816,7 +855,7 @@
    "tags": [],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-28T21:01:45.468Z",
+   "checked": "2026-11-29T21:21:55.815Z",
    "repNote": "no posts calling “neurohire.ai” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-11-24T01:31:04.009Z"
   },
@@ -847,69 +886,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-28T21:01:38.904Z",
-   "repNote": "no posts calling “neurohire.ai” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
-   "firstSeen": "2026-11-24T01:31:04.009Z"
-  },
-  {
-   "id": "f-1cshgqd",
-   "title": "Business Data Analyst",
-   "org": "neurohire.ai",
-   "url": "https://apply.workable.com/neurohire-dot-a-i/j/DE75CD20B8/apply",
-   "source": "SimplifyJobs new-grad list",
-   "sourceUrl": "https://github.com/SimplifyJobs/New-Grad-Positions",
-   "kind": "job",
-   "jobType": "",
-   "fields": [
-    "tech"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Remote in USA",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-10-29T22:47:17.000Z",
-   "blurb": "AI/ML/Data role for new",
-   "fullText": "AI/ML/Data role for new grads.",
-   "tags": [
-    "data",
-    "ai",
-    "machine learning"
-   ],
-   "rep": "job",
-   "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-28T21:01:38.295Z",
-   "repNote": "no posts calling “neurohire.ai” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
-   "firstSeen": "2026-11-24T01:31:04.009Z"
-  },
-  {
-   "id": "f-36ffn8",
-   "title": "Business Data Analyst",
-   "org": "neurohire.ai",
-   "url": "https://apply.workable.com/neurohire-dot-a-i/j/516C3CF516/apply",
-   "source": "SimplifyJobs new-grad list",
-   "sourceUrl": "https://github.com/SimplifyJobs/New-Grad-Positions",
-   "kind": "job",
-   "jobType": "",
-   "fields": [
-    "tech"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Remote in USA",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-10-29T22:47:16.000Z",
-   "blurb": "AI/ML/Data role for new",
-   "fullText": "AI/ML/Data role for new grads.",
-   "tags": [
-    "data",
-    "ai",
-    "machine learning"
-   ],
-   "rep": "job",
-   "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-28T21:01:38.195Z",
+   "checked": "2026-11-29T21:21:47.759Z",
    "repNote": "no posts calling “neurohire.ai” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-11-24T01:31:04.009Z"
   },
@@ -938,7 +915,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-28T21:01:48.722Z",
+   "checked": "2026-11-29T21:21:57.381Z",
    "repNote": "no posts calling “Affirm” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-16)",
    "firstSeen": "2026-11-21T20:40:28.498Z"
   },
@@ -971,7 +948,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-28T21:01:43.813Z",
+   "checked": "2026-11-29T21:21:53.318Z",
    "repNote": "no posts calling “Welo Global” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-21)",
    "firstSeen": "2026-11-21T20:40:28.498Z"
   },
@@ -1008,8 +985,8 @@
     "research"
    ],
    "rep": "job",
-   "verifyNote": "posted 15 day(s) ago and still listed as active",
-   "checked": "2026-11-28T21:01:36.491Z",
+   "verifyNote": "posted 16 day(s) ago and still listed as active",
+   "checked": "2026-11-29T21:21:47.442Z",
    "repNote": "no posts calling “Metics Media” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1038,7 +1015,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-28T21:01:41.705Z",
+   "checked": "2026-11-29T21:21:51.603Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1067,7 +1044,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-28T21:01:41.861Z",
+   "checked": "2026-11-29T21:21:51.742Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1096,7 +1073,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-28T21:01:41.172Z",
+   "checked": "2026-11-29T21:21:50.901Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1125,7 +1102,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-28T21:01:41.369Z",
+   "checked": "2026-11-29T21:21:51.168Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1154,7 +1131,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-28T21:01:41.510Z",
+   "checked": "2026-11-29T21:21:51.312Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1181,7 +1158,7 @@
    "tags": [],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-28T21:01:41.280Z",
+   "checked": "2026-11-29T21:21:51.037Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1210,7 +1187,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-28T21:01:41.605Z",
+   "checked": "2026-11-29T21:21:51.456Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1239,7 +1216,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-28T21:01:40.130Z",
+   "checked": "2026-11-29T21:21:49.702Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1268,7 +1245,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-28T21:01:40.436Z",
+   "checked": "2026-11-29T21:21:50.108Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1297,7 +1274,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-28T21:01:40.530Z",
+   "checked": "2026-11-29T21:21:50.241Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1326,7 +1303,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-28T21:01:40.238Z",
+   "checked": "2026-11-29T21:21:49.833Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1355,7 +1332,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-28T21:01:40.339Z",
+   "checked": "2026-11-29T21:21:49.971Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1384,7 +1361,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-28T21:01:42.201Z",
+   "checked": "2026-11-29T21:21:52.128Z",
    "repNote": "no posts calling “Affirm” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-16)",
    "firstSeen": "2026-11-16T23:27:04.692Z"
   },
@@ -1415,7 +1392,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-28T21:01:40.956Z",
+   "checked": "2026-11-29T21:21:50.759Z",
    "repNote": "no posts calling “Upstart” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-15)",
    "firstSeen": "2026-11-15T19:56:14.709Z"
   },
@@ -1444,7 +1421,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-28T21:01:42.812Z",
+   "checked": "2026-11-29T21:21:52.873Z",
    "repNote": "no posts calling “H2O.ai” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-14)",
    "firstSeen": "2026-11-14T19:16:44.979Z"
   },
@@ -1473,7 +1450,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-28T21:01:42.923Z",
+   "checked": "2026-11-29T21:21:53.017Z",
    "repNote": "no posts calling “H2O.ai” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-14)",
    "firstSeen": "2026-11-14T19:16:44.979Z"
   },
@@ -1502,7 +1479,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-28T21:01:43.029Z",
+   "checked": "2026-11-29T21:21:53.165Z",
    "repNote": "no posts calling “H2O.ai” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-14)",
    "firstSeen": "2026-11-14T19:16:44.979Z"
   },
@@ -1535,7 +1512,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-28T21:01:42.075Z",
+   "checked": "2026-11-29T21:21:51.998Z",
    "repNote": "no posts calling “Pragmatike” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-14)",
    "firstSeen": "2026-11-14T19:16:44.979Z"
   },
@@ -1567,8 +1544,8 @@
     "merchandising"
    ],
    "rep": "job",
-   "verifyNote": "posted 17 day(s) ago and still listed as active",
-   "checked": "2026-11-28T21:01:36.491Z",
+   "verifyNote": "posted 19 day(s) ago and still listed as active",
+   "checked": "2026-11-29T21:21:47.442Z",
    "repNote": "no posts calling “ShyftOff” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-13)",
    "firstSeen": "2026-11-13T21:02:23.518Z"
   },
@@ -1598,8 +1575,8 @@
     "fashion"
    ],
    "rep": "job",
-   "verifyNote": "posted 24 day(s) ago and still listed as active",
-   "checked": "2026-11-28T21:01:36.491Z",
+   "verifyNote": "posted 25 day(s) ago and still listed as active",
+   "checked": "2026-11-29T21:21:47.442Z",
    "repNote": "no posts calling “IAPWE” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-07)",
    "firstSeen": "2026-11-07T18:36:52.748Z"
   },
@@ -1638,8 +1615,8 @@
     "design"
    ],
    "rep": "job",
-   "verifyNote": "posted 17 day(s) ago and still listed as active",
-   "checked": "2026-11-28T21:01:36.491Z",
+   "verifyNote": "posted 18 day(s) ago and still listed as active",
+   "checked": "2026-11-29T21:21:47.442Z",
    "repNote": "no posts calling “Coalition Technologies” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-04)",
    "firstSeen": "2026-11-04T20:59:11.015Z"
   },
@@ -1679,8 +1656,8 @@
     "fashion"
    ],
    "rep": "job",
-   "verifyNote": "posted 26 day(s) ago and still listed as active",
-   "checked": "2026-11-28T21:01:36.491Z",
+   "verifyNote": "posted 27 day(s) ago and still listed as active",
+   "checked": "2026-11-29T21:21:47.442Z",
    "repNote": "no posts calling “Coalition Technologies” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-04)",
    "firstSeen": "2026-11-04T20:59:11.015Z"
   }
@@ -1843,6 +1820,9 @@
   "f-10tl0q0": "2026-11-28T21:32:07.353Z",
   "f-tcbp1k": "2026-11-28T21:32:07.353Z",
   "f-175xdpc": "2026-11-28T21:32:07.353Z",
-  "f-1rgg9fb": "2026-11-28T21:32:07.353Z"
+  "f-1rgg9fb": "2026-11-28T21:32:07.353Z",
+  "f-15ug10k": "2026-11-29T21:52:12.452Z",
+  "f-kl24fy": "2026-11-29T21:52:12.452Z",
+  "f-695lv4": "2026-11-29T21:52:12.452Z"
  }
 }
