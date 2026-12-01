@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:52:12.452Z",
+ "updated": "2026-12-01T04:28:13.504Z",
  "sources": [
   {
    "name": "NYU ITP / IMA opportunities",
@@ -35,7 +35,7 @@
    "name": "Fashionista",
    "url": "https://fashionista.com/",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "name": "ProFellow",
@@ -47,7 +47,7 @@
    "name": "Remotive",
    "url": "https://remotive.com",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "name": "Jobicy",
@@ -59,13 +59,13 @@
    "name": "Remote OK",
    "url": "https://remoteok.com",
    "ok": true,
-   "count": 70
+   "count": 69
   },
   {
    "name": "SimplifyJobs new-grad list",
    "url": "https://github.com/SimplifyJobs/New-Grad-Positions",
    "ok": true,
-   "count": 105
+   "count": 97
   }
  ],
  "programs": {
@@ -89,17 +89,17 @@
      "location": "London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA"
     }
    ],
-   "checked": "2026-11-29T21:21:24.597Z"
+   "checked": "2026-12-01T03:56:54.278Z"
   },
   "outreachy": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-11-29T21:21:25.003Z"
+   "checked": "2026-12-01T03:56:54.625Z"
   },
   "gsoc": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-11-29T21:21:25.134Z"
+   "checked": "2026-12-01T03:56:54.722Z"
   },
   "mlh-fellowship": {
    "open": true,
@@ -111,92 +111,92 @@
      "url": "https://fellowship.mlh.com/"
     }
    ],
-   "checked": "2026-11-29T21:21:25.404Z"
+   "checked": "2026-12-01T03:56:54.968Z"
   },
   "codepath-instructor": {
    "open": false,
    "reason": "no matching postings on their jobs board",
-   "checked": "2026-11-29T21:21:25.451Z"
+   "checked": "2026-12-01T03:56:55.000Z"
   },
   "venture-for-america": {
    "open": false,
    "reason": "page didn't load for our check (fetch failed)",
-   "checked": "2026-11-29T21:21:27.493Z"
+   "checked": "2026-12-01T03:56:57.251Z"
   },
   "techcongress": {
    "open": false,
    "reason": "page says it's closed",
-   "checked": "2026-11-29T21:21:27.831Z"
+   "checked": "2026-12-01T03:56:57.436Z"
   },
   "loc-junior-fellows": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-11-29T21:21:27.854Z"
+   "checked": "2026-12-01T03:56:57.481Z"
   },
   "smithsonian-internships": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-11-29T21:21:27.855Z"
+   "checked": "2026-12-01T03:56:57.481Z"
   },
   "fulbright": {
    "open": false,
    "reason": "page says it's closed",
-   "checked": "2026-11-29T21:21:28.258Z"
+   "checked": "2026-12-01T03:56:57.849Z"
   },
   "craft-research-fund": {
    "open": false,
    "reason": "page says it's closed",
-   "checked": "2026-11-29T21:21:28.336Z"
+   "checked": "2026-12-01T03:56:57.927Z"
   },
   "warhol-arts-writers": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-11-29T21:21:29.094Z"
+   "checked": "2026-12-01T03:56:58.447Z"
   },
   "pasold": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-11-29T21:21:29.094Z"
+   "checked": "2026-12-01T03:56:58.447Z"
   },
   "met-costume-institute": {
    "open": false,
    "reason": "page didn't load for our check (429)",
-   "checked": "2026-11-29T21:21:29.139Z"
+   "checked": "2026-12-01T03:56:58.500Z"
   },
   "arttable-fellowship": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-11-29T21:21:29.185Z"
+   "checked": "2026-12-01T03:56:58.749Z"
   },
   "processing-fellowship": {
    "open": false,
    "reason": "the open window's end date has passed",
-   "checked": "2026-11-29T21:21:29.352Z"
+   "checked": "2026-12-01T03:56:58.904Z"
   },
   "eyebeam-agency": {
    "open": false,
    "reason": "deadline has passed",
-   "checked": "2026-11-29T21:21:29.451Z"
+   "checked": "2026-12-01T03:56:59.142Z"
   },
   "solitude-web-residencies": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-11-29T21:21:29.451Z"
+   "checked": "2026-12-01T03:56:59.142Z"
   },
   "lacma-art-tech": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-11-29T21:21:29.497Z"
+   "checked": "2026-12-01T03:56:59.388Z"
   },
   "rhizome-microgrants": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-11-29T21:21:29.558Z"
+   "checked": "2026-12-01T03:56:59.617Z"
   },
   "creative-capital": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-11-29T21:21:29.659Z"
+   "checked": "2026-12-01T03:56:59.703Z"
   },
   "fashion-trust-us": {
    "open": true,
@@ -207,7 +207,7 @@
      "url": "https://fashiontrustus.com/apply"
     }
    ],
-   "checked": "2026-11-29T21:21:30.057Z"
+   "checked": "2026-12-01T03:56:59.829Z"
   },
   "outschool": {
    "open": true,
@@ -218,7 +218,7 @@
      "url": "https://teach.outschool.com/"
     }
    ],
-   "checked": "2026-11-29T21:21:30.390Z"
+   "checked": "2026-12-01T03:57:00.064Z"
   },
   "smithsonian-transcription": {
    "open": true,
@@ -229,7 +229,7 @@
      "url": "https://transcription.si.edu/"
     }
    ],
-   "checked": "2026-11-29T21:21:30.468Z"
+   "checked": "2026-12-01T03:57:00.132Z"
   },
   "loc-by-the-people": {
    "open": true,
@@ -240,7 +240,7 @@
      "url": "https://crowd.loc.gov/"
     }
    ],
-   "checked": "2026-11-29T21:21:30.499Z"
+   "checked": "2026-12-01T03:57:00.179Z"
   },
   "zooniverse": {
    "open": true,
@@ -251,22 +251,21 @@
      "url": "https://www.zooniverse.org/projects?discipline=arts"
     }
    ],
-   "checked": "2026-11-29T21:21:30.981Z"
+   "checked": "2026-12-01T03:57:00.407Z"
   }
  },
  "removed": {
   "counts": {
-   "no link to an actual application": 8,
-   "news round-up, not a listing": 9,
+   "no link to an actual application": 16,
+   "news round-up, not a listing": 14,
    "charges an application / entry fee": 1,
    "scam red flags": 3,
-   "no sign on the page that it's open": 7,
+   "no sign on the page that it's open": 6,
    "page blocks automated checks and has no future deadline we can confirm": 3,
-   "deadline passed": 13,
+   "deadline passed": 14,
    "application page is dead": 2,
-   "application page says it's closed": 1,
-   "job page says it's closed": 2,
-   "scam cross-check not finished yet": 39
+   "scam cross-check not finished yet": 37,
+   "called a scam on Reddit / Hacker News": 1
   },
   "flagged": [
    {
@@ -275,14 +274,14 @@
     "why": "charges an application / entry fee"
    },
    {
-    "title": "Data Engineer",
-    "org": "Branch",
-    "why": "scam red flags: MLM / commission-only"
+    "title": "Architectural Design Coordinator - EV Construction",
+    "org": "Turner & Townsend",
+    "why": "scam red flags: asks you to pay to start"
    },
    {
-    "title": "Product Manager - New Vertical (ex-founder or ex-private equity)",
-    "org": "Kovo",
-    "why": "scam red flags: unusual payment method"
+    "title": "Cost Manager / Quantity Surveyor - Data Center Construction",
+    "org": "Turner & Townsend",
+    "why": "scam red flags: asks you to pay to start"
    },
    {
     "title": "Developer Advocate - Network APIs",
@@ -290,88 +289,83 @@
     "why": "scam red flags: asks you to pay to start"
    },
    {
-    "title": "Product Manager, Consumer",
-    "org": "DeleteMe",
+    "title": "Forward Deployed Strategist",
+    "org": "Nearform",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Manager Software Test Automation",
-    "org": "Veracyte",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Bioinformatics Scientist (Oncology Product Development)",
-    "org": "Natera",
+    "title": "Account Executive (K12 Education) - Alabama & Texas",
+    "org": "MagicSchool AI",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
     "title": "Product Manager",
-    "org": "Solace",
+    "org": "Instructure",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Manager, Engineering - Product",
-    "org": "ClickUp",
+    "title": "Builder, Instructure Foundry",
+    "org": "Instructure",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Community Strategy Manager - Hawaii",
-    "org": "Unite Us",
+    "title": "Customer Success Engineer, Advisory",
+    "org": "Fieldguide",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "ML Ops Infrastructure Engineer",
-    "org": "Deepgram",
+    "title": "WebApp Offensive Security Software Engineer",
+    "org": "Horizon3.ai",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Support Engineering Manager - NAMER",
-    "org": "Ashby",
+    "title": "Commercial Sales Engineer",
+    "org": "Horizon3.ai",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Mid-Market Solutions Engineering Manager",
-    "org": "Ashby",
+    "title": "Technical Oversight - Closing and Funding",
+    "org": "Pylon",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Enterprise Solutions Engineering Manager",
-    "org": "Ashby",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Applied Data Scientist / Machine Learning Engineer (Decision Intelligence)",
-    "org": "WorkWave",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Algorithms Engineer",
-    "org": "QuinStreet",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Product Support Specialist - Americas",
-    "org": "Ashby",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Backend Engineer",
-    "org": "Dispatch",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Supervisor Field Services",
-    "org": "Verra Mobility",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "GM, VPP & Standalone Storage",
+    "title": "Manager, Service Operations",
     "org": "Palmetto Clean Technology",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Founding Product Manager - freeflow",
-    "org": "Pear VC",
+    "title": "Technical Solution Analyst (TSA)",
+    "org": "GridUnity",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Dental Field Trainer - Seattle",
+    "org": "Dandy",
+    "why": "called a scam on Reddit / Hacker News (2 posts)"
+   },
+   {
+    "title": "Technical Enablement Manager",
+    "org": "Socket",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Sales Specialist - Data & AI Security - SF Bay",
+    "org": "Veeam Software",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "GPU Solutions Engineer",
+    "org": "Vultr",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "GTM Engineer",
+    "org": "Vultr",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Sales Specialist - Data & AI Security",
+    "org": "Veeam Software",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
@@ -382,11 +376,6 @@
    {
     "title": "Logistics Analyst",
     "org": "Vultr",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Content Engineer, Developer Documentation",
-    "org": "LiveKit",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
@@ -405,11 +394,6 @@
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "WordPress Theme & Plugin Developer",
-    "org": "Steward Web Development",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
     "title": "Content Reviewer - United States",
     "org": "TELUS Digital",
     "why": "scam cross-check not finished yet (retried tomorrow)"
@@ -417,6 +401,26 @@
    {
     "title": "Content Reviewer - United States",
     "org": "TELUS Digital",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Product Operations & Support Associate",
+    "org": "Latent",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "FP&A Analyst",
+    "org": "CAI",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "AI Engineer",
+    "org": "Eide Bailly",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Deep Learning Software Engineer New Grad - Inference and Model Optimization",
+    "org": "NVIDIA",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
@@ -427,16 +431,6 @@
    {
     "title": "Data Engineer",
     "org": "Bluesight",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "AI Data Contributor",
-    "org": "Weekday AI",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Data Analyst - Dashboard Developer",
-    "org": "Guidehouse",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
@@ -468,22 +462,26 @@
     "title": "Analyst – Marketing Analytics",
     "org": "Marketbridge",
     "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Business Insights Assistant – Entry Level - Start Your Career",
+    "org": "AO Globe Life",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
    }
   ]
  },
  "items": [
   {
-   "id": "f-15ug10k",
-   "title": "Product Development Associate (US)",
-   "org": "YipitData",
-   "url": "https://jobicy.com/jobs/157738-product-development-associate-us",
+   "id": "f-84ngj8",
+   "title": "Solutions Engineer, Cyber Security",
+   "org": "DeleteMe",
+   "url": "https://jobicy.com/jobs/165011-solutions-engineer-cyber-security-2",
    "source": "Jobicy",
    "sourceUrl": "https://jobicy.com",
    "kind": "job",
    "jobType": "Full-Time",
    "fields": [
     "tech",
-    "art",
     "research"
    ],
    "pay": "paid",
@@ -491,59 +489,116 @@
    "whereNote": "USA",
    "payNote": "",
    "deadline": null,
-   "date": "2026-11-29T03:30:21+00:00",
-   "blurb": "About Us: YipitData is the leading market research and analytics firm for the disruptive economy and most recently raised $475M from The Carlyle Group at a valuation of over $1B. Every day, our proprietary technology analyzes billions of…",
-   "fullText": "About Us:\nYipitData is the leading market research and analytics firm for the disruptive economy and most recently raised $475M from The Carlyle Group at a valuation of over $1B. Every day, our proprietary technology analyzes billions of alternative data points to uncover actionable insights across sectors like software, AI, cloud, e-commerce, ridesharing, and payments.\nOur data and research teams transform raw data into strategic intelligence, delivering accurate, timely, and deeply contextualized analysis that our customers—ranging from the world’s top investment funds to Fortune 500 companies—depend on to drive high-stakes decisions. From sourcing and licensing novel datasets to rigorous analysis and expert narrative framing, our teams ensure clients get not just data, but clarity and confidence.\nWe operate globally with offices in the US (NYC, Austin, Miami, Mountain View), APAC (Hong Kong, Shanghai, Beijing, Guangzhou, Singapore), and India. Our award-winning, people-centric culture—recognized by Inc. as a Best Workplace for three consecutive years—emphasizes transparency, ownership, and continuous mastery.\nWhat It’s Like to Work at YipitData:\nYipitData isn’t a place for coasting—it’s a launchpad for ambitious, impact-driven professionals.\nFrom day one, you’ll take the lead on meaningful work, accelerate your growth, and gain exposure that shapes careers.\nWhy Top Talent Chooses YipitData:\n• Ownership That Matters : You’ll lead high-impact projects with real business outcomes\n• Rapid Growth : We compress years of learning into months\n• Merit Over Titles : Trust and responsibility are earned through execution, not tenure\n• Velocity with Purpose: We move fast, support each other, and aim high—always with purpose and intention\nIf your ambition is matched by your work ethic—and you're hungry for a place where growth, impact, and ownership are the norm—YipitData might be the opportunity you’ve been waiting for.\nAbout The Role:\nWe're looking for a Product Development Associate to join our New Product Development (NPD) team. This role is ideal for someone who enjoys working with data, solving open-ended problems, and evaluating new datasets and product opportunities. As a Product Development Associate, you'll play a key role in assessing third-party datasets, supporting new product development efforts, and helping identify opportunities that create value for our clients and business. You'll work closely with engineering, partnerships, and business stakeholders to drive projects from idea through evaluation and recommendation.\nWhile a highly independent individual contributor role that offers significant autonomy, you will have access to all the support and collaboration needed to drive your work forward. You'll often be given a problem rather than a prescribed solution and will be expected to determine the best approach, analysis, and path forward. We expect East/West Coast/etc. work hours.\nAs Our Product Development Associate You Will:\n• Evaluate and build upon third-party datasets to assess quality, business value, and potential use cases.\n• Define key questions, success metrics, and analytical frameworks for open-ended projects.\n• Conduct quantitative analyses and translate findings into actionable recommendations.\n• Support the development and improvement of new products, datasets, and data-driven initiatives.\n• Work alongside other analysts to plan, develop, and execute complex projects.\n• Prioritize high-impact opportunities and drive progress with as much autonomy as possible.\n• Explore new use cases, methodologies, and applications for datasets and products.\n• Leverage AI tools, LLMs, and automation to improve research, analysis, and productivity.\n• Contribute to team knowledge, tooling, and operational efficiency.\n• Collaborate effectively across engineering, partnerships, product, and business teams.\nYou Are Likely To Succeed If you:\n• Have 2–4 years of experience in data analytics, data science, alternative data, or a related field.\n• Possess strong SQL and/or PySpark skills and are comfortable working with large datasets. Have experience with modern data platforms such as Databricks.\n• Can translate ambiguous business questions into structured analyses and insights.\n• Demonstrate strong judgment and use data to support recommendations and decision-making.\n• Are comfortable using AI tools and LLMs to improve efficiency while maintaining independent critical thinking.\n• Thrive in open-ended environments with high ownership and autonomy.\n• Communicate clearly and work effectively with technical and non-technical stakeholders or have experience partnering cross-functionally with engineering and business teams.\n• Are curious, experimental, and excited to uncover new opportunities.\nWhat We Offer:\nOur compensation package includes comprehensive benefits, perks, and a competitive salary:\n• We care about your personal life, and we mean it. We offer flexible work hours, flexible vacation, a generous 401K match, parental leave, team events, wellness budget, learning reimbursement, and more!\n• Your growth at YipitData is determined by the impact that you are making, not by tenure, unnecessary facetime, or office politics. Everyone at YipitData is empowered to learn, self-improve, and master their skills in an environment focused on ownership, respect, and trust. See more on our high-impact, high-opportunity work environment above!\n• The annual base compensation for this position is anticipated to be up to $135K . The final offer may be determined by a number of factors, including, but not limited to, the applicant's experience, knowledge, skills, abilities, as well as internal team benchmarks.\nThe total compensation package includes a mix of base, equity, and benefits.\nThis role may be performed fully remotely within the United States. Please note that our US headquarters are located in NYC. Income may be subject to New York State tax withholding.\nPlease note that for this position, we are not able to consider candidates who currently or in the future will require visa sponsorship.\nWe are committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, marital status, disability, gender, gender identity or expression, or veteran status. We are proud to be an equal opportunity employer.\nJob Applicant Privacy Notice",
+   "date": "2026-11-30T14:47:11+00:00",
+   "blurb": "About DeleteMe : DeleteMe is the leader in proactive privacy protection. We help security teams reduce their human attack surface by continuously monitoring and removing exposed personal data (PII) from the open web — the very data threat…",
+   "fullText": "About DeleteMe :\nDeleteMe is the leader in proactive privacy protection. We help security teams reduce their human attack surface by continuously monitoring and removing exposed personal data (PII) from the open web — the very data threat actors use to launch social engineering, phishing, Gen-AI deepfake, doxxing campaigns, physical threats, and identity fraud.\nOperating as a fast-growing, global SaaS company, DeleteMe serves both consumers and enterprises. DeleteMe has completed over 100 million opt-out removals, helping customers reduce risks associated with identity theft, spam, doxxing, and other cybersecurity threats. We deliver detailed privacy reports, continuous monitoring, and expert support to ensure ongoing protection.\nDeleteMe acts as a scalable, managed defense layer for your most vulnerable attack vector: your people. That’s why 30% of the Fortune 100 , top tech firms, major banks, federal agencies, and U.S. states rely on DeleteMe to protect their workforce.\nDeleteMe is led by a passionate and experienced team and driven by a powerful mission to empower consumers with privacy.\nJob Summary:\nWe are looking for a skilled and customer-focused Solutions Engineer – Cybersecurity to join our team. In this role, you will act as a technical expert and trusted advisor to our Account Executives (AEs), supporting cybersecurity conversations across all territories. You’ll engage directly with prospects and customers to explain the value and technical capabilities of DeleteMe’s solutions, helping to tailor demonstrations, answer security-related questions, and remove technical blockers from the sales process.\nJob Responsibilities:\n-Partner with AEs across regions to support technical pre-sales conversations and product demos\n-Deliver compelling presentations and product walkthroughs tailored to security-conscious buyers and stakeholders\n-Serve as a subject matter expert on DeleteMe’s cybersecurity value proposition, privacy posture, and technical differentiators\n-Translate complex technical concepts into clear business value for prospects and customers\n-Collaborate with Product, Engineering, and Customer Success to stay current on platform capabilities, roadmap, and security updates\n-Assist in responding to RFPs, RFIs, and security questionnaires\n-Support proof-of-concept and trial deployments with technical guidance and solutioning\n-Help refine technical sales content, FAQs, objection handling, and demo materials based on field learnings\nJob Requirements:\n-Minimum of 3+ years of experience in a Sales Engineer, Solutions Engineer, or similar pre-sales technical role\n-Strong understanding of cybersecurity principles, threat landscapes, and enterprise security requirements\n-Experience working in a SaaS, B2B sales environment with complex sales cycles\n-Excellent presentation skills with the ability to tailor communication to technical and non-technical audiences\n-Proven ability to collaborate across Sales, Product, and Engineering teams\n-Familiarity with privacy, data protection, or identity-related technologies is a plus\n-Experience with tools like Salesforce, demo platforms, and documentation systems\n-This role requires domestic and international travel. All standard travel expenses will be covered in accordance with the company's travel reimbursement policy.\nWhat we offer:\n• Comprehensive health benefits - Medical, Vision, Dental\n• 401k matching\n• 20 days paid time off\n• 15 sick days\n• 12 company-paid holidays\n• Childcare expense reimbursement\n• Fitness and cell phone reimbursement\n• Birthday time off\nBenefits and eligibility may vary based on role, employment status, and other factors.\nCompensation\nAdditional Information",
    "tags": [
+    "privacy",
     "data",
-    "sql",
-    "data analysis",
     "ai",
     "product",
-    "privacy",
-    "craft",
-    "merchandising",
-    "research"
+    "policy"
    ],
    "rep": "job",
    "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-11-29T21:21:47.442Z",
-   "repNote": "no posts calling “YipitData” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-22)",
-   "firstSeen": "2026-11-29T21:52:12.452Z"
+   "checked": "2026-12-01T03:57:16.979Z",
+   "repNote": "no posts calling “DeleteMe” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
+   "firstSeen": "2026-12-01T04:28:13.504Z"
   },
   {
-   "id": "f-695lv4",
-   "title": "Cloud Support Engineer",
-   "org": "Canonical",
-   "url": "https://jobicy.com/jobs/151889-cloud-support-engineer-2",
+   "id": "f-a303lu",
+   "title": "AI Trainers Network - Chinese (Simplified)",
+   "org": "Welo Global",
+   "url": "https://jobicy.com/jobs/158018-ai-trainers-network-chinese-simplified",
    "source": "Jobicy",
    "sourceUrl": "https://jobicy.com",
-   "kind": "job",
-   "jobType": "Full-Time",
+   "kind": "contract",
+   "jobType": "Contract",
    "fields": [
     "tech"
    ],
    "pay": "paid",
    "where": "remote",
-   "whereNote": "Anywhere",
+   "whereNote": "Canada,  China,  Malaysia,  USA",
    "payNote": "",
    "deadline": null,
-   "date": "2026-11-29T03:01:03+00:00",
-   "blurb": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data…",
-   "fullText": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1100+ colleagues in 75+ countries and very few office based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution.\nThe company is founder led, profitable and growing.\nWe are hiring a Cloud Support Engineer to build a career with Canonical and support the technical needs of customers leveraging Ubuntu and open source products. If you have an affinity for open source development and a passion for technology, then you will enjoy working with some of the best people in the industry at Canonical.\nWhile our engineers regularly solve deeply interesting, complex technical problems - from triaging cloud environments to root-cause analysis on unseen Linux kernel crashes - this is fundamentally a role rooted in human connection. You will act as a trusted peer and technical guide to external engineering teams, translating intricate open-source challenges into clear, empathetic solutions. We are rapidly expanding and looking for brilliant problem solvers who are just as passionate about building strong, collaborative relationships with customers as they are about the next generation of Canonical solutions.\nLocation: This is a globally remote role.\nThe role entails\n• Empathetic Engagement: Partner directly with customers across remote sessions, ticketing,, and live conversations to deeply understand and resolve their technical roadblocks.\n• Collaborative Problem Solving: Work hand-in-hand with internal engineering teams and regional peer groups to bridge the gap between complex code fixes and real-world customer satisfaction.\n• True Ownership: Manage your support cases with a strong sense of personal integrity, ensuring commitments are honored and customer expectations are communicated transparently and predictably.\n• Ubuntu Lifecycle Guidance: Develop a rich understanding of the Ubuntu development process, empowering you to give customers clear, human context regarding timelines for engineering fixes.\n• Knowledge Advocacy: Author and maintain accessible knowledge base articles, ensuring lessons learned are shared openly to elevate the entire open-source community.\n• Operational Reliability: Participate in a regular weekend working rotation to maintain seamless, high-touch continuity of care for our global partners.\nWhat are we looking for in you\n• Communication Excellence: Exceptional written and spoken English, with a natural ability to convey technical complexity clearly, warmly, and compellingly.\n• The Soft-Skill Edge: A genuine passion for helping people, paired with the emotional intelligence to navigate high-stakes technical situations with composure and empathy.\n• Academic Dedication: Exceptional academic track record from both high school and university.\n• Educational Background: An undergraduate degree in a technical subject or a compelling narrative about your alternative chosen path.\n• Driven Mindset: A proven track record of going above-and-beyond expectations to deliver meaningful, outstanding results for teams or customers.\n• Linux & Cloud Familiarity: Practical, hands-on experience supporting Linux systems, with an exposure to three or more of the following:\n• Virtualization & Cloud: Using KVM or OpenStack.\n• Containers: primarily Docker, LXD/LXC, or Kubernetes.\n• Storage Ecosystems: Block, object, and network storage technologies.\n• System Networking: Navigating bonding, firewalls, bridging, switching, or MTU tuning.\n• Analytical Curiosity: A strong troubleshooting mindset—the ability to look into stack traces or logs, identify OS/application-level bugs, and strategically guide the customer through next steps.\n• Development Fundamentals: Basic programming logic in any language to help parse code and collaborate effectively with Canonical Engineering teams.\nWhat we offer colleagues\nWe consider geographical location, experience, and performance in shaping compensation worldwide. We revisit compensation annually (and more often for graduates and associates) to ensure we recognise outstanding performance. In addition to base pay, we offer a performance-driven annual bonus or commission. We provide all team members with additional benefits, which reflect our values and ideals. We balance our programs to meet local needs and ensure fairness globally.\n• Distributed work environment with twice-yearly team sprints in person\n• Personal learning and development budget of USD 2,000 per year\n• Annual compensation review\n• Recognition rewards\n• Annual holiday leave\n• Maternity and paternity leave\n• Employee Assistance Programme\n• Opportunity to travel to new locations to meet colleagues\n• Priority Pass, and travel upgrades for long haul company events\nAbout Canonical\nCanonical is a pioneering tech firm at the forefront of the global move to open source. As the company that publishes Ubuntu, one of the most important open source projects and the platform for AI, IoT and the cloud, we are changing the world of software. We recruit on a global basis and set a very high standard for people joining the company. We expect excellence - in order to succeed, we need to be the best at what we do. Most colleagues at Canonical have worked from home since its inception in 2004.​ Working here is a step into the future, and will challenge you to think differently, work smarter, learn new skills, and raise your game.\nCanonical is an equal opportunity employer\nWe are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products. Whatever your identity, we will give your application fair consideration.\n#LI-remote",
+   "date": "2026-11-30T03:36:24+00:00",
+   "blurb": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in…",
+   "fullText": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries.\nAt Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter AI through the power of human contribution, offering limitless opportunities for our global community to grow, contribute, and work on their terms.\n共塑AI未来——由你定义\n在Welo Data，我们通过高质量的语言数据推动以人为本的人工智能发展。作为Welo Data的一员，与全球客户合作，通过语言让技术变得更加包容。\n我们正在创建一个由语言学家、语言爱好者和关注文化多样性的人组成的全球社区。加入我们，您将有机会从事AI数据标注、评估和指令创建等工作——所有任务均可远程，时间灵活且有影响力。\n你需要具备的条件\n简体中文 为母语或接近母语水平\n居住在 中国、加拿大、美国或马来西亚\n英语熟练\n了解数字工具\n注重细节，充满好奇心\n加入我们的理由\n🚀 无限的你 – 随时随地工作，并拥有成长空间\n🤖 无限的AI – 为更智能、更包容的人工智能做出贡献\n🌎 成为我们的一员 – 加入一个全球支持性的社区\n📩 立即申请，回答几个简短问题即可加入我们的人才库。\n📬 如有疑问请发送邮件至 TalentRequests@welocalize.com ， 邮件主题请注明\"Application: Shape the Future of AI\"\nCompensation\nAdditional Information",
    "tags": [
-    "coding",
     "data",
-    "open source",
-    "software engineering",
-    "ai",
-    "startup"
+    "ai"
    ],
    "rep": "job",
    "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-11-29T21:21:47.442Z",
-   "repNote": "no posts calling “Canonical” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-18)",
-   "firstSeen": "2026-11-29T21:52:12.452Z"
+   "checked": "2026-12-01T03:57:16.979Z",
+   "repNote": "no posts calling “Welo Global” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-21)",
+   "firstSeen": "2026-12-01T04:28:13.504Z"
+  },
+  {
+   "id": "f-1viypxk",
+   "title": "AI Data Contributor",
+   "org": "Weekday AI",
+   "url": "https://apply.workable.com/weekday-1/j/FE232C4F67/apply",
+   "source": "SimplifyJobs new-grad list",
+   "sourceUrl": "https://github.com/SimplifyJobs/New-Grad-Positions",
+   "kind": "job",
+   "jobType": "",
+   "fields": [
+    "tech"
+   ],
+   "pay": "paid",
+   "where": "remote",
+   "whereNote": "Remote in USA · Remote in Canada",
+   "payNote": "",
+   "deadline": null,
+   "date": "2026-11-25T07:42:07.000Z",
+   "blurb": "AI/ML/Data role for new",
+   "fullText": "AI/ML/Data role for new grads.",
+   "tags": [
+    "data",
+    "ai",
+    "machine learning"
+   ],
+   "rep": "job",
+   "verifyNote": "listed as active and the posting page is live",
+   "checked": "2026-12-01T03:57:23.410Z",
+   "repNote": "no posts calling “Weekday AI” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
+   "firstSeen": "2026-12-01T04:28:13.504Z"
+  },
+  {
+   "id": "f-eizqa1",
+   "title": "WordPress Theme & Plugin Developer",
+   "org": "Steward Web Development",
+   "url": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179",
+   "source": "Remotive",
+   "sourceUrl": "https://remotive.com",
+   "kind": "contract",
+   "jobType": "contract",
+   "fields": [
+    "tech",
+    "art"
+   ],
+   "pay": "paid",
+   "where": "remote",
+   "whereNote": "Americas, LATAM, Canada, USA timezones",
+   "payNote": "$57K - $67K",
+   "deadline": null,
+   "date": "2026-11-24T10:31:32",
+   "blurb": "About the Role We're seeking a talented Fullstack WordPress Developer with strong expertise in custom theme and plugin development. You'll work on WordPress projects, including theme and plugin development, and potentially some Joomla…",
+   "fullText": "About the Role\nWe're seeking a talented Fullstack WordPress Developer with strong expertise in custom theme and plugin development. You'll work on WordPress projects, including theme and plugin development, and potentially some Joomla projects (with appropriate support, depending on your familiarity).\nThis is a contract role for full-time work over a 5 month contract.\nHowever, you'll work as if you were a full-time employee, participating in team meetings, communicating via Slack, and coordinating with other people on our team.\nKey Responsibilities\n• Build custom WordPress themes that closely match designs with meticulous attention to detail\n• Develop custom WordPress plugins with clean, well-structured code\n• Take ownership of WordPress projects from concept to completion\n• Refactor and update existing themes and templates\n• Address other occasional full-stack developer tasks as needed for non-WordPress systems and situations (e.g. newsletter development)\n• Provide limited support for clients who have issues or problems (secondary responsibility)\nWork Hours & Meetings\nYou must be available to participate in meetings between 8:00 AM – 12:00 PM Los Angeles time (UTC-8)\nYour work hours will be negotiable. However, this is a full-time position, and the condition of this contract work is that you only work on our projects and on a full-time basis. Preference will be given to candidates that can closely align with our US timezone schedule.\nYou have:\n• At least 4 years of experience building custom WordPress themes and plugins\n• Strong front-end development skills with an eye for detail\n• Deep understanding of code organization, patterns, and OOP\n• Strong English communication skills (written and verbal)\n• The ability to work independently and complete objectives without explicit direction\n• The ability to deliver polished work, self-review, and catch bugs before others do. This means that for any front-end development you do, it should be near pixel-perfect in alignment with the design you're working from.",
+   "tags": [
+    "web development",
+    "software engineering",
+    "coding",
+    "design",
+    "pattern making"
+   ],
+   "rep": "job",
+   "verifyNote": "posted 7 day(s) ago and still listed as active",
+   "checked": "2026-12-01T03:57:16.979Z",
+   "repNote": "no posts calling “Steward Web Development” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
+   "firstSeen": "2026-12-01T04:28:13.504Z"
   },
   {
    "id": "f-kl24fy",
@@ -580,81 +635,10 @@
     "open source"
    ],
    "rep": "job",
-   "verifyNote": "posted 2 day(s) ago and still listed as active",
-   "checked": "2026-11-29T21:21:47.442Z",
+   "verifyNote": "posted 3 day(s) ago and still listed as active",
+   "checked": "2026-12-01T03:57:16.979Z",
    "repNote": "no posts calling “TRM Labs” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-26)",
    "firstSeen": "2026-11-29T21:52:12.452Z"
-  },
-  {
-   "id": "f-10tl0q0",
-   "title": "Developer Advocate",
-   "org": "Elevenlabs",
-   "url": "https://jobicy.com/jobs/164670-developer-advocate-3",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "job",
-   "jobType": "Full-Time",
-   "fields": [
-    "tech",
-    "art",
-    "research"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Europe,  USA",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-11-28T14:40:44+00:00",
-   "blurb": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of…",
-   "fullText": "About ElevenLabs\nElevenLabs is an AI research and product company transforming how we interact with technology.\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always.\nWe have expanded from voice into three main platforms:\n•\nElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale.\n•\nElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages.\n•\nElevenAPI gives developers access to our leading AI audio foundational models.\nEverything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you.\nHow we work\n•\nHigh-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy.\n•\nImpact not job titles: We don’t have job titles. Instead, it’s about the impact you have. No task is above or beneath you.\n•\nAI first: We use AI to move faster with higher-quality results. We do this across the whole company—from engineering to growth to operations.\n•\nExcellence everywhere: Everything we do should match the quality of our AI models.\n•\nGlobal team: We prioritize your talent, not your location.\nWhat we offer\n•\nInnovative culture: You’ll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of what’s possible.\n•\nGrowth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities.\n•\nLearning & development : ElevenLabs proactively supports professional development through an annual discretionary stipend.\n•\nSocial travel : We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose.\n•\nAnnual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and Cancún\n•\nCo-working : If you’re not located near one of our main hubs, we offer a monthly co-working stipend.\nAbout the role\nWe’re hiring a Developer Advocate. In this role, you’ll play a core part in improving our developer experience, particularly our documentation and example projects. You’ll dive deep into where users are getting stuck and ship what they need to succeed.\nYou’ll also help drive acquisition of our technical, self-serve customers by creating and presenting engaging content online and in-person, especially at developer meetups and conferences across the globe.\nThis role is perfect for someone who can create compelling technical content and is energized by connecting with developers face-to-face.\nRequirements\n•\nYou love attending, organizing, and speaking at developer events.\n•\nYou're able to tailor messaging for different audiences and build strong networks with developers, startup accelerators, and VCs alike.\n•\nA strong full-stack engineering skillset with extensive experience working with AI tools.\n•\nThe ability to come up with great ideas for tutorials, build working demos, and create high-quality blog posts, videos and talks.\n•\nA passion for writing engaging technical content.\n•\nA product-minded approach to content: you understand metrics, speak to users, decide what to build/write based on needs, and double down on what works.\nLocation\nThis role is remote and can be executed globally. If you prefer, you can work from our offices in Bangalore, Dublin, London, New York, San Francisco, Tokyo, and Warsaw.\n#LI-Remote\nWe are an equal opportunity employer and do not discriminate on the basis of race, religion, national origin, gender, sexual orientation, age, veteran status, disability or other legally protected statuses.",
-   "tags": [
-    "software engineering",
-    "writing",
-    "web development",
-    "ai",
-    "product",
-    "startup",
-    "video",
-    "research"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-11-29T21:21:47.442Z",
-   "repNote": "no posts calling “Elevenlabs” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-13)",
-   "firstSeen": "2026-11-28T21:32:07.353Z"
-  },
-  {
-   "id": "f-1rgg9fb",
-   "title": "AI Tutor – Chinese",
-   "org": "xAI",
-   "url": "https://job-boards.greenhouse.io/xai/jobs/5090180007",
-   "source": "SimplifyJobs new-grad list",
-   "sourceUrl": "https://github.com/SimplifyJobs/New-Grad-Positions",
-   "kind": "job",
-   "jobType": "",
-   "fields": [
-    "tech",
-    "art"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Remote in USA · Remote in UK · Remote in Australia · Remote in Canada",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-11-11T23:43:56.000Z",
-   "blurb": "AI/ML/Data role for new",
-   "fullText": "AI/ML/Data role for new grads.",
-   "tags": [
-    "data",
-    "ai",
-    "machine learning",
-    "teaching"
-   ],
-   "rep": "job",
-   "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-29T21:21:59.045Z",
-   "repNote": "no posts calling “xAI” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-17)",
-   "firstSeen": "2026-11-28T21:32:07.353Z"
   },
   {
    "id": "f-1jykn76",
@@ -683,7 +667,7 @@
    ],
    "rep": "call",
    "verifyNote": "application page is live; open until 2027-01-24",
-   "checked": "2026-11-29T21:21:37.125Z",
+   "checked": "2026-12-01T03:57:07.668Z",
    "repNote": "no posts calling “lincolncenter” a scam on Reddit (r/Scams, r/artbusiness) or Hacker News (checked 2026-11-26)",
    "firstSeen": "2026-11-26T22:57:08.717Z"
   },
@@ -710,7 +694,7 @@
    "tags": [],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-29T21:21:54.019Z",
+   "checked": "2026-12-01T03:57:20.880Z",
    "repNote": "no posts calling “Utilidata” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-25)",
    "firstSeen": "2026-11-25T23:08:18.621Z"
   },
@@ -739,7 +723,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-29T21:21:48.868Z",
+   "checked": "2026-12-01T03:57:17.848Z",
    "repNote": "no posts calling “Multi Media” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-25)",
    "firstSeen": "2026-11-25T23:08:18.621Z"
   },
@@ -768,7 +752,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-29T21:21:57.259Z",
+   "checked": "2026-12-01T03:57:23.149Z",
    "repNote": "no posts calling “USAble Life” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-11-24T23:36:02.641Z"
   },
@@ -798,7 +782,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-29T21:21:56.472Z",
+   "checked": "2026-12-01T03:57:22.416Z",
    "repNote": "no posts calling “Milliman” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-11-24T01:31:04.009Z"
   },
@@ -828,7 +812,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-29T21:21:55.960Z",
+   "checked": "2026-12-01T03:57:21.701Z",
    "repNote": "no posts calling “neurohire.ai” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-11-24T01:31:04.009Z"
   },
@@ -855,7 +839,7 @@
    "tags": [],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-29T21:21:55.815Z",
+   "checked": "2026-12-01T03:57:21.620Z",
    "repNote": "no posts calling “neurohire.ai” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-11-24T01:31:04.009Z"
   },
@@ -886,7 +870,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-29T21:21:47.759Z",
+   "checked": "2026-12-01T03:57:17.285Z",
    "repNote": "no posts calling “neurohire.ai” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-11-24T01:31:04.009Z"
   },
@@ -915,7 +899,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-29T21:21:57.381Z",
+   "checked": "2026-12-01T03:57:23.342Z",
    "repNote": "no posts calling “Affirm” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-16)",
    "firstSeen": "2026-11-21T20:40:28.498Z"
   },
@@ -948,7 +932,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-29T21:21:53.318Z",
+   "checked": "2026-12-01T03:57:20.621Z",
    "repNote": "no posts calling “Welo Global” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-21)",
    "firstSeen": "2026-11-21T20:40:28.498Z"
   },
@@ -985,8 +969,8 @@
     "research"
    ],
    "rep": "job",
-   "verifyNote": "posted 16 day(s) ago and still listed as active",
-   "checked": "2026-11-29T21:21:47.442Z",
+   "verifyNote": "posted 17 day(s) ago and still listed as active",
+   "checked": "2026-12-01T03:57:16.979Z",
    "repNote": "no posts calling “Metics Media” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1015,7 +999,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-29T21:21:51.603Z",
+   "checked": "2026-12-01T03:57:19.143Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1044,7 +1028,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-29T21:21:51.742Z",
+   "checked": "2026-12-01T03:57:19.200Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1073,7 +1057,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-29T21:21:50.901Z",
+   "checked": "2026-12-01T03:57:18.849Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1102,7 +1086,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-29T21:21:51.168Z",
+   "checked": "2026-12-01T03:57:18.964Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1131,7 +1115,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-29T21:21:51.312Z",
+   "checked": "2026-12-01T03:57:19.019Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1158,7 +1142,7 @@
    "tags": [],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-29T21:21:51.037Z",
+   "checked": "2026-12-01T03:57:18.911Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1187,7 +1171,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-29T21:21:51.456Z",
+   "checked": "2026-12-01T03:57:19.087Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1216,7 +1200,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-29T21:21:49.702Z",
+   "checked": "2026-12-01T03:57:18.156Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1245,7 +1229,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-29T21:21:50.108Z",
+   "checked": "2026-12-01T03:57:18.329Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1274,7 +1258,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-29T21:21:50.241Z",
+   "checked": "2026-12-01T03:57:18.380Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1303,7 +1287,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-29T21:21:49.833Z",
+   "checked": "2026-12-01T03:57:18.226Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1332,7 +1316,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-29T21:21:49.971Z",
+   "checked": "2026-12-01T03:57:18.278Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1361,7 +1345,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-29T21:21:52.128Z",
+   "checked": "2026-12-01T03:57:19.558Z",
    "repNote": "no posts calling “Affirm” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-16)",
    "firstSeen": "2026-11-16T23:27:04.692Z"
   },
@@ -1392,7 +1376,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-29T21:21:50.759Z",
+   "checked": "2026-12-01T03:57:18.788Z",
    "repNote": "no posts calling “Upstart” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-15)",
    "firstSeen": "2026-11-15T19:56:14.709Z"
   },
@@ -1421,7 +1405,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-29T21:21:52.873Z",
+   "checked": "2026-12-01T03:57:20.231Z",
    "repNote": "no posts calling “H2O.ai” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-14)",
    "firstSeen": "2026-11-14T19:16:44.979Z"
   },
@@ -1450,7 +1434,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-29T21:21:53.017Z",
+   "checked": "2026-12-01T03:57:20.310Z",
    "repNote": "no posts calling “H2O.ai” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-14)",
    "firstSeen": "2026-11-14T19:16:44.979Z"
   },
@@ -1479,7 +1463,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-29T21:21:53.165Z",
+   "checked": "2026-12-01T03:57:20.394Z",
    "repNote": "no posts calling “H2O.ai” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-14)",
    "firstSeen": "2026-11-14T19:16:44.979Z"
   },
@@ -1512,7 +1496,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-11-29T21:21:51.998Z",
+   "checked": "2026-12-01T03:57:19.413Z",
    "repNote": "no posts calling “Pragmatike” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-14)",
    "firstSeen": "2026-11-14T19:16:44.979Z"
   },
@@ -1544,8 +1528,8 @@
     "merchandising"
    ],
    "rep": "job",
-   "verifyNote": "posted 19 day(s) ago and still listed as active",
-   "checked": "2026-11-29T21:21:47.442Z",
+   "verifyNote": "posted 20 day(s) ago and still listed as active",
+   "checked": "2026-12-01T03:57:16.979Z",
    "repNote": "no posts calling “ShyftOff” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-13)",
    "firstSeen": "2026-11-13T21:02:23.518Z"
   },
@@ -1575,8 +1559,8 @@
     "fashion"
    ],
    "rep": "job",
-   "verifyNote": "posted 25 day(s) ago and still listed as active",
-   "checked": "2026-11-29T21:21:47.442Z",
+   "verifyNote": "posted 26 day(s) ago and still listed as active",
+   "checked": "2026-12-01T03:57:16.979Z",
    "repNote": "no posts calling “IAPWE” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-07)",
    "firstSeen": "2026-11-07T18:36:52.748Z"
   },
@@ -1615,8 +1599,8 @@
     "design"
    ],
    "rep": "job",
-   "verifyNote": "posted 18 day(s) ago and still listed as active",
-   "checked": "2026-11-29T21:21:47.442Z",
+   "verifyNote": "posted 19 day(s) ago and still listed as active",
+   "checked": "2026-12-01T03:57:16.979Z",
    "repNote": "no posts calling “Coalition Technologies” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-04)",
    "firstSeen": "2026-11-04T20:59:11.015Z"
   },
@@ -1656,8 +1640,8 @@
     "fashion"
    ],
    "rep": "job",
-   "verifyNote": "posted 27 day(s) ago and still listed as active",
-   "checked": "2026-11-29T21:21:47.442Z",
+   "verifyNote": "posted 28 day(s) ago and still listed as active",
+   "checked": "2026-12-01T03:57:16.979Z",
    "repNote": "no posts calling “Coalition Technologies” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-04)",
    "firstSeen": "2026-11-04T20:59:11.015Z"
   }
@@ -1823,6 +1807,10 @@
   "f-1rgg9fb": "2026-11-28T21:32:07.353Z",
   "f-15ug10k": "2026-11-29T21:52:12.452Z",
   "f-kl24fy": "2026-11-29T21:52:12.452Z",
-  "f-695lv4": "2026-11-29T21:52:12.452Z"
+  "f-695lv4": "2026-11-29T21:52:12.452Z",
+  "f-84ngj8": "2026-12-01T04:28:13.504Z",
+  "f-eizqa1": "2026-12-01T04:28:13.504Z",
+  "f-a303lu": "2026-12-01T04:28:13.504Z",
+  "f-1viypxk": "2026-12-01T04:28:13.504Z"
  }
 }
