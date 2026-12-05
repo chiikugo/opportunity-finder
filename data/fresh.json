@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:02:05.481Z",
+ "updated": "2026-12-05T21:28:24.534Z",
  "sources": [
   {
    "name": "NYU ITP / IMA opportunities",
@@ -47,7 +47,7 @@
    "name": "Remotive",
    "url": "https://remotive.com",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "name": "Jobicy",
@@ -59,13 +59,13 @@
    "name": "Remote OK",
    "url": "https://remoteok.com",
    "ok": true,
-   "count": 72
+   "count": 69
   },
   {
    "name": "SimplifyJobs new-grad list",
    "url": "https://github.com/SimplifyJobs/New-Grad-Positions",
    "ok": true,
-   "count": 102
+   "count": 106
   }
  ],
  "programs": {
@@ -89,17 +89,17 @@
      "location": "London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA"
     }
    ],
-   "checked": "2026-12-04T21:31:14.715Z"
+   "checked": "2026-12-05T21:20:30.167Z"
   },
   "outreachy": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-04T21:31:15.212Z"
+   "checked": "2026-12-05T21:20:30.715Z"
   },
   "gsoc": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-04T21:31:15.320Z"
+   "checked": "2026-12-05T21:20:30.859Z"
   },
   "mlh-fellowship": {
    "open": true,
@@ -111,7 +111,7 @@
      "url": "https://fellowship.mlh.com/"
     }
    ],
-   "checked": "2026-12-04T21:31:15.643Z"
+   "checked": "2026-12-05T21:20:31.474Z"
   },
   "codepath-instructor": {
    "open": true,
@@ -123,57 +123,57 @@
      "location": "Remote, United States"
     }
    ],
-   "checked": "2026-12-04T21:31:15.675Z"
+   "checked": "2026-12-05T21:20:31.540Z"
   },
   "venture-for-america": {
    "open": false,
    "reason": "page didn't load for our check (fetch failed)",
-   "checked": "2026-12-04T21:31:17.933Z"
+   "checked": "2026-12-05T21:20:33.671Z"
   },
   "techcongress": {
    "open": false,
    "reason": "page says it's closed",
-   "checked": "2026-12-04T21:31:18.318Z"
+   "checked": "2026-12-05T21:20:33.895Z"
   },
   "loc-junior-fellows": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-12-04T21:31:18.373Z"
+   "checked": "2026-12-05T21:20:33.968Z"
   },
   "smithsonian-internships": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-12-04T21:31:18.374Z"
+   "checked": "2026-12-05T21:20:33.969Z"
   },
   "fulbright": {
    "open": false,
    "reason": "page says it's closed",
-   "checked": "2026-12-04T21:31:18.655Z"
+   "checked": "2026-12-05T21:20:34.345Z"
   },
   "craft-research-fund": {
    "open": false,
    "reason": "page says it's closed",
-   "checked": "2026-12-04T21:31:18.917Z"
+   "checked": "2026-12-05T21:20:34.564Z"
   },
   "warhol-arts-writers": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-04T21:31:19.799Z"
+   "checked": "2026-12-05T21:20:35.424Z"
   },
   "pasold": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-12-04T21:31:19.799Z"
+   "checked": "2026-12-05T21:20:35.424Z"
   },
   "met-costume-institute": {
    "open": false,
    "reason": "page didn't load for our check (429)",
-   "checked": "2026-12-04T21:31:19.865Z"
+   "checked": "2026-12-05T21:20:35.549Z"
   },
   "arttable-fellowship": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-12-04T21:31:20.133Z"
+   "checked": "2026-12-05T21:20:35.752Z"
   },
   "processing-fellowship": {
    "open": true,
@@ -185,37 +185,37 @@
      "url": "https://processingfoundation.org/programs/open-calls/"
     }
    ],
-   "checked": "2026-12-04T21:31:20.330Z"
+   "checked": "2026-12-05T21:20:36.053Z"
   },
   "eyebeam-agency": {
    "open": false,
    "reason": "deadline has passed",
-   "checked": "2026-12-04T21:31:20.790Z"
+   "checked": "2026-12-05T21:20:36.415Z"
   },
   "solitude-web-residencies": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-12-04T21:31:20.790Z"
+   "checked": "2026-12-05T21:20:36.416Z"
   },
   "lacma-art-tech": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-04T21:31:20.895Z"
+   "checked": "2026-12-05T21:20:36.541Z"
   },
   "rhizome-microgrants": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-12-04T21:31:20.963Z"
+   "checked": "2026-12-05T21:20:36.643Z"
   },
   "creative-capital": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-04T21:31:21.203Z"
+   "checked": "2026-12-05T21:20:36.774Z"
   },
   "fashion-trust-us": {
    "open": false,
    "reason": "deadline has passed",
-   "checked": "2026-12-04T21:31:21.306Z"
+   "checked": "2026-12-05T21:20:37.031Z"
   },
   "outschool": {
    "open": true,
@@ -226,7 +226,7 @@
      "url": "https://teach.outschool.com/"
     }
    ],
-   "checked": "2026-12-04T21:31:21.610Z"
+   "checked": "2026-12-05T21:20:37.373Z"
   },
   "smithsonian-transcription": {
    "open": true,
@@ -237,7 +237,7 @@
      "url": "https://transcription.si.edu/"
     }
    ],
-   "checked": "2026-12-04T21:31:21.708Z"
+   "checked": "2026-12-05T21:20:37.511Z"
   },
   "loc-by-the-people": {
    "open": true,
@@ -248,7 +248,7 @@
      "url": "https://crowd.loc.gov/"
     }
    ],
-   "checked": "2026-12-04T21:31:21.764Z"
+   "checked": "2026-12-05T21:20:37.584Z"
   },
   "zooniverse": {
    "open": true,
@@ -259,22 +259,21 @@
      "url": "https://www.zooniverse.org/projects?discipline=arts"
     }
    ],
-   "checked": "2026-12-04T21:31:22.184Z"
+   "checked": "2026-12-05T21:20:37.986Z"
   }
  },
  "removed": {
   "counts": {
-   "no link to an actual application": 18,
-   "news round-up, not a listing": 14,
+   "no link to an actual application": 19,
+   "news round-up, not a listing": 13,
    "charges an application / entry fee": 1,
-   "scam red flags": 1,
+   "scam red flags": 2,
    "application page is dead": 3,
    "no sign on the page that it's open": 6,
    "page blocks automated checks and has no future deadline we can confirm": 3,
    "deadline passed": 14,
-   "job page says it's closed": 1,
-   "scam cross-check not finished yet": 45,
-   "called a scam on Reddit / Hacker News": 1
+   "scam cross-check not finished yet": 54,
+   "called a scam on Reddit / Hacker News": 2
   },
   "flagged": [
    {
@@ -283,58 +282,113 @@
     "why": "charges an application / entry fee"
    },
    {
+    "title": "GTM Engineer, Marketing",
+    "org": "Tremendous",
+    "why": "scam red flags: asks you to buy things"
+   },
+   {
     "title": "Software Development Engineer 3",
     "org": "Twilio",
     "why": "scam red flags: asks you to buy things"
    },
    {
-    "title": "R&D Engineer",
-    "org": "Ultralytics",
+    "title": "Board Certified Behavior Analyst (BCBA) - Relocation",
+    "org": "Above and Beyond Therapy",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Professional Education Manager",
-    "org": "Anteris Technologies",
+    "title": "Board Certified Behavior Analyst (BCBA)",
+    "org": "Above and Beyond Therapy",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "AI Infra Engineer",
-    "org": "Serotonin",
+    "title": "Board Certified Behavior Analyst (BCBA",
+    "org": "Above and Beyond Therapy",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Solutions Engineer, Strategic",
-    "org": "Serval",
+    "title": "Platform Engineer",
+    "org": "GovSignals",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Social Media Fellow",
-    "org": "Vocal Media",
+    "title": "Research Engineer - Distributed Training",
+    "org": "Prime Intellect",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Part-Time Social Media Editor",
-    "org": "Vocal Media",
+    "title": "Maintenance Planner",
+    "org": "Gatik AI",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Financial Analyst, Category Finance",
-    "org": "hims &#038; hers",
+    "title": "Product at Nash",
+    "org": "Nash",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Meme Creator",
-    "org": "Vocal Media",
+    "title": "AI Application Security Engineer",
+    "org": "Brain Co.",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "AI Content Creator",
-    "org": "Vocal Media",
+    "title": "Customer Research Advisor",
+    "org": "dscout",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Application Security Engineer, Generative AI",
-    "org": "Liftoff",
+    "title": "AI Research Engineer",
+    "org": "dscout",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "1775 RPG/AS400 & JD Edwards EnterpriseOne Developer",
+    "org": "Softgic",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Membership Content Producer",
+    "org": "Healthy Gamer",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Technical Product Manager",
+    "org": "Miratech",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Product Designer - Remote",
+    "org": "TermGrid",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Associate Product Manager, Media Solutions",
+    "org": "Avery Dennison",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Product Manager, Media Solutions",
+    "org": "Avery Dennison",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Device Fingerprint - Researcher",
+    "org": "Sardine",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Engineering Manager, Reddit Perspectives",
+    "org": "Reddit",
+    "why": "called a scam on Reddit / Hacker News (5 posts)"
+   },
+   {
+    "title": "Technical Consultant Business Central Mid Market",
+    "org": "Ramp",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Technical Consultant S 4HANA Enterprise",
+    "org": "Ramp",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
@@ -393,26 +447,6 @@
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Proposal Pricing Analyst (Remote Opportunity)",
-    "org": "VetsEZ",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Technical Support Engineer",
-    "org": "Nooks",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Cyber Support Analyst",
-    "org": "Spirit Omega Inc.",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Support Engineer",
-    "org": "EULER",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
     "title": "Content Reviewer - United States",
     "org": "TELUS Digital",
     "why": "scam cross-check not finished yet (retried tomorrow)"
@@ -423,108 +457,237 @@
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Product Partnerships Manager",
-    "org": "ONE",
-    "why": "called a scam on Reddit / Hacker News (3 posts)"
-   },
-   {
-    "title": "AI Marketer",
-    "org": "Sermo",
+    "title": "Product Operations Analyst - Digital Health",
+    "org": "Evio",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Associate Data Engineer 1",
-    "org": "BCBST",
+    "title": "Product Manager - Mobile Digital Experience & Integration",
+    "org": "Empower",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Full Stack Developer 1",
-    "org": "FedEx Freight",
+    "title": "Product Manager - Web Digital Experience & Integration",
+    "org": "Empower",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Customer Success Engineer, Northeast",
-    "org": "Cribl",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "AI Vibe Coder",
-    "org": "Gruve",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Pricing & Risk Analyst",
-    "org": "Kin Insurance",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "AI Engineer",
-    "org": "Eide Bailly",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Deep Learning Software Engineer New Grad - Inference and Model Optimization",
-    "org": "NVIDIA",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Associate Software Engineer",
-    "org": "HireHawk",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Data Engineer",
-    "org": "Bluesight",
+    "title": "Systems/Software Engineer - Interface Development",
+    "org": "CACI",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    }
   ]
  },
  "items": [
   {
-   "id": "f-1bl788p",
-   "title": "Software Engineer, Quality & Automation",
-   "org": "Fieldguide",
-   "url": "https://jobicy.com/jobs/166923-software-engineer-quality-automation-2",
+   "id": "f-19mo0kg",
+   "title": "AI Trainers Network - Swahili",
+   "org": "Welo Global",
+   "url": "https://jobicy.com/jobs/158800-ai-trainers-network-swahili",
+   "source": "Jobicy",
+   "sourceUrl": "https://jobicy.com",
+   "kind": "job",
+   "jobType": "Full-Time",
+   "fields": [
+    "tech"
+   ],
+   "pay": "paid",
+   "where": "remote",
+   "whereNote": "Anywhere",
+   "payNote": "",
+   "deadline": null,
+   "date": "2026-12-05T03:11:27+00:00",
+   "blurb": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in…",
+   "fullText": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries.\nAt Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter AI through the power of human contribution, offering limitless opportunities for our global community to grow, contribute, and work on their terms.\nAre you detail-oriented and curious about tech?\nWelo Data is building a global network of linguists, language enthusiasts, and culturally aware contributors to shape safer, smarter AI.\nBy joining our talent community, you’ll be first in line for flexible, remote projects in annotation, evaluation, and prompt creation—always on your terms.\nNote: This is not an active job opening. By applying, you’ll join our global contributor network. When a project aligns with your skills and availability, we’ll reach out with all the details, including scope, timeline, and compensation.\nWhat You’ll Need\n- Native or near-native fluency in Swahili\n- Based in: Kenya, Tanzania or The Democratic Republic of Congo\n- English proficiency\n- Comfortable with digital tools\n- Detail-oriented and curious\nWhy Join Us?\n🚀 Limitless You – Work when and where you want, with room to grow\n🤖 Limitless AI – Contribute to smarter, more inclusive AI\n🌎 Be Part of Us – Join a global, supportive community\nAbout our projects:\nWelo Data projects vary by scope and complexity, but all play a role in building more accurate, inclusive, and human-centered AI.\nDepending on your skills, you might:\n📝 Annotate or label text, images, or audio to train AI systems\n🔍 Evaluate search results, ads, or chatbot responses for quality and relevance\n💬 Create and test prompts to improve large language models (LLMs)\n🌍 Ensure content reflects cultural, linguistic, or industry-specific accuracy\nSome projects last a few days; others may extend over several weeks. Before each one, you’ll receive clear details on tasks, timelines, and compensation, so you can decide what works best for you.\nHow to Apply?\nClick the “Apply” button on our website to fill out a short form and join our talent database. It only takes a few minutes to get started and become part of our growing community.\n📬 Questions?\nIf you have any questions about the process, feel free to contact us at TalentRequests@welocalize.com .\nCompensation\nAdditional Information",
+   "tags": [
+    "data",
+    "web development",
+    "sql",
+    "ai",
+    "brand"
+   ],
+   "rep": "job",
+   "verifyNote": "posted 1 day(s) ago and still listed as active",
+   "checked": "2026-12-05T21:20:59.116Z",
+   "repNote": "no posts calling “Welo Global” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-21)",
+   "firstSeen": "2026-12-05T21:28:24.534Z"
+  },
+  {
+   "id": "f-1yqjyxw",
+   "title": "AI Trainers Network - Somali",
+   "org": "Welo Global",
+   "url": "https://jobicy.com/jobs/158798-ai-trainers-network-somali",
+   "source": "Jobicy",
+   "sourceUrl": "https://jobicy.com",
+   "kind": "contract",
+   "jobType": "Contract",
+   "fields": [
+    "tech"
+   ],
+   "pay": "paid",
+   "where": "remote",
+   "whereNote": "Anywhere",
+   "payNote": "",
+   "deadline": null,
+   "date": "2026-12-05T03:11:25+00:00",
+   "blurb": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in…",
+   "fullText": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries.\nAt Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter AI through the power of human contribution, offering limitless opportunities for our global community to grow, contribute, and work on their terms.\nAre you detail-oriented and curious about tech?\nWelo Data is building a global network of linguists, language enthusiasts, and culturally aware contributors to shape safer, smarter AI.\nBy joining our talent community, you’ll be first in line for flexible, remote projects in annotation, evaluation, and prompt creation—always on your terms.\nNote: This is not an active job opening. By applying, you’ll join our global contributor network. When a project aligns with your skills and availability, we’ll reach out with all the details, including scope, timeline, and compensation.\nWhat You’ll Need\n- Native or near-native fluency in Somali\n- Based in: Worldwide, Remote\n- English proficiency\n- Comfortable with digital tools\n- Detail-oriented and curious\nWhy Join Us?\n🚀 Limitless You – Work when and where you want, with room to grow\n🤖 Limitless AI – Contribute to smarter, more inclusive AI\n🌎 Be Part of Us – Join a global, supportive community\nAbout our projects:\nWelo Data projects vary by scope and complexity, but all play a role in building more accurate, inclusive, and human-centered AI.\nDepending on your skills, you might:\n📝 Annotate or label text, images, or audio to train AI systems\n🔍 Evaluate search results, ads, or chatbot responses for quality and relevance\n💬 Create and test prompts to improve large language models (LLMs)\n🌍 Ensure content reflects cultural, linguistic, or industry-specific accuracy\nSome projects last a few days; others may extend over several weeks. Before each one, you’ll receive clear details on tasks, timelines, and compensation, so you can decide what works best for you.\nHow to Apply?\nClick the “Apply” button on our website to fill out a short form and join our talent database. It only takes a few minutes to get started and become part of our growing community.\n📬 Questions?\nIf you have any questions about the process, feel free to contact us at TalentRequests@welocalize.com .\nCompensation\nAdditional Information",
+   "tags": [
+    "data",
+    "web development",
+    "sql",
+    "ai",
+    "brand"
+   ],
+   "rep": "job",
+   "verifyNote": "posted 1 day(s) ago and still listed as active",
+   "checked": "2026-12-05T21:20:59.116Z",
+   "repNote": "no posts calling “Welo Global” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-21)",
+   "firstSeen": "2026-12-05T21:28:24.534Z"
+  },
+  {
+   "id": "f-cuggds",
+   "title": "AI Trainers Network - Romanian",
+   "org": "Welo Global",
+   "url": "https://jobicy.com/jobs/158794-ai-trainers-network-romanian",
+   "source": "Jobicy",
+   "sourceUrl": "https://jobicy.com",
+   "kind": "job",
+   "jobType": "Full-Time",
+   "fields": [
+    "tech"
+   ],
+   "pay": "paid",
+   "where": "remote",
+   "whereNote": "Anywhere",
+   "payNote": "",
+   "deadline": null,
+   "date": "2026-12-05T03:11:23+00:00",
+   "blurb": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in…",
+   "fullText": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries.\nAt Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter AI through the power of human contribution, offering limitless opportunities for our global community to grow, contribute, and work on their terms.\nAre you detail-oriented and curious about tech?\nWelo Data is building a global network of linguists, language enthusiasts, and culturally aware contributors to shape safer, smarter AI.\nBy joining our talent community, you’ll be first in line for flexible, remote projects in annotation, evaluation, and prompt creation—always on your terms.\nNote: This is not an active job opening. By applying, you’ll join our global contributor network. When a project aligns with your skills and availability, we’ll reach out with all the details, including scope, timeline, and compensation.\nWhat You’ll Need\n- Native or near-native fluency in Romanian\n- Based in: Romania, Republic of Moldova\n- English proficiency\n- Comfortable with digital tools\n- Detail-oriented and curious\nWhy Join Us?\n🚀 Limitless You – Work when and where you want, with room to grow\n🤖 Limitless AI – Contribute to smarter, more inclusive AI\n🌎 Be Part of Us – Join a global, supportive community\nAbout our projects:\nWelo Data projects vary by scope and complexity, but all play a role in building more accurate, inclusive, and human-centered AI.\nDepending on your skills, you might:\n📝 Annotate or label text, images, or audio to train AI systems\n🔍 Evaluate search results, ads, or chatbot responses for quality and relevance\n💬 Create and test prompts to improve large language models (LLMs)\n🌍 Ensure content reflects cultural, linguistic, or industry-specific accuracy\nSome projects last a few days; others may extend over several weeks. Before each one, you’ll receive clear details on tasks, timelines, and compensation, so you can decide what works best for you.\nHow to Apply?\nClick the “Apply” button on our website to fill out a short form and join our talent database. It only takes a few minutes to get started and become part of our growing community.\n📬 Questions?\nIf you have any questions about the process, feel free to contact us at TalentRequests@welocalize.com .\nCompensation\nAdditional Information",
+   "tags": [
+    "data",
+    "web development",
+    "sql",
+    "ai",
+    "brand"
+   ],
+   "rep": "job",
+   "verifyNote": "posted 1 day(s) ago and still listed as active",
+   "checked": "2026-12-05T21:20:59.116Z",
+   "repNote": "no posts calling “Welo Global” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-21)",
+   "firstSeen": "2026-12-05T21:28:24.534Z"
+  },
+  {
+   "id": "f-1d6cctw",
+   "title": "AI Trainers Network - Irish",
+   "org": "Welo Global",
+   "url": "https://jobicy.com/jobs/158734-ai-trainers-network-irish",
+   "source": "Jobicy",
+   "sourceUrl": "https://jobicy.com",
+   "kind": "job",
+   "jobType": "Full-Time",
+   "fields": [
+    "tech"
+   ],
+   "pay": "paid",
+   "where": "remote",
+   "whereNote": "Anywhere",
+   "payNote": "",
+   "deadline": null,
+   "date": "2026-12-05T03:11:16+00:00",
+   "blurb": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in…",
+   "fullText": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries.\nAt Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter AI through the power of human contribution, offering limitless opportunities for our global community to grow, contribute, and work on their terms.\nAre you detail-oriented and curious about tech?\nWelo Data is building a global network of linguists, language enthusiasts, and culturally aware contributors to shape safer, smarter AI.\nBy joining our talent community, you’ll be first in line for flexible, remote projects in annotation, evaluation, and prompt creation—always on your terms.\nNote: This is not an active job opening. By applying, you’ll join our global contributor network. When a project aligns with your skills and availability, we’ll reach out with all the details, including scope, timeline, and compensation.\nWhat You’ll Need\n- Native or near-native fluency in Irish\n- Based in: Ireland , Remote\n- English proficiency\n- Comfortable with digital tools\n- Detail-oriented and curious\nWhy Join Us?\n🚀 Limitless You – Work when and where you want, with room to grow\n🤖 Limitless AI – Contribute to smarter, more inclusive AI\n🌎 Be Part of Us – Join a global, supportive community\nAbout our projects:\nWelo Data projects vary by scope and complexity, but all play a role in building more accurate, inclusive, and human-centered AI.\nDepending on your skills, you might:\n📝 Annotate or label text, images, or audio to train AI systems\n🔍 Evaluate search results, ads, or chatbot responses for quality and relevance\n💬 Create and test prompts to improve large language models (LLMs)\n🌍 Ensure content reflects cultural, linguistic, or industry-specific accuracy\nSome projects last a few days; others may extend over several weeks. Before each one, you’ll receive clear details on tasks, timelines, and compensation, so you can decide what works best for you.\nHow to Apply?\nClick the “Apply” button on our website to fill out a short form and join our talent database. It only takes a few minutes to get started and become part of our growing community.\n📬 Questions?\nIf you have any questions about the process, feel free to contact us at TalentRequests@welocalize.com .\nCompensation\nAdditional Information",
+   "tags": [
+    "data",
+    "web development",
+    "sql",
+    "ai",
+    "brand"
+   ],
+   "rep": "job",
+   "verifyNote": "posted 1 day(s) ago and still listed as active",
+   "checked": "2026-12-05T21:20:59.116Z",
+   "repNote": "no posts calling “Welo Global” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-21)",
+   "firstSeen": "2026-12-05T21:28:24.534Z"
+  },
+  {
+   "id": "f-zobbyn",
+   "title": "Financial Analyst",
+   "org": "Canonical",
+   "url": "https://jobicy.com/jobs/158999-financial-analyst-5",
    "source": "Jobicy",
    "sourceUrl": "https://jobicy.com",
    "kind": "job",
    "jobType": "Full-Time",
    "fields": [
     "tech",
-    "art",
-    "research"
+    "art"
    ],
    "pay": "paid",
    "where": "remote",
-   "whereNote": "USA",
+   "whereNote": "LATAM,  Canada,  USA",
    "payNote": "",
    "deadline": null,
-   "date": "2026-12-04T05:30:27+00:00",
-   "blurb": "About Us Fieldguide is establishing a new state of trust for global commerce and capital markets by automating and streamlining the work of assurance and audit practitioners — specifically in cybersecurity, privacy, and financial audits.…",
-   "fullText": "About Us\nFieldguide is establishing a new state of trust for global commerce and capital markets by automating and streamlining the work of assurance and audit practitioners — specifically in cybersecurity, privacy, and financial audits. We build software for the people who enable trust between businesses.\nWe're based in San Francisco, CA, and we're backed by Goldman Sachs Alternatives, Bessemer Venture Partners, 8VC, Floodgate, Y Combinator, and more. Over 50 of the top 100 accounting and consulting firms trust Fieldguide to power mission-critical work.\nRole Summary\nThis role owns quality and automation for large enterprise deployments. You'll work closely with customers and our internal engineering team to develop a world-class QA Function that’s built from an agent-first lens.\nWe're building our quality and automation capacity around agentic tooling, and this role sits at the center of that: using agents to take on the repetitive work of finding, reproducing, and resolving issues, strengthening our internal testing, and keeping our SaaS and PaaS environments consistent. You'll also work directly with the customer on how issues get reported and resolved, and own the reporting that shows where quality is heading.\nWe're hiring across all levels. Depending on your experience and what you're looking to own, you may join executing against this scope, owning the customer's quality experience end to end, or setting quality and automation standards across Engineering. We'll calibrate seniority during interviews based on scope and demonstrated experience.\nWhat You'll Own\n•\nKeep environments consistent across our SaaS and PaaS deployments, so behavior a customer sees in one place matches everywhere else and configuration drift doesn't become a defect\n•\nCoding duties in the service of quality engineering; Build and maintain automated test frameworks and CI quality gates, and reproduce and patch defects to keep deployments consistent across environments.\n•\nBuild our automation capacity for handling bugs using agentic tooling including triage, reproduction, and routing that runs without a human in the middle\n•\nUse agentic tools to resolve bugs yourself, shipping fixes rather than filing tickets and waiting\n•\nRun bug bashes on new features before they're released, and make the practice repeatable enough that other teams adopt it\n•\nOwn bug reporting and communication: severity-weighted trends, hotspots, and a clear read on where quality is heading that engineering leadership and the customer both trust\n•\nWork closely with the customer to integrate deeply with their processes and improve how they report issues, validate fixes, and decide something is ready for customers\n•\nImprove our internal automated testing: coverage where it pays, CI signal people believe, and less flake\n•\nClose the loop from a customer-reported issue back to the test or environment check that would have caught it\n•\nSupport our evaluation efforts by creating and curating relevant datasets that can support agent quality\nWho You Are (All Levels)\n•\nAn engineer who fixes what you find. You're strong in the codebase and you'd rather ship the fix than hand it off\n•\nAI-native in how you work: you treat agentic tooling as core leverage for the unglamorous parts of quality, and you've used it on real work rather than just tried it\n•\nYou think in trends, hotspots, and severity, not anecdotes, and you can tell a clear story from a messy bug backlog\n•\nStrong with customers: you can sit with a frustrated enterprise user, understand their process, and be the person they trust to get it resolved\n•\nComfortable across the stack and across environments spanning application code, CI, and the deployment differences that make \"works on SaaS\" not mean \"works everywhere\"\n•\nGenuinely collaborative across the organization: you'll work daily with engineers, PM, support, and customer-facing teams, and treat that as the best part of the job\n•\nHigh ownership and comfortable with ambiguity. Nobody hands you the list of what to test or what to automate first\n•\nAble to internalize a hard domain fast. You don't need to know audit, but you'll learn enough to know what \"broken\" means to an auditor\nHigher-Level Responsibilities\nAt the Senior level, you may:\n•\nOwn the customer's quality experience end to end, including the reporting and communication relationship\n•\nSet the agentic automation strategy for bug handling and decide where automation pays and where it doesn't\n•\nDefine what environment parity means across SaaS and PaaS and drive the work to hold it\n•\nCollaborate with PMs and engineering leads to shape release practice and quality gates\n•\nMentor other engineers and raise the bar on testing rigor across teams\nAt the Staff level, you may:\n•\nSet and champion quality and automation standards across Engineering, beyond this one deployment\n•\nDrive company-level initiatives on release confidence, environment consistency, and defect prevention\n•\nPartner with engineering and product leadership to define long-term quality strategy\n•\nServe as a trusted advisor to leaders across Engineering, Product, and Support\n•\nRepresent Fieldguide externally through writing, speaking, and open-source contributions\nExperience\nMust-have:\n•\nStrong production software engineering experience — you write and ship code, not only tests\n•\nHands-on experience building test automation and CI quality gates that engineers actually rely on\n•\nReal use of AI or agentic tooling as part of how you work\n•\nExperience working directly with customers or enterprise users on issues they care about\n•\nComfort operating in ambiguity and owning outcomes without a defined queue\nNice-to-have:\n•\nPython, TypeScript, React, Postgres, Hasura, GraphQL\n•\nE2E and integration frameworks such as Playwright or Cypress\n•\nExperience with both multi-tenant SaaS and single-tenant or self-managed enterprise deployments\n•\nInfrastructure exposure for environment parity work — AWS, Kubernetes, Terraform\n•\nObservability and tracing tooling such as Datadog\n•\nExperience building agentic workflows or internal tooling with LLMs\n•\nPerformance and load testing, especially on long-running workflows\n•\nSecurity and compliance environments (SOC 2, FedRAMP, or similar)\n•\nBackground in audit, accounting, financial services, or another regulated domain\nBenefits\n•\nCompetitive compensation with equity\n•\nComprehensive health and wellness benefits\n•\nFlexible time off and work schedules\n•\nTechnology reimbursements\n•\n401(k) plan\n•\nTwice-yearly in-person offsites across the U.S.\n•\nWellness benefits starting on your first day\nOur Values\n•\nFearless — Inspire and break down seemingly impossible walls\n•\nFast — Launch fast with excellence; iterate to perfection\n•\nLovable — Deliver happiness and 11-star experiences\n•\nOwners — Execute and run the business with ownership\n•\nWin-win — Create mutual value and earn trust for life\n•\nInclusive — Scale the best ideas with inclusive teams",
+   "date": "2026-12-05T03:09:13+00:00",
+   "blurb": "The role of a Financial Analyst at Canonical As a Financial Analyst, you'll be a core member of the FP&A Team and wider finance team. You will play a key part in our monthly business reviews, quarterly forecasting, annual planning,…",
+   "fullText": "The role of a Financial Analyst at Canonical\nAs a Financial Analyst, you'll be a core member of the FP&A Team and wider finance team. You will play a key part in our monthly business reviews, quarterly forecasting, annual planning, financial modeling, and continuously drive cross-functional business alignment. Our ideal candidate is a highly analytical independent thinker, who has a desire to learn how to leverage business judgment, driven by data, to advise on critical financial, commercial and strategic decisions.\nLocation: This is a remote role in Americas time zones.\nKey Responsibilities\n• Generate insights into business operations by analyzing unit economics, drivers of variance, and other KPIs\n• Support quarterly and annual financial planning, forecasting, reporting, and monthly budget reviews\n• Provide analysis of commercial initiatives that have a strategic or financial impact on the business\n• Create objective analyses and processes for a fast-growing tech company to scale efficiently and make data-driven decisions\n• Support multi-functional change projects designed to enhance systems, processes, and data accuracy\n• Partner with and communicate business progress to key stakeholders against financial and strategic targets\nValued skills and experience\n• An exceptional academic track record from both high school and university\n• Drive and a track record of going above-and-beyond expectations\n• Strong problem-solving and analytical abilities\n• Excellent presentation and communication skills\n• Curiosity and willingness to work on a wide range of projects\n• Proficiency in spreadsheets and financial modeling\n• Understanding of core accounting principles\n• Professional written and spoken English\n• Excellent interpersonal skills, curiosity, flexibility, and accountability\n• Passion, thoughtfulness, and self-motivation\n• Excellent communication and presentation skills\n• Result-oriented, with a personal drive to meet commitments\n• Ability to travel twice a year, for company events up to two weeks long\n• Previous experience in an analytically focused finance or business role\nAdditional skills that you might also bring\n• Bachelor's degree in finance, business, or related field\n• Experience with Business Intelligence reporting, CRM and ERP systems\n• Experience with Budgeting and Planning Software, or Data Visualization tools\nWhat we offer you\nWe consider geographical location, experience, and performance in shaping compensation worldwide. We revisit compensation annually (and more often for graduates and associates) to ensure we recognize outstanding performance. In addition to base pay, we offer a performance-driven annual bonus or commission. We provide all team members with additional benefits which reflect our values and ideals. We balance our programs to meet local needs and ensure fairness globally.\n• Distributed work environment with twice-yearly team sprints in person\n• Personal learning and development budget of USD 2,000 per year\n• Annual compensation review\n• Recognition rewards\n• Annual holiday leave\n• Maternity and paternity leave\n• Team Member Assistance Program & Wellness Platform\n• Opportunity to travel to new locations to meet colleagues\n• Priority Pass and travel upgrades for long-haul company events\nAbout Canonical\nCanonical is a pioneering tech firm at the forefront of the global move to open source. As the company that publishes Ubuntu, one of the most important open source projects and the platform for AI, IoT and the cloud, we are changing the world on a daily basis. We recruit on a global basis and set a very high standard for people joining the company. We expect excellence - in order to succeed, we need to be the best at what we do. Canonical has been a remote-first company since its inception in 2004.​ Working here is a step into the future, and will challenge you to think differently, work smarter, learn new skills, and raise your game.\nCanonical is an equal opportunity employer\nWe are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products. Whatever your identity, we will give your application fair consideration.\n#LI-remote",
    "tags": [
-    "privacy",
+    "data",
+    "ai",
+    "open source",
+    "art criticism"
+   ],
+   "rep": "job",
+   "verifyNote": "posted 1 day(s) ago and still listed as active",
+   "checked": "2026-12-05T21:20:59.116Z",
+   "repNote": "no posts calling “Canonical” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-18)",
+   "firstSeen": "2026-12-05T21:28:24.534Z"
+  },
+  {
+   "id": "f-11jayb3",
+   "title": "Observability Engineering Manager",
+   "org": "Canonical",
+   "url": "https://jobicy.com/jobs/158930-observability-engineering-manager",
+   "source": "Jobicy",
+   "sourceUrl": "https://jobicy.com",
+   "kind": "job",
+   "jobType": "Full-Time",
+   "fields": [
+    "tech",
+    "art"
+   ],
+   "pay": "paid",
+   "where": "remote",
+   "whereNote": "EMEA,  Canada,  USA",
+   "payNote": "",
+   "deadline": null,
+   "date": "2026-12-05T03:08:02+00:00",
+   "blurb": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data…",
+   "fullText": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution.\nThe company is founder-led, profitable, and growing.\nWe are hiring an Observability Engineering Manager who will lead the development of the distributed tracing or service mesh products as part of our Observability group.\nEngineering managers at Canonical are always coders who are able to review and lead both architecture and code. They should also be astute judges of character, and comfortable setting expectations and holding colleagues accountable to them.\nWe are building an observability stack that is easy to deploy and operate on Kubernetes. This is part of a broader initiative to deliver the world's best suite of open source tools, where we provide deep integration and automation for best-of-breed open source offerings that cover metrics, logging, telemetry, alerting, tracing and profiling. Our goal is to make observability tools integral and pervasive across software practices .\nOur implementation of Kubernetes operators is opinionated, resilient, and scalable, providing deep insights out of the box. The user experience is polished and seamless for the end-users, and its administrators will enjoy smooth, lightweight Day 1 and Day 2 operations. We are excited to be improving the state of the art for open-source observability.\nThis is an exciting opportunity for a software engineer passionate about open source software, Linux, Kubernetes, and Observability. Build a rewarding, meaningful career working with the best and brightest people in technology at Canonical, the growing international software company behind Ubuntu.\nAs an Engineering Manager at Canonical, you must be technically strong, but your main responsibility is to run an effective team and develop the colleagues you manage. You will develop and review code as a leader, but know that the best way to improve the product is to ensure that the whole team is focused, productive and unblocked. You are expected to help them grow as engineers, do meaningful work, do it outstandingly well, find professional and personal satisfaction, and work well with colleagues and the community. You will also be expected to be a positive influence on culture, facilitate technical delivery, and regularly reflect with your team on strategy and execution. You will collaborate closely with other Engineering Managers, product managers, and architects, producing an engineering roadmap with ambitious and achievable goals.\nWe expect Engineering Managers to be fluent in the programming language, architecture, and components that their team uses. Code reviews and architectural leadership are part of the job. The commitment to healthy engineering practices, documentation, quality and performance optimisation is as important, as is the requirement for fair and clear management, and the obligation to ensure a high-performing team.\nLocation: This role can be home based in the EMEA or Americas regions.\nThe role entails\n• Manage a distributed team of engineers and its observability portfolio\n• Organize and lead the team’s processes in order to help it achieve its objectives\n• Conduct one-on-one meetings with team members\n• Identify and measure team health indicators\n• Interact with a vibrant community\n• Review code produced by other engineers\n• Attend conferences to represent Canonical and its Observability Stack\nWhat we are looking for in you\n• An exceptional academic track record from both high school and university\n• A proven track record of professional experience of software delivery\n• Professional software development experience, preferably with a track record in open source\n• Willingness to travel up to 4 times a year for internal events\n• Professional written and spoken English\n• Experience with Linux (Debian or Ubuntu preferred)\n• Excellent interpersonal skills, curiosity, flexibility, and accountability\n• Passion, thoughtfulness, and self-motivation\n• Excellent communication and presentation skills\n• Result-oriented, with a personal drive to meet commitments\nNice-to-have skills\n• Experience as an engineering manager, with a track record of building great, high performance teams\n• Professional Python development experience\n• A working knowledge of Go\n• Open source contribution experience\n• Interest and experience with container technologies\n• A proven understanding of the importance of observability and monitoring for keeping software running smoothly\n• Experience designing and implementing observability solutions\nWhat we offer colleagues\nWe consider geographical location, experience, and performance in shaping compensation worldwide. We revisit compensation annually (and more often for graduates and associates) to ensure we recognize outstanding performance. In addition to base pay, we offer a performance-driven annual bonus or commission. We provide all team members with additional benefits which reflect our values and ideals. We balance our programs to meet local needs and ensure fairness globally.\n• Distributed work environment with twice-yearly team sprints in person\n• Personal learning and development budget of USD 2,000 per year\n• Annual compensation review\n• Recognition rewards\n• Annual holiday leave\n• Maternity and paternity leave\n• Team Member Assistance Program & Wellness Platform\n• Opportunity to travel to new locations to meet colleagues\n• Priority Pass and travel upgrades for long-haul company events\nAbout Canonical\nCanonical is a pioneering tech firm at the forefront of the global move to open source. As the company that publishes Ubuntu, one of the most important open-source projects and the platform for AI, IoT, and the cloud, we are changing the world of software. We recruit on a global basis and set a very high standard for people joining the company. We expect excellence; in order to succeed, we need to be the best at what we do. Most colleagues at Canonical have worked from home since our inception in 2004.​ Working here is a step into the future and will challenge you to think differently, work smarter, learn new skills, and raise your game.\nCanonical is an equal opportunity employer\nWe are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products. Whatever your identity, we will give your application fair consideration.\n#LI-remote",
+   "tags": [
     "software engineering",
     "coding",
+    "data",
+    "open source",
     "python",
-    "javascript",
-    "react",
-    "sql",
     "ai",
-    "open source",
-    "product"
+    "ux",
+    "product",
+    "startup",
+    "art"
    ],
    "rep": "job",
    "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-04T21:31:38.056Z",
-   "repNote": "no posts calling “Fieldguide” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-03)",
-   "firstSeen": "2026-12-04T22:02:05.481Z"
+   "checked": "2026-12-05T21:20:59.116Z",
+   "repNote": "no posts calling “Canonical” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-18)",
+   "firstSeen": "2026-12-05T21:28:24.534Z"
   },
   {
-   "id": "f-8kos3u",
-   "title": "Developer Relations Engineer (New York, NY)",
-   "org": "Supabase",
-   "url": "https://jobicy.com/jobs/158830-developer-relations-engineer-new-york-ny",
+   "id": "f-ssq7cw",
+   "title": "Paid Media Influencer Analyst",
+   "org": "hims &#038; hers",
+   "url": "https://jobicy.com/jobs/158916-paid-media-influencer-analyst",
    "source": "Jobicy",
    "sourceUrl": "https://jobicy.com",
    "kind": "job",
@@ -539,164 +702,31 @@
    "whereNote": "USA",
    "payNote": "",
    "deadline": null,
-   "date": "2026-12-04T03:30:09+00:00",
-   "blurb": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are…",
-   "fullText": "About Supabase\nSupabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth.\nAbout the Role\nWe're looking for a Developer Relations Engineer based in New York, NY to join our team and help more developers discover, learn, and build with Supabase. You'll create high-impact content, build real-world projects, and represent Supabase across communities and events. If you're equally energized by writing code and teaching others, this is the role for you.\nWhy This Role Matters\nSupabase is growing fast with 350,000+ developers , 1,000+ OSS contributors , and a thriving open source ecosystem. Our users are builders, startup founders, weekend hackers, and engineers scaling to millions of users. DevRel is how we meet them where they are: through content, community, and code.\nWe're building a community of communities that brings together developers from many backgrounds, including first-time open source contributors. As a DevRel Engineer, you'll be a bridge between Supabase and the broader developer ecosystem, helping people get started, go deep, and feel connected.\nWhat You'll Do\n•\nMake content — Publish compelling technical content, especially video, to help developers learn Supabase quickly\n•\nBuild demos and tutorials — Ship real-world apps using Supabase and tools like Next.js, React, and Stripe. Write guides that others can follow and remix\n•\nRepresent Supabase — Speak at meetups, livestream builds, and engage with the developer ecosystem. You'll be a visible and trusted voice of the platform\n•\nSupport and grow the community — Celebrate contributors, answer questions, highlight cool projects, and bring developer feedback to the team\n•\nCollaborate across the company — Work with engineering, product, and growth to amplify launches, prioritize content, and reduce friction for new users\nYou Might Be a Good Fit If\n•\nYou've built full-stack apps and enjoy sharing your knowledge\n•\nYou create content that makes people want to open their code editor\n•\nYou're equally comfortable writing a video script and TypeScript\n•\nYou're energized by community whether it's on Discord, Twitter, YouTube, or in person\n•\nYou're self-directed, organized, and excited to contribute to open source\nRequirements\nThis role is based in New York to support regular in-person DevRel video shoots, attend local events, and be an active presence in the NY tech ecosystem.\n•\nStrong engineering skills, especially with JavaScript or TypeScript, Postgres, and modern frontend frameworks (React, Svelte, Vue, etc.)\n•\nExperience creating technical content (written or video)\n•\nComfortable representing a product publicly (on camera, on stage, or online)\nBonus Points If You Have\n•\nA growing audience on YouTube, Twitch, or Twitter\n•\nPrior experience in DevRel or open source\n•\nHave used (and loved) Supabase\nWhat We Offer\n•\nFully Remote\nWe hire globally. We believe you can do your best work from anywhere. There are no Supabase offices, but we provide a WeWork membership or co-working allowance you can use anywhere in the world.\n•\nESOP\nEvery team member receives ESOP (equity ownership) in the company. We want everyone to share in the upside of what we’re building together.\n•\nTech Allowance\nUse this budget to set up your ideal work environment—laptop, monitor, headphones, or whatever helps you do your best work.\n•\nHealth Benefits\nSupabase covers 100% of health insurance for employees and 80% for dependents, wherever you are. Your wellbeing and your family’s health are important to us.\n•\nAnnual Off-Sites\nOnce a year, the entire company gathers in a new city for a week of connection, collaboration, and fun. It’s a highlight of our year.\n•\nFlexible Work\nWe operate asynchronously and trust you to manage your own time. You know what needs to be done and when.\n•\nProfessional Development\nEvery team member receives an annual education allowance to spend on learning—courses, books, conferences, or anything that supports your growth.\nAbout the Team\nSupabase was born-remote and open-source-first. We believe our globally distributed team is our secret weapon in building tools developers love.\n•\n~400 team members\n•\n60+ countries\n•\n20+ languages spoken\n•\nOver $1B raised (including our $500M Series F)\n•\n540,000+ community members\nWe move fast, build in public, and use what we ship. If it’s in your project, we probably use it in ours too. We believe deeply in the open-source ecosystem and strive to support—not replace—existing tools and communities.",
+   "date": "2026-12-05T03:07:41+00:00",
+   "blurb": "Hims & Hers is the leading health and wellness platform, on a mission to help the world feel great through the power of better health. We are redefining healthcare by putting the customer first and delivering access to care that is…",
+   "fullText": "Hims & Hers is the leading health and wellness platform, on a mission to help the world feel great through the power of better health. We are redefining healthcare by putting the customer first and delivering access to care that is affordable, accessible, and personal, from diagnosis to treatment to delivery. No two people are the same, so we provide access to personalized care designed for results. By normalizing health & wellness challenges and innovating on their solutions, we’re making better health outcomes easier to achieve.\nHims & Hers is a public company, traded on the NYSE under the ticker symbol “HIMS.” To learn more about the brand and offerings, you can visit hims.com/about and hims.com/how-it-works . For information on the company’s outstanding benefits, culture, and its talent-first flexible/remote work approach, see below and visit www.hims.com/careers-professionals .\nAbout the Role:\nInfluencer content is one of the highest-performing creative sources across our Meta and TikTok conversion programs, and we're investing further in it. We're hiring a Paid Media Influencer Analyst to sit at the intersection of our Influencer and Paid Media teams — sourcing, editing, launching, and measuring influencer-driven ads across multiple hims & hers product categories.\nYou'll work hand-in-hand with our influencer/creator team to help shape content that's built to convert, then take that content live through Meta Partnership Ads (allowlisting) and TikTok Spark Ads, and manage it like any other high-performing ad in the account. This role is ideal for someone who loves creator content but also wants to own the performance side — testing, optimizing, and scaling what works.\nYou Will:\n•\nPartner with the Influencer/Creator team to source and vet creators whose content and audience fit Hims & Hers paid media conversion goals across all product categories.\n•\nWrite and guide all paid media influencer briefs and edits to ensure influencer content is optimized for conversion-focused paid ads, not just organic engagement.\n•\nSet up and launch influencer ads via Meta Partnership Ads (branded content allowlisting) and TikTok Spark Ads, ensuring proper permissions, tagging, and boosting are in place.\n•\nManage and optimize live influencer ad campaigns, budget pacing, audience testing, and creative refresh to hit conversion and efficiency targets across categories.\n•\nMeasure and report on influencer ad performance separately from and alongside brand/creative-led paid social, surfacing which influencers, formats, and hooks are driving results.\n•\nBuild a repeatable system for tracking creator relationships, whitelisting status, content rights, and performance history.\n•\nApply paid media amplification best practices to influencer content, including format, cropping, captions, and CTA placement by platform.\n•\nFeed performance learnings back to the Influencer team to inform which creators and content styles to prioritize for future partnerships.\n•\nPartner with Legal and Medical to ensure influencer content and disclosures meet healthcare marketing compliance requirements.\nYou Have:\n•\nExperience working directly with an influencer team, guiding content creation and editing toward conversion-focused paid outcomes (not just organic reach).\n•\nHands-on experience with Meta Partnership Ads/branded content tools (allowlisting), including permissions setup and troubleshooting.\n•\nHands-on experience running TikTok Spark Ads off creator organic posts.\n•\nWorking knowledge of paid media amplification best practices for influencer and creator content across Meta and TikTok.\n•\nExperience in ecommerce or direct-to-consumer paid social, with the analytical skills to manage budget, measure performance, and optimize toward efficiency targets.\n•\nStrong cross-functional collaboration skills — you can work fluidly between creative/influencer partners and performance media teams.\n•\nComfort with lightweight content editing/review to keep creator content on-brand and platform-ready ahead of launch.\nNice to Have:\n•\nExperience in telehealth, healthcare, wellness, or another regulated or highly-compliant advertising category.\n•\nFamiliarity with influencer/creator management platforms (e.g., Grin, Aspire, CreatorIQ).\n•\nBasic video editing skills (CapCut, Premiere, or similar) to guide or make quick creative tweaks.\n•\nExperience testing and scaling UGC or creator content beyond influencer-specific programs.\nOur Benefits (there are more but here are some highlights):\n•\nCompetitive salary & equity compensation for full-time roles\n•\nUnlimited PTO, company holidays, and quarterly mental health days\n•\nComprehensive health benefits including medical, dental & vision, and parental leave\n•\nEmployee Stock Purchase Program (ESPP)\n•\n401k benefits with employer matching contribution\n•\nOffsite team retreats\nWe are committed to building a workforce that reflects diverse perspectives and prioritizes ethics, wellness, and a strong sense of belonging. If you're excited about this role, we encourage you to apply—even if you're not sure if your background or experience is a perfect match.\nHims considers all qualified applicants for employment, including applicants with arrest or conviction records, in accordance with the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance, the California Fair Chance Act, and any similar state or local fair chance laws.\nIt is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability.\nHims & Hers is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If you need assistance or an accommodation due to a disability, please contact us at accommodations@forhims.com and describe the needed accommodation. Your privacy is important to us, and any information you share will only be used for the legitimate purpose of considering your request for accommodation. Hims & Hers gives consideration to all qualified applicants without regard to any protected status, including disability. Please do not send resumes to this email address.\nTo learn more about how we collect, use, retain, and disclose Personal Information, please visit our Global Candidate Privacy Statement .",
    "tags": [
-    "javascript",
-    "react",
-    "web development",
-    "sql",
-    "open source",
-    "teaching",
-    "software engineering",
-    "coding",
+    "video",
+    "social media",
     "product",
-    "startup"
+    "policy",
+    "privacy",
+    "craft",
+    "merchandising",
+    "brand",
+    "history"
    ],
    "rep": "job",
    "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-04T21:31:38.056Z",
-   "repNote": "no posts calling “Supabase” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-16)",
-   "firstSeen": "2026-12-04T22:02:05.481Z"
+   "checked": "2026-12-05T21:20:59.116Z",
+   "repNote": "no posts calling “hims &#038; hers” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-05)",
+   "firstSeen": "2026-12-05T21:28:24.534Z"
   },
   {
-   "id": "f-1l9f4y0",
-   "title": "AI Trainers Network - Vietnamese",
+   "id": "f-1vccfe",
+   "title": "AI Trainers Network - English (Unites States)",
    "org": "Welo Global",
-   "url": "https://jobicy.com/jobs/158808-ai-trainers-network-vietnamese",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "job",
-   "jobType": "Full-Time",
-   "fields": [
-    "tech"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Anywhere",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-04T03:29:50+00:00",
-   "blurb": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in…",
-   "fullText": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries.\nAt Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter AI through the power of human contribution, offering limitless opportunities for our global community to grow, contribute, and work on their terms.\nAre you detail-oriented and curious about tech?\nWelo Data is building a global network of linguists, language enthusiasts, and culturally aware contributors to shape safer, smarter AI.\nBy joining our talent community, you’ll be first in line for flexible, remote projects in annotation, evaluation, and prompt creation—always on your terms.\nNote: This is not an active job opening. By applying, you’ll join our global contributor network. When a project aligns with your skills and availability, we’ll reach out with all the details, including scope, timeline, and compensation.\nWhat You’ll Need\n- Native or near-native fluency in Vietnamese\n- Based in: Vietnam\n- English proficiency\n- Comfortable with digital tools\n- Detail-oriented and curious\nWhy Join Us?\n🚀 Limitless You – Work when and where you want, with room to grow\n🤖 Limitless AI – Contribute to smarter, more inclusive AI\n🌎 Be Part of Us – Join a global, supportive community\nAbout our projects:\nWelo Data projects vary by scope and complexity, but all play a role in building more accurate, inclusive, and human-centered AI.\nDepending on your skills, you might:\n📝 Annotate or label text, images, or audio to train AI systems\n🔍 Evaluate search results, ads, or chatbot responses for quality and relevance\n💬 Create and test prompts to improve large language models (LLMs)\n🌍 Ensure content reflects cultural, linguistic, or industry-specific accuracy\nSome projects last a few days; others may extend over several weeks. Before each one, you’ll receive clear details on tasks, timelines, and compensation, so you can decide what works best for you.\nHow to Apply?\nClick the “Apply” button on our website to fill out a short form and join our talent database. It only takes a few minutes to get started and become part of our growing community.\n📬 Questions?\nIf you have any questions about the process, feel free to contact us at TalentRequests@welocalize.com .\nCompensation\nAdditional Information",
-   "tags": [
-    "data",
-    "web development",
-    "sql",
-    "ai",
-    "brand"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-04T21:31:38.056Z",
-   "repNote": "no posts calling “Welo Global” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-21)",
-   "firstSeen": "2026-12-04T22:02:05.481Z"
-  },
-  {
-   "id": "f-gbbt07",
-   "title": "AI Trainers Network - Uzbek",
-   "org": "Welo Global",
-   "url": "https://jobicy.com/jobs/158807-ai-trainers-network-uzbek",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "job",
-   "jobType": "Full-Time",
-   "fields": [
-    "tech"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Anywhere",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-04T03:29:48+00:00",
-   "blurb": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in…",
-   "fullText": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries.\nAt Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter AI through the power of human contribution, offering limitless opportunities for our global community to grow, contribute, and work on their terms.\nAre you detail-oriented and curious about tech?\nWelo Data is building a global network of linguists, language enthusiasts, and culturally aware contributors to shape safer, smarter AI.\nBy joining our talent community, you’ll be first in line for flexible, remote projects in annotation, evaluation, and prompt creation—always on your terms.\nNote: This is not an active job opening. By applying, you’ll join our global contributor network. When a project aligns with your skills and availability, we’ll reach out with all the details, including scope, timeline, and compensation.\nWhat You’ll Need\n- Native or near-native fluency in Uzbek\n- Based in: Uzbekistan , Remote\n- English proficiency\n- Comfortable with digital tools\n- Detail-oriented and curious\nWhy Join Us?\n🚀 Limitless You – Work when and where you want, with room to grow\n🤖 Limitless AI – Contribute to smarter, more inclusive AI\n🌎 Be Part of Us – Join a global, supportive community\nAbout our projects:\nWelo Data projects vary by scope and complexity, but all play a role in building more accurate, inclusive, and human-centered AI.\nDepending on your skills, you might:\n📝 Annotate or label text, images, or audio to train AI systems\n🔍 Evaluate search results, ads, or chatbot responses for quality and relevance\n💬 Create and test prompts to improve large language models (LLMs)\n🌍 Ensure content reflects cultural, linguistic, or industry-specific accuracy\nSome projects last a few days; others may extend over several weeks. Before each one, you’ll receive clear details on tasks, timelines, and compensation, so you can decide what works best for you.\nHow to Apply?\nClick the “Apply” button on our website to fill out a short form and join our talent database. It only takes a few minutes to get started and become part of our growing community.\n📬 Questions?\nIf you have any questions about the process, feel free to contact us at TalentRequests@welocalize.com .\nCompensation\nAdditional Information",
-   "tags": [
-    "data",
-    "web development",
-    "sql",
-    "ai",
-    "brand"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-04T21:31:38.056Z",
-   "repNote": "no posts calling “Welo Global” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-21)",
-   "firstSeen": "2026-12-04T22:02:05.481Z"
-  },
-  {
-   "id": "f-hjl1pz",
-   "title": "AI Trainers Network - Ukrainian",
-   "org": "Welo Global",
-   "url": "https://jobicy.com/jobs/158806-ai-trainers-network-ukrainian",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "job",
-   "jobType": "Full-Time",
-   "fields": [
-    "tech"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Anywhere",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-04T03:29:46+00:00",
-   "blurb": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in…",
-   "fullText": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries.\nAt Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter AI through the power of human contribution, offering limitless opportunities for our global community to grow, contribute, and work on their terms.\nAre you detail-oriented and curious about tech?\nWelo Data is building a global network of linguists, language enthusiasts, and culturally aware contributors to shape safer, smarter AI.\nBy joining our talent community, you’ll be first in line for flexible, remote projects in annotation, evaluation, and prompt creation—always on your terms.\nNote: This is not an active job opening. By applying, you’ll join our global contributor network. When a project aligns with your skills and availability, we’ll reach out with all the details, including scope, timeline, and compensation.\nWhat You’ll Need\n- Native or near-native fluency in Ukrainian\n- Based in: Poland, Spain, Czech Republic\n- English proficiency\n- Comfortable with digital tools\n- Detail-oriented and curious\nWhy Join Us?\n🚀 Limitless You – Work when and where you want, with room to grow\n🤖 Limitless AI – Contribute to smarter, more inclusive AI\n🌎 Be Part of Us – Join a global, supportive community\nAbout our projects:\nWelo Data projects vary by scope and complexity, but all play a role in building more accurate, inclusive, and human-centered AI.\nDepending on your skills, you might:\n📝 Annotate or label text, images, or audio to train AI systems\n🔍 Evaluate search results, ads, or chatbot responses for quality and relevance\n💬 Create and test prompts to improve large language models (LLMs)\n🌍 Ensure content reflects cultural, linguistic, or industry-specific accuracy\nSome projects last a few days; others may extend over several weeks. Before each one, you’ll receive clear details on tasks, timelines, and compensation, so you can decide what works best for you.\nHow to Apply?\nClick the “Apply” button on our website to fill out a short form and join our talent database. It only takes a few minutes to get started and become part of our growing community.\n📬 Questions?\nIf you have any questions about the process, feel free to contact us at TalentRequests@welocalize.com .\nCompensation\nAdditional Information",
-   "tags": [
-    "data",
-    "web development",
-    "sql",
-    "ai",
-    "brand"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-04T21:31:38.056Z",
-   "repNote": "no posts calling “Welo Global” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-21)",
-   "firstSeen": "2026-12-04T22:02:05.481Z"
-  },
-  {
-   "id": "f-1i9tozs",
-   "title": "AI Trainers Network - Twi",
-   "org": "Welo Global",
-   "url": "https://jobicy.com/jobs/158805-ai-trainers-network-twi",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "job",
-   "jobType": "Full-Time",
-   "fields": [
-    "tech"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Anywhere",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-04T03:29:44+00:00",
-   "blurb": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in…",
-   "fullText": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries.\nAt Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter AI through the power of human contribution, offering limitless opportunities for our global community to grow, contribute, and work on their terms.\nAre you detail-oriented and curious about tech?\nWelo Data is building a global network of linguists, language enthusiasts, and culturally aware contributors to shape safer, smarter AI.\nBy joining our talent community, you’ll be first in line for flexible, remote projects in annotation, evaluation, and prompt creation—always on your terms.\nNote: This is not an active job opening. By applying, you’ll join our global contributor network. When a project aligns with your skills and availability, we’ll reach out with all the details, including scope, timeline, and compensation.\nWhat You’ll Need\n- Native or near-native fluency in Twi\n- Based in: Worldwide , Remote\n- English proficiency\n- Comfortable with digital tools\n- Detail-oriented and curious\nWhy Join Us?\n🚀 Limitless You – Work when and where you want, with room to grow\n🤖 Limitless AI – Contribute to smarter, more inclusive AI\n🌎 Be Part of Us – Join a global, supportive community\nAbout our projects:\nWelo Data projects vary by scope and complexity, but all play a role in building more accurate, inclusive, and human-centered AI.\nDepending on your skills, you might:\n📝 Annotate or label text, images, or audio to train AI systems\n🔍 Evaluate search results, ads, or chatbot responses for quality and relevance\n💬 Create and test prompts to improve large language models (LLMs)\n🌍 Ensure content reflects cultural, linguistic, or industry-specific accuracy\nSome projects last a few days; others may extend over several weeks. Before each one, you’ll receive clear details on tasks, timelines, and compensation, so you can decide what works best for you.\nHow to Apply?\nClick the “Apply” button on our website to fill out a short form and join our talent database. It only takes a few minutes to get started and become part of our growing community.\n📬 Questions?\nIf you have any questions about the process, feel free to contact us at TalentRequests@welocalize.com .\nCompensation\nAdditional Information",
-   "tags": [
-    "data",
-    "web development",
-    "sql",
-    "ai",
-    "brand"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-04T21:31:38.056Z",
-   "repNote": "no posts calling “Welo Global” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-21)",
-   "firstSeen": "2026-12-04T22:02:05.481Z"
-  },
-  {
-   "id": "f-jjak1p",
-   "title": "AI Trainers Network - Turkish",
-   "org": "Welo Global",
-   "url": "https://jobicy.com/jobs/158804-ai-trainers-network-turkish",
+   "url": "https://jobicy.com/jobs/158874-ai-trainers-network-english-unites-states",
    "source": "Jobicy",
    "sourceUrl": "https://jobicy.com",
    "kind": "contract",
@@ -706,12 +736,12 @@
    ],
    "pay": "paid",
    "where": "remote",
-   "whereNote": "Anywhere",
+   "whereNote": "USA",
    "payNote": "",
    "deadline": null,
-   "date": "2026-12-04T03:29:42+00:00",
+   "date": "2026-12-05T03:06:56+00:00",
    "blurb": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in…",
-   "fullText": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries.\nAt Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter AI through the power of human contribution, offering limitless opportunities for our global community to grow, contribute, and work on their terms.\nAre you detail-oriented and curious about tech?\nWelo Data is building a global network of linguists, language enthusiasts, and culturally aware contributors to shape safer, smarter AI.\nBy joining our talent community, you’ll be first in line for flexible, remote projects in annotation, evaluation, and prompt creation—always on your terms.\nNote: This is not an active job opening. By applying, you’ll join our global contributor network. When a project aligns with your skills and availability, we’ll reach out with all the details, including scope, timeline, and compensation.\nWhat You’ll Need\n- Native or near-native fluency in Turkish\n- Based in: Turkey , Cyprus\n- English proficiency\n- Comfortable with digital tools\n- Detail-oriented and curious\nWhy Join Us?\n🚀 Limitless You – Work when and where you want, with room to grow\n🤖 Limitless AI – Contribute to smarter, more inclusive AI\n🌎 Be Part of Us – Join a global, supportive community\nAbout our projects:\nWelo Data projects vary by scope and complexity, but all play a role in building more accurate, inclusive, and human-centered AI.\nDepending on your skills, you might:\n📝 Annotate or label text, images, or audio to train AI systems\n🔍 Evaluate search results, ads, or chatbot responses for quality and relevance\n💬 Create and test prompts to improve large language models (LLMs)\n🌍 Ensure content reflects cultural, linguistic, or industry-specific accuracy\nSome projects last a few days; others may extend over several weeks. Before each one, you’ll receive clear details on tasks, timelines, and compensation, so you can decide what works best for you.\nHow to Apply?\nClick the “Apply” button on our website to fill out a short form and join our talent database. It only takes a few minutes to get started and become part of our growing community.\n📬 Questions?\nIf you have any questions about the process, feel free to contact us at TalentRequests@welocalize.com .\nCompensation\nAdditional Information",
+   "fullText": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries.\nAt Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter AI through the power of human contribution, offering limitless opportunities for our global community to grow, contribute, and work on their terms.\nAre you detail-oriented and curious about tech?\nWelo Data is building a global network of linguists, language enthusiasts, and culturally aware contributors to shape safer, smarter AI.\nBy joining our talent community, you'll be first in line for flexible, remote projects in annotation, evaluation, and prompt creation—always on your terms.\nNote: This is not an active job opening. By applying, you'll join our global contributor network. When a project aligns with your skills and availability, we'll reach out with all the details, including scope, timeline, and compensation.\nWhat You'll Need\n- Native or near-native fluency in English\n- Based in: United States\n- Comfortable with digital tools\n- Detail-oriented and curious\nWhy Join Us?\n🚀 Limitless You – Work when and where you want, with room to grow\n🤖 Limitless AI – Contribute to smarter, more inclusive AI\n🌎 Be Part of Us – Join a global, supportive community\nAbout our projects:\nWelo Data projects vary by scope and complexity, but all play a role in building more accurate, inclusive, and human-centered AI.\nDepending on your skills, you might:\n📝 Annotate or label text, images, or audio to train AI systems\n🔍 Evaluate search results, ads, or chatbot responses for quality and relevance\n💬 Create and test prompts to improve large language models (LLMs)\n🌍 Ensure content reflects cultural, linguistic, or industry-specific accuracy\nSome projects last a few days; others may extend over several weeks. Before each one, you'll receive clear details on tasks, timelines, and compensation, so you can decide what works best for you.\nHow to Apply?\nClick the “Apply” button on our website to fill out a short form and join our talent database. It only takes a few minutes to get started and become part of our growing community.\n📬 Questions?\nIf you have any questions about the process, feel free to contact us at TalentRequests@welocalize.com .\nCompensation\nAdditional Information",
    "tags": [
     "data",
     "web development",
@@ -721,537 +751,78 @@
    ],
    "rep": "job",
    "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-04T21:31:38.056Z",
+   "checked": "2026-12-05T21:20:59.116Z",
    "repNote": "no posts calling “Welo Global” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-21)",
-   "firstSeen": "2026-12-04T22:02:05.481Z"
+   "firstSeen": "2026-12-05T21:28:24.534Z"
   },
   {
-   "id": "f-1o3uxaw",
-   "title": "AI Trainers Network - Thai",
-   "org": "Welo Global",
-   "url": "https://jobicy.com/jobs/158803-ai-trainers-network-thai",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "contract",
-   "jobType": "Contract",
-   "fields": [
-    "tech"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Anywhere",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-04T03:29:40+00:00",
-   "blurb": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in…",
-   "fullText": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries.\nAt Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter AI through the power of human contribution, offering limitless opportunities for our global community to grow, contribute, and work on their terms.\nAre you detail-oriented and curious about tech?\nWelo Data is building a global network of linguists, language enthusiasts, and culturally aware contributors to shape safer, smarter AI.\nBy joining our talent community, you’ll be first in line for flexible, remote projects in annotation, evaluation, and prompt creation—always on your terms.\nNote: This is not an active job opening. By applying, you’ll join our global contributor network. When a project aligns with your skills and availability, we’ll reach out with all the details, including scope, timeline, and compensation.\nWhat You’ll Need\n- Native or near-native fluency in Thai\n- Based in: Thailand, Laos\n- English proficiency\n- Comfortable with digital tools\n- Detail-oriented and curious\nWhy Join Us?\n🚀 Limitless You – Work when and where you want, with room to grow\n🤖 Limitless AI – Contribute to smarter, more inclusive AI\n🌎 Be Part of Us – Join a global, supportive community\nAbout our projects:\nWelo Data projects vary by scope and complexity, but all play a role in building more accurate, inclusive, and human-centered AI.\nDepending on your skills, you might:\n📝 Annotate or label text, images, or audio to train AI systems\n🔍 Evaluate search results, ads, or chatbot responses for quality and relevance\n💬 Create and test prompts to improve large language models (LLMs)\n🌍 Ensure content reflects cultural, linguistic, or industry-specific accuracy\nSome projects last a few days; others may extend over several weeks. Before each one, you’ll receive clear details on tasks, timelines, and compensation, so you can decide what works best for you.\nHow to Apply?\nClick the “Apply” button on our website to fill out a short form and join our talent database. It only takes a few minutes to get started and become part of our growing community.\n📬 Questions?\nIf you have any questions about the process, feel free to contact us at TalentRequests@welocalize.com .\nCompensation\nAdditional Information",
-   "tags": [
-    "data",
-    "web development",
-    "sql",
-    "ai",
-    "brand"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-04T21:31:38.056Z",
-   "repNote": "no posts calling “Welo Global” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-21)",
-   "firstSeen": "2026-12-04T22:02:05.481Z"
-  },
-  {
-   "id": "f-tm6mog",
-   "title": "AI Trainers Network - Tagalog",
-   "org": "Welo Global",
-   "url": "https://jobicy.com/jobs/158802-ai-trainers-network-tagalog",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "contract",
-   "jobType": "Contract",
-   "fields": [
-    "tech"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Anywhere",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-04T03:29:38+00:00",
-   "blurb": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in…",
-   "fullText": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries.\nAt Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter AI through the power of human contribution, offering limitless opportunities for our global community to grow, contribute, and work on their terms.\nAre you detail-oriented and curious about tech?\nWelo Data is building a global network of linguists, language enthusiasts, and culturally aware contributors to shape safer, smarter AI.\nBy joining our talent community, you’ll be first in line for flexible, remote projects in annotation, evaluation, and prompt creation—always on your terms.\nNote: This is not an active job opening. By applying, you’ll join our global contributor network. When a project aligns with your skills and availability, we’ll reach out with all the details, including scope, timeline, and compensation.\nWhat You’ll Need\n- Native or near-native fluency in Tagalog\n- Based in: Worldwide, Remote\n- English proficiency\n- Comfortable with digital tools\n- Detail-oriented and curious\nWhy Join Us?\n🚀 Limitless You – Work when and where you want, with room to grow\n🤖 Limitless AI – Contribute to smarter, more inclusive AI\n🌎 Be Part of Us – Join a global, supportive community\nAbout our projects:\nWelo Data projects vary by scope and complexity, but all play a role in building more accurate, inclusive, and human-centered AI.\nDepending on your skills, you might:\n📝 Annotate or label text, images, or audio to train AI systems\n🔍 Evaluate search results, ads, or chatbot responses for quality and relevance\n💬 Create and test prompts to improve large language models (LLMs)\n🌍 Ensure content reflects cultural, linguistic, or industry-specific accuracy\nSome projects last a few days; others may extend over several weeks. Before each one, you’ll receive clear details on tasks, timelines, and compensation, so you can decide what works best for you.\nHow to Apply?\nClick the “Apply” button on our website to fill out a short form and join our talent database. It only takes a few minutes to get started and become part of our growing community.\n📬 Questions?\nIf you have any questions about the process, feel free to contact us at TalentRequests@welocalize.com .\nCompensation\nAdditional Information",
-   "tags": [
-    "data",
-    "web development",
-    "sql",
-    "ai",
-    "brand"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-04T21:31:38.056Z",
-   "repNote": "no posts calling “Welo Global” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-21)",
-   "firstSeen": "2026-12-04T22:02:05.481Z"
-  },
-  {
-   "id": "f-y2yvuv",
-   "title": "AI Trainers Network - Swedish",
-   "org": "Welo Global",
-   "url": "https://jobicy.com/jobs/158801-ai-trainers-network-swedish",
+   "id": "f-zoeitt",
+   "title": "Engineering Manager - Public Cloud, Python, Golang",
+   "org": "Canonical",
+   "url": "https://jobicy.com/jobs/149985-engineering-manager-public-cloud-python-golang",
    "source": "Jobicy",
    "sourceUrl": "https://jobicy.com",
    "kind": "job",
    "jobType": "Full-Time",
    "fields": [
-    "tech"
+    "tech",
+    "art",
+    "research"
    ],
    "pay": "paid",
    "where": "remote",
-   "whereNote": "Anywhere",
+   "whereNote": "EMEA,  LATAM,  Canada,  USA",
    "payNote": "",
    "deadline": null,
-   "date": "2026-12-04T03:29:36+00:00",
-   "blurb": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in…",
-   "fullText": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries.\nAt Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter AI through the power of human contribution, offering limitless opportunities for our global community to grow, contribute, and work on their terms.\nAre you detail-oriented and curious about tech?\nWelo Data is building a global network of linguists, language enthusiasts, and culturally aware contributors to shape safer, smarter AI.\nBy joining our talent community, you’ll be first in line for flexible, remote projects in annotation, evaluation, and prompt creation—always on your terms.\nNote: This is not an active job opening. By applying, you’ll join our global contributor network. When a project aligns with your skills and availability, we’ll reach out with all the details, including scope, timeline, and compensation.\nWhat You’ll Need\n- Native or near-native fluency in Swedish\n- Based in: Sweden, Finland, United Kingdom, Spain, France\n- English proficiency\n- Comfortable with digital tools\n- Detail-oriented and curious\nWhy Join Us?\n🚀 Limitless You – Work when and where you want, with room to grow\n🤖 Limitless AI – Contribute to smarter, more inclusive AI\n🌎 Be Part of Us – Join a global, supportive community\nAbout our projects:\nWelo Data projects vary by scope and complexity, but all play a role in building more accurate, inclusive, and human-centered AI.\nDepending on your skills, you might:\n📝 Annotate or label text, images, or audio to train AI systems\n🔍 Evaluate search results, ads, or chatbot responses for quality and relevance\n💬 Create and test prompts to improve large language models (LLMs)\n🌍 Ensure content reflects cultural, linguistic, or industry-specific accuracy\nSome projects last a few days; others may extend over several weeks. Before each one, you’ll receive clear details on tasks, timelines, and compensation, so you can decide what works best for you.\nHow to Apply?\nClick the “Apply” button on our website to fill out a short form and join our talent database. It only takes a few minutes to get started and become part of our growing community.\n📬 Questions?\nIf you have any questions about the process, feel free to contact us at TalentRequests@welocalize.com .\nCompensation\nAdditional Information",
+   "date": "2026-12-05T03:06:19+00:00",
+   "blurb": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data…",
+   "fullText": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution.\nThe company is founder-led, profitable, and growing.\nWe are hiring an Engineering Manager to lead one of our teams that work closely with Amazon, Microsoft, Google and other world-class cloud partners to optimize Ubuntu for their infrastructure. Our team builds, tests, and publishes the base Ubuntu images used by millions to ensure optimal performance and security in their cloud estate. We aim to deliver the very best public cloud VM experience, as well as specialized images for specific purposes on each cloud. Our goal is to celebrate and enable their particular points of differentiation on their clouds, while also ensure a common operating experience for their users.\nAs an engineering manager you need to bring both technical and management skills to the leadership of your team. You will also need to represent the team in direct partner engagement. You’ll be responsible for the stability and functionality that our cloud users have come to expect. You will strive to automate the delivery of existing and new Ubuntu image products applied to all modern workloads from web servers to GPU-aided AI for servers, VM’s and containers.\nAs an engineering manager at Canonical your primary responsibility is to the people you support: ensuring that they are growing as engineers, doing valuable work, and generally having a great time at Canonical. As a lead for strong engineers, technical leadership and a solid background in software development is a must, so that you’re able to challenge and grow your team members. You will have the opportunity to influence the culture, facilitate technical delivery, and work with your team on strategy and execution.\nWe work in Python and Golang, and expect engineering managers to be fluent in the language, architecture and components that their team is building with. Code reviews and architectural leadership are part of the job. As manager, the commitment to healthy engineering practices, documentation, quality and performance optimisation are equally important technical responsibilities, as is the requirement for fair and clear management, and the obligation to ensure a high performing team.\nThe role entails\n• Build and lead a team of engineers in your and similar timezones\n• Develop talent through coaching, mentoring, feedback and hands-on career development\n• Demonstrate sound engineering principles and directly contribute toward your team’s goals\n• Set and manage expectations with other engineering teams, management, and external stakeholders\n• Lead modern, agile software development practices\n• Ensure a healthy, collaborative engineering culture in line with the company values\n• Be an active part of the leadership team and collaborate with other leaders in the organisation\n• Build automated, highly reliable image delivery, testing and publication pipelines\n• Engage with many other teams at Canonical, as well as the open source community and commercial partners\n• Work from home with global travel up to 15% for internal and external events\nWhat we are looking for in you\n• You love to mentor, develop and grow people, and have a track record of doing it\n• You are knowledgeable and passionate about software development\n• You are focused on success and the delivery of timely, high quality software\n• You have experience and commitment to agile development methodologies\n• You have a Bachelor’s or equivalent in Computer Science, STEM or similar degree\n• Software development experience in Python or Golang\n• Effective written and verbal communication skills\n• Practical experience with at least one of Microsoft Azure, Google Cloud, or AWS\nWhat we offer colleagues\nWe consider geographical location, experience, and performance in shaping compensation worldwide. We revisit compensation annually (and more often for graduates and associates) to ensure we recognize outstanding performance. In addition to base pay, we offer a performance-driven annual bonus or commission. We provide all team members with additional benefits which reflect our values and ideals. We balance our programs to meet local needs and ensure fairness globally.\n• Distributed work environment with twice-yearly team sprints in person\n• Personal learning and development budget of USD 2,000 per year\n• Annual compensation review\n• Recognition rewards\n• Annual holiday leave\n• Maternity and paternity leave\n• Team Member Assistance Program & Wellness Platform\n• Opportunity to travel to new locations to meet colleagues\n• Priority Pass and travel upgrades for long-haul company events\nAbout Canonical\nCanonical is a pioneering tech firm at the forefront of the global move to open source. As the company that publishes Ubuntu, one of the most important open-source projects and the platform for AI, IoT, and the cloud, we are changing the world of software. We recruit on a global basis and set a very high standard for people joining the company. We expect excellence; in order to succeed, we need to be the best at what we do. Most colleagues at Canonical have worked from home since our inception in 2004.​ Working here is a step into the future and will challenge you to think differently, work smarter, learn new skills, and raise your game.\nCanonical is an equal opportunity employer\nWe are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products. Whatever your identity, we will give your application fair consideration.\n#LI-remote",
    "tags": [
+    "mentoring",
+    "software engineering",
     "data",
-    "web development",
-    "sql",
+    "open source",
+    "python",
+    "coding",
     "ai",
-    "brand"
+    "privacy",
+    "startup",
+    "writing"
    ],
    "rep": "job",
    "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-04T21:31:38.056Z",
-   "repNote": "no posts calling “Welo Global” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-21)",
-   "firstSeen": "2026-12-04T22:02:05.481Z"
+   "checked": "2026-12-05T21:20:59.116Z",
+   "repNote": "no posts calling “Canonical” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-18)",
+   "firstSeen": "2026-12-05T21:28:24.534Z"
   },
   {
-   "id": "f-r5bgqj",
-   "title": "AI Trainers Network - Welsh",
-   "org": "Welo Global",
-   "url": "https://jobicy.com/jobs/158809-ai-trainers-network-welsh",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
+   "id": "f-h1m1jn",
+   "title": "Software Engineer 1 - Backend",
+   "org": "Affirm",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8222697003",
+   "source": "SimplifyJobs new-grad list",
+   "sourceUrl": "https://github.com/SimplifyJobs/New-Grad-Positions",
    "kind": "job",
-   "jobType": "Full-Time",
+   "jobType": "",
    "fields": [
     "tech"
    ],
    "pay": "paid",
    "where": "remote",
-   "whereNote": "Anywhere",
+   "whereNote": "Remote in USA",
    "payNote": "",
    "deadline": null,
-   "date": "2026-12-04T03:29:23+00:00",
-   "blurb": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in…",
-   "fullText": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries.\nAt Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter AI through the power of human contribution, offering limitless opportunities for our global community to grow, contribute, and work on their terms.\nAre you detail-oriented and curious about tech?\nWelo Data is building a global network of linguists, language enthusiasts, and culturally aware contributors to shape safer, smarter AI.\nBy joining our talent community, you’ll be first in line for flexible, remote projects in annotation, evaluation, and prompt creation—always on your terms.\nNote: This is not an active job opening. By applying, you’ll join our global contributor network. When a project aligns with your skills and availability, we’ll reach out with all the details, including scope, timeline, and compensation.\nWhat You’ll Need\n- Native or near-native fluency in Welsh\n- Based in: United Kingdom , Remote\n- English proficiency\n- Comfortable with digital tools\n- Detail-oriented and curious\nWhy Join Us?\n🚀 Limitless You – Work when and where you want, with room to grow\n🤖 Limitless AI – Contribute to smarter, more inclusive AI\n🌎 Be Part of Us – Join a global, supportive community\nAbout our projects:\nWelo Data projects vary by scope and complexity, but all play a role in building more accurate, inclusive, and human-centered AI.\nDepending on your skills, you might:\n📝 Annotate or label text, images, or audio to train AI systems\n🔍 Evaluate search results, ads, or chatbot responses for quality and relevance\n💬 Create and test prompts to improve large language models (LLMs)\n🌍 Ensure content reflects cultural, linguistic, or industry-specific accuracy\nSome projects last a few days; others may extend over several weeks. Before each one, you’ll receive clear details on tasks, timelines, and compensation, so you can decide what works best for you.\nHow to Apply?\nClick the “Apply” button on our website to fill out a short form and join our talent database. It only takes a few minutes to get started and become part of our growing community.\n📬 Questions?\nIf you have any questions about the process, feel free to contact us at TalentRequests@welocalize.com .\nCompensation\nAdditional Information",
+   "date": "2026-12-04T19:22:46.000Z",
+   "blurb": "Software role for new",
+   "fullText": "Software role for new grads.",
    "tags": [
-    "data",
-    "web development",
-    "sql",
-    "ai",
-    "brand"
+    "software engineering"
    ],
    "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-04T21:31:38.056Z",
-   "repNote": "no posts calling “Welo Global” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-21)",
-   "firstSeen": "2026-12-04T22:02:05.481Z"
-  },
-  {
-   "id": "f-12ym47q",
-   "title": "AI Trainers Network - Maori",
-   "org": "Welo Global",
-   "url": "https://jobicy.com/jobs/158788-ai-trainers-network-maori",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "job",
-   "jobType": "Full-Time",
-   "fields": [
-    "tech"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Anywhere",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-04T03:29:21+00:00",
-   "blurb": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in…",
-   "fullText": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries.\nAt Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter AI through the power of human contribution, offering limitless opportunities for our global community to grow, contribute, and work on their terms.\nAre you detail-oriented and curious about tech?\nWelo Data is building a global network of linguists, language enthusiasts, and culturally aware contributors to shape safer, smarter AI.\nBy joining our talent community, you’ll be first in line for flexible, remote projects in annotation, evaluation, and prompt creation—always on your terms.\nNote: This is not an active job opening. By applying, you’ll join our global contributor network. When a project aligns with your skills and availability, we’ll reach out with all the details, including scope, timeline, and compensation.\nWhat You’ll Need\n- Native or near-native fluency in Maori\n- Based in: Worldwide , Remote\n- English proficiency\n- Comfortable with digital tools\n- Detail-oriented and curious\nWhy Join Us?\n🚀 Limitless You – Work when and where you want, with room to grow\n🤖 Limitless AI – Contribute to smarter, more inclusive AI\n🌎 Be Part of Us – Join a global, supportive community\nAbout our projects:\nWelo Data projects vary by scope and complexity, but all play a role in building more accurate, inclusive, and human-centered AI.\nDepending on your skills, you might:\n📝 Annotate or label text, images, or audio to train AI systems\n🔍 Evaluate search results, ads, or chatbot responses for quality and relevance\n💬 Create and test prompts to improve large language models (LLMs)\n🌍 Ensure content reflects cultural, linguistic, or industry-specific accuracy\nSome projects last a few days; others may extend over several weeks. Before each one, you’ll receive clear details on tasks, timelines, and compensation, so you can decide what works best for you.\nHow to Apply?\nClick the “Apply” button on our website to fill out a short form and join our talent database. It only takes a few minutes to get started and become part of our growing community.\n📬 Questions?\nIf you have any questions about the process, feel free to contact us at TalentRequests@welocalize.com .\nCompensation\nAdditional Information",
-   "tags": [
-    "data",
-    "web development",
-    "sql",
-    "ai",
-    "brand"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-04T21:31:38.056Z",
-   "repNote": "no posts calling “Welo Global” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-21)",
-   "firstSeen": "2026-12-04T22:02:05.481Z"
-  },
-  {
-   "id": "f-xk3nox",
-   "title": "AI Trainers Network - Malay",
-   "org": "Welo Global",
-   "url": "https://jobicy.com/jobs/158787-ai-trainers-network-malay",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "contract",
-   "jobType": "Contract",
-   "fields": [
-    "tech"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Anywhere",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-04T03:29:19+00:00",
-   "blurb": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in…",
-   "fullText": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries.\nAt Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter AI through the power of human contribution, offering limitless opportunities for our global community to grow, contribute, and work on their terms.\nAre you detail-oriented and curious about tech?\nWelo Data is building a global network of linguists, language enthusiasts, and culturally aware contributors to shape safer, smarter AI.\nBy joining our talent community, you’ll be first in line for flexible, remote projects in annotation, evaluation, and prompt creation—always on your terms.\nNote: This is not an active job opening. By applying, you’ll join our global contributor network. When a project aligns with your skills and availability, we’ll reach out with all the details, including scope, timeline, and compensation.\nWhat You’ll Need\n- Native or near-native fluency in Malay\n- Based in: Malaysia, Indonesia\n- English proficiency\n- Comfortable with digital tools\n- Detail-oriented and curious\nWhy Join Us?\n🚀 Limitless You – Work when and where you want, with room to grow\n🤖 Limitless AI – Contribute to smarter, more inclusive AI\n🌎 Be Part of Us – Join a global, supportive community\nAbout our projects:\nWelo Data projects vary by scope and complexity, but all play a role in building more accurate, inclusive, and human-centered AI.\nDepending on your skills, you might:\n📝 Annotate or label text, images, or audio to train AI systems\n🔍 Evaluate search results, ads, or chatbot responses for quality and relevance\n💬 Create and test prompts to improve large language models (LLMs)\n🌍 Ensure content reflects cultural, linguistic, or industry-specific accuracy\nSome projects last a few days; others may extend over several weeks. Before each one, you’ll receive clear details on tasks, timelines, and compensation, so you can decide what works best for you.\nHow to Apply?\nClick the “Apply” button on our website to fill out a short form and join our talent database. It only takes a few minutes to get started and become part of our growing community.\n📬 Questions?\nIf you have any questions about the process, feel free to contact us at TalentRequests@welocalize.com .\nCompensation\nAdditional Information",
-   "tags": [
-    "data",
-    "web development",
-    "sql",
-    "ai",
-    "brand"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-04T21:31:38.056Z",
-   "repNote": "no posts calling “Welo Global” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-21)",
-   "firstSeen": "2026-12-04T22:02:05.481Z"
-  },
-  {
-   "id": "f-1ceyufb",
-   "title": "AI Trainers Network - Lithuanian",
-   "org": "Welo Global",
-   "url": "https://jobicy.com/jobs/158784-ai-trainers-network-lithuanian",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "contract",
-   "jobType": "Contract",
-   "fields": [
-    "tech"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Anywhere",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-04T03:29:17+00:00",
-   "blurb": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in…",
-   "fullText": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries.\nAt Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter AI through the power of human contribution, offering limitless opportunities for our global community to grow, contribute, and work on their terms.\nAre you detail-oriented and curious about tech?\nWelo Data is building a global network of linguists, language enthusiasts, and culturally aware contributors to shape safer, smarter AI.\nBy joining our talent community, you’ll be first in line for flexible, remote projects in annotation, evaluation, and prompt creation—always on your terms.\nNote: This is not an active job opening. By applying, you’ll join our global contributor network. When a project aligns with your skills and availability, we’ll reach out with all the details, including scope, timeline, and compensation.\nWhat You’ll Need\n- Native or near-native fluency in Lithuanian\n- Based in: Lithuania\n- English proficiency\n- Comfortable with digital tools\n- Detail-oriented and curious\nWhy Join Us?\n🚀 Limitless You – Work when and where you want, with room to grow\n🤖 Limitless AI – Contribute to smarter, more inclusive AI\n🌎 Be Part of Us – Join a global, supportive community\nAbout our projects:\nWelo Data projects vary by scope and complexity, but all play a role in building more accurate, inclusive, and human-centered AI.\nDepending on your skills, you might:\n📝 Annotate or label text, images, or audio to train AI systems\n🔍 Evaluate search results, ads, or chatbot responses for quality and relevance\n💬 Create and test prompts to improve large language models (LLMs)\n🌍 Ensure content reflects cultural, linguistic, or industry-specific accuracy\nSome projects last a few days; others may extend over several weeks. Before each one, you’ll receive clear details on tasks, timelines, and compensation, so you can decide what works best for you.\nHow to Apply?\nClick the “Apply” button on our website to fill out a short form and join our talent database. It only takes a few minutes to get started and become part of our growing community.\n📬 Questions?\nIf you have any questions about the process, feel free to contact us at TalentRequests@welocalize.com .\nCompensation\nAdditional Information",
-   "tags": [
-    "data",
-    "web development",
-    "sql",
-    "ai",
-    "brand"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-04T21:31:38.056Z",
-   "repNote": "no posts calling “Welo Global” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-21)",
-   "firstSeen": "2026-12-04T22:02:05.481Z"
-  },
-  {
-   "id": "f-1nz8tbh",
-   "title": "AI Trainers Network - Slovenian",
-   "org": "Welo Global",
-   "url": "https://jobicy.com/jobs/158797-ai-trainers-network-slovenian",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "contract",
-   "jobType": "Contract",
-   "fields": [
-    "tech"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Anywhere",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-04T03:29:10+00:00",
-   "blurb": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in…",
-   "fullText": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries.\nAt Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter AI through the power of human contribution, offering limitless opportunities for our global community to grow, contribute, and work on their terms.\nAre you detail-oriented and curious about tech?\nWelo Data is building a global network of linguists, language enthusiasts, and culturally aware contributors to shape safer, smarter AI.\nBy joining our talent community, you’ll be first in line for flexible, remote projects in annotation, evaluation, and prompt creation—always on your terms.\nNote: This is not an active job opening. By applying, you’ll join our global contributor network. When a project aligns with your skills and availability, we’ll reach out with all the details, including scope, timeline, and compensation.\nWhat You’ll Need\n- Native or near-native fluency in Slovenian\n- Based in: Slovenia, Italy, Croatia, Spain\n- English proficiency\n- Comfortable with digital tools\n- Detail-oriented and curious\nWhy Join Us?\n🚀 Limitless You – Work when and where you want, with room to grow\n🤖 Limitless AI – Contribute to smarter, more inclusive AI\n🌎 Be Part of Us – Join a global, supportive community\nAbout our projects:\nWelo Data projects vary by scope and complexity, but all play a role in building more accurate, inclusive, and human-centered AI.\nDepending on your skills, you might:\n📝 Annotate or label text, images, or audio to train AI systems\n🔍 Evaluate search results, ads, or chatbot responses for quality and relevance\n💬 Create and test prompts to improve large language models (LLMs)\n🌍 Ensure content reflects cultural, linguistic, or industry-specific accuracy\nSome projects last a few days; others may extend over several weeks. Before each one, you’ll receive clear details on tasks, timelines, and compensation, so you can decide what works best for you.\nHow to Apply?\nClick the “Apply” button on our website to fill out a short form and join our talent database. It only takes a few minutes to get started and become part of our growing community.\n📬 Questions?\nIf you have any questions about the process, feel free to contact us at TalentRequests@welocalize.com .\nCompensation\nAdditional Information",
-   "tags": [
-    "data",
-    "web development",
-    "sql",
-    "ai",
-    "brand"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-04T21:31:38.056Z",
-   "repNote": "no posts calling “Welo Global” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-21)",
-   "firstSeen": "2026-12-04T22:02:05.481Z"
-  },
-  {
-   "id": "f-1x8d43x",
-   "title": "AI Trainers Network - Slovak",
-   "org": "Welo Global",
-   "url": "https://jobicy.com/jobs/158796-ai-trainers-network-slovak",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "job",
-   "jobType": "Full-Time",
-   "fields": [
-    "tech"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Anywhere",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-04T03:29:08+00:00",
-   "blurb": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in…",
-   "fullText": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries.\nAt Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter AI through the power of human contribution, offering limitless opportunities for our global community to grow, contribute, and work on their terms.\nAre you detail-oriented and curious about tech?\nWelo Data is building a global network of linguists, language enthusiasts, and culturally aware contributors to shape safer, smarter AI.\nBy joining our talent community, you’ll be first in line for flexible, remote projects in annotation, evaluation, and prompt creation—always on your terms.\nNote: This is not an active job opening. By applying, you’ll join our global contributor network. When a project aligns with your skills and availability, we’ll reach out with all the details, including scope, timeline, and compensation.\nWhat You’ll Need\n- Native or near-native fluency in Slovak\n- Based in: Slovakia , Czech Republic\n- English proficiency\n- Comfortable with digital tools\n- Detail-oriented and curious\nWhy Join Us?\n🚀 Limitless You – Work when and where you want, with room to grow\n🤖 Limitless AI – Contribute to smarter, more inclusive AI\n🌎 Be Part of Us – Join a global, supportive community\nAbout our projects:\nWelo Data projects vary by scope and complexity, but all play a role in building more accurate, inclusive, and human-centered AI.\nDepending on your skills, you might:\n📝 Annotate or label text, images, or audio to train AI systems\n🔍 Evaluate search results, ads, or chatbot responses for quality and relevance\n💬 Create and test prompts to improve large language models (LLMs)\n🌍 Ensure content reflects cultural, linguistic, or industry-specific accuracy\nSome projects last a few days; others may extend over several weeks. Before each one, you’ll receive clear details on tasks, timelines, and compensation, so you can decide what works best for you.\nHow to Apply?\nClick the “Apply” button on our website to fill out a short form and join our talent database. It only takes a few minutes to get started and become part of our growing community.\n📬 Questions?\nIf you have any questions about the process, feel free to contact us at TalentRequests@welocalize.com .\nCompensation\nAdditional Information",
-   "tags": [
-    "data",
-    "web development",
-    "sql",
-    "ai",
-    "brand"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-04T21:31:38.056Z",
-   "repNote": "no posts calling “Welo Global” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-21)",
-   "firstSeen": "2026-12-04T22:02:05.481Z"
-  },
-  {
-   "id": "f-itg4bk",
-   "title": "AI Trainers Network - Serbian",
-   "org": "Welo Global",
-   "url": "https://jobicy.com/jobs/158795-ai-trainers-network-serbian",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "job",
-   "jobType": "Full-Time",
-   "fields": [
-    "tech"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Anywhere",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-04T03:29:06+00:00",
-   "blurb": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in…",
-   "fullText": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries.\nAt Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter AI through the power of human contribution, offering limitless opportunities for our global community to grow, contribute, and work on their terms.\nAre you detail-oriented and curious about tech?\nWelo Data is building a global network of linguists, language enthusiasts, and culturally aware contributors to shape safer, smarter AI.\nBy joining our talent community, you’ll be first in line for flexible, remote projects in annotation, evaluation, and prompt creation—always on your terms.\nNote: This is not an active job opening. By applying, you’ll join our global contributor network. When a project aligns with your skills and availability, we’ll reach out with all the details, including scope, timeline, and compensation.\nWhat You’ll Need\n- Native or near-native fluency in Serbian\n- Based in: Serbia, Bosnia & Herzegovina, North Macedonia\n- English proficiency\n- Comfortable with digital tools\n- Detail-oriented and curious\nWhy Join Us?\n🚀 Limitless You – Work when and where you want, with room to grow\n🤖 Limitless AI – Contribute to smarter, more inclusive AI\n🌎 Be Part of Us – Join a global, supportive community\nAbout our projects:\nWelo Data projects vary by scope and complexity, but all play a role in building more accurate, inclusive, and human-centered AI.\nDepending on your skills, you might:\n📝 Annotate or label text, images, or audio to train AI systems\n🔍 Evaluate search results, ads, or chatbot responses for quality and relevance\n💬 Create and test prompts to improve large language models (LLMs)\n🌍 Ensure content reflects cultural, linguistic, or industry-specific accuracy\nSome projects last a few days; others may extend over several weeks. Before each one, you’ll receive clear details on tasks, timelines, and compensation, so you can decide what works best for you.\nHow to Apply?\nClick the “Apply” button on our website to fill out a short form and join our talent database. It only takes a few minutes to get started and become part of our growing community.\n📬 Questions?\nIf you have any questions about the process, feel free to contact us at TalentRequests@welocalize.com .\nCompensation\nAdditional Information",
-   "tags": [
-    "data",
-    "web development",
-    "sql",
-    "ai",
-    "brand"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-04T21:31:38.056Z",
-   "repNote": "no posts calling “Welo Global” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-21)",
-   "firstSeen": "2026-12-04T22:02:05.481Z"
-  },
-  {
-   "id": "f-1so57jh",
-   "title": "AI Trainers Network - Portuguese",
-   "org": "Welo Global",
-   "url": "https://jobicy.com/jobs/158793-ai-trainers-network-portuguese",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "contract",
-   "jobType": "Contract",
-   "fields": [
-    "tech"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Anywhere",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-04T03:29:04+00:00",
-   "blurb": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in…",
-   "fullText": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries.\nAt Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter AI through the power of human contribution, offering limitless opportunities for our global community to grow, contribute, and work on their terms.\nAre you detail-oriented and curious about tech?\nWelo Data is building a global network of linguists, language enthusiasts, and culturally aware contributors to shape safer, smarter AI.\nBy joining our talent community, you’ll be first in line for flexible, remote projects in annotation, evaluation, and prompt creation—always on your terms.\nNote: This is not an active job opening. By applying, you’ll join our global contributor network. When a project aligns with your skills and availability, we’ll reach out with all the details, including scope, timeline, and compensation.\nWhat You’ll Need\n- Native or near-native fluency in Portuguese\n- Based in: Brazil, Portugal\n- English proficiency\n- Comfortable with digital tools\n- Detail-oriented and curious\nWhy Join Us?\n🚀 Limitless You – Work when and where you want, with room to grow\n🤖 Limitless AI – Contribute to smarter, more inclusive AI\n🌎 Be Part of Us – Join a global, supportive community\nAbout our projects:\nWelo Data projects vary by scope and complexity, but all play a role in building more accurate, inclusive, and human-centered AI.\nDepending on your skills, you might:\n📝 Annotate or label text, images, or audio to train AI systems\n🔍 Evaluate search results, ads, or chatbot responses for quality and relevance\n💬 Create and test prompts to improve large language models (LLMs)\n🌍 Ensure content reflects cultural, linguistic, or industry-specific accuracy\nSome projects last a few days; others may extend over several weeks. Before each one, you’ll receive clear details on tasks, timelines, and compensation, so you can decide what works best for you.\nHow to Apply?\nClick the “Apply” button on our website to fill out a short form and join our talent database. It only takes a few minutes to get started and become part of our growing community.\n📬 Questions?\nIf you have any questions about the process, feel free to contact us at TalentRequests@welocalize.com .\nCompensation\nAdditional Information",
-   "tags": [
-    "data",
-    "web development",
-    "sql",
-    "ai",
-    "brand"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-04T21:31:38.056Z",
-   "repNote": "no posts calling “Welo Global” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-21)",
-   "firstSeen": "2026-12-04T22:02:05.481Z"
-  },
-  {
-   "id": "f-1sg93ig",
-   "title": "AI Trainers Network - Polish",
-   "org": "Welo Global",
-   "url": "https://jobicy.com/jobs/158792-ai-trainers-network-polish",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "job",
-   "jobType": "Full-Time",
-   "fields": [
-    "tech"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Anywhere",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-04T03:29:02+00:00",
-   "blurb": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in…",
-   "fullText": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries.\nAt Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter AI through the power of human contribution, offering limitless opportunities for our global community to grow, contribute, and work on their terms.\nAre you detail-oriented and curious about tech?\nWelo Data is building a global network of linguists, language enthusiasts, and culturally aware contributors to shape safer, smarter AI.\nBy joining our talent community, you’ll be first in line for flexible, remote projects in annotation, evaluation, and prompt creation—always on your terms.\nNote: This is not an active job opening. By applying, you’ll join our global contributor network. When a project aligns with your skills and availability, we’ll reach out with all the details, including scope, timeline, and compensation.\nWhat You’ll Need\n- Native or near-native fluency in Polish\n- Based in: Poland\n- English proficiency\n- Comfortable with digital tools\n- Detail-oriented and curious\nWhy Join Us?\n🚀 Limitless You – Work when and where you want, with room to grow\n🤖 Limitless AI – Contribute to smarter, more inclusive AI\n🌎 Be Part of Us – Join a global, supportive community\nAbout our projects:\nWelo Data projects vary by scope and complexity, but all play a role in building more accurate, inclusive, and human-centered AI.\nDepending on your skills, you might:\n📝 Annotate or label text, images, or audio to train AI systems\n🔍 Evaluate search results, ads, or chatbot responses for quality and relevance\n💬 Create and test prompts to improve large language models (LLMs)\n🌍 Ensure content reflects cultural, linguistic, or industry-specific accuracy\nSome projects last a few days; others may extend over several weeks. Before each one, you’ll receive clear details on tasks, timelines, and compensation, so you can decide what works best for you.\nHow to Apply?\nClick the “Apply” button on our website to fill out a short form and join our talent database. It only takes a few minutes to get started and become part of our growing community.\n📬 Questions?\nIf you have any questions about the process, feel free to contact us at TalentRequests@welocalize.com .\nCompensation\nAdditional Information",
-   "tags": [
-    "data",
-    "web development",
-    "sql",
-    "ai",
-    "brand"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-04T21:31:38.056Z",
-   "repNote": "no posts calling “Welo Global” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-21)",
-   "firstSeen": "2026-12-04T22:02:05.481Z"
-  },
-  {
-   "id": "f-18u7ey",
-   "title": "AI Trainers Network - Persian",
-   "org": "Welo Global",
-   "url": "https://jobicy.com/jobs/158791-ai-trainers-network-persian",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "job",
-   "jobType": "Full-Time",
-   "fields": [
-    "tech"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Anywhere",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-04T03:29:00+00:00",
-   "blurb": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in…",
-   "fullText": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries.\nAt Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter AI through the power of human contribution, offering limitless opportunities for our global community to grow, contribute, and work on their terms.\nAre you detail-oriented and curious about tech?\nWelo Data is building a global network of linguists, language enthusiasts, and culturally aware contributors to shape safer, smarter AI.\nBy joining our talent community, you’ll be first in line for flexible, remote projects in annotation, evaluation, and prompt creation—always on your terms.\nNote: This is not an active job opening. By applying, you’ll join our global contributor network. When a project aligns with your skills and availability, we’ll reach out with all the details, including scope, timeline, and compensation.\nWhat You’ll Need\n- Native or near-native fluency in Persian\n- Based in: Afghanistan, Remote\n- English proficiency\n- Comfortable with digital tools\n- Detail-oriented and curious\nWhy Join Us?\n🚀 Limitless You – Work when and where you want, with room to grow\n🤖 Limitless AI – Contribute to smarter, more inclusive AI\n🌎 Be Part of Us – Join a global, supportive community\nAbout our projects:\nWelo Data projects vary by scope and complexity, but all play a role in building more accurate, inclusive, and human-centered AI.\nDepending on your skills, you might:\n📝 Annotate or label text, images, or audio to train AI systems\n🔍 Evaluate search results, ads, or chatbot responses for quality and relevance\n💬 Create and test prompts to improve large language models (LLMs)\n🌍 Ensure content reflects cultural, linguistic, or industry-specific accuracy\nSome projects last a few days; others may extend over several weeks. Before each one, you’ll receive clear details on tasks, timelines, and compensation, so you can decide what works best for you.\nHow to Apply?\nClick the “Apply” button on our website to fill out a short form and join our talent database. It only takes a few minutes to get started and become part of our growing community.\n📬 Questions?\nIf you have any questions about the process, feel free to contact us at TalentRequests@welocalize.com .\nCompensation\nAdditional Information",
-   "tags": [
-    "data",
-    "web development",
-    "sql",
-    "ai",
-    "brand"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-04T21:31:38.056Z",
-   "repNote": "no posts calling “Welo Global” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-21)",
-   "firstSeen": "2026-12-04T22:02:05.481Z"
-  },
-  {
-   "id": "f-1a5wgld",
-   "title": "AI Trainers Network - Norwegian",
-   "org": "Welo Global",
-   "url": "https://jobicy.com/jobs/158790-ai-trainers-network-norwegian",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "contract",
-   "jobType": "Contract",
-   "fields": [
-    "tech"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Anywhere",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-04T03:28:59+00:00",
-   "blurb": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in…",
-   "fullText": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries.\nAt Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter AI through the power of human contribution, offering limitless opportunities for our global community to grow, contribute, and work on their terms.\nAre you detail-oriented and curious about tech?\nWelo Data is building a global network of linguists, language enthusiasts, and culturally aware contributors to shape safer, smarter AI.\nBy joining our talent community, you’ll be first in line for flexible, remote projects in annotation, evaluation, and prompt creation—always on your terms.\nNote: This is not an active job opening. By applying, you’ll join our global contributor network. When a project aligns with your skills and availability, we’ll reach out with all the details, including scope, timeline, and compensation.\nWhat You’ll Need\n- Native or near-native fluency in Norwegian\n- Based in: Norway, Sweden, Denmark, United States, United Kingdom, Spain, Germany, the Netherlands, France, Poland\n- English proficiency\n- Comfortable with digital tools\n- Detail-oriented and curious\nWhy Join Us?\n🚀 Limitless You – Work when and where you want, with room to grow\n🤖 Limitless AI – Contribute to smarter, more inclusive AI\n🌎 Be Part of Us – Join a global, supportive community\nAbout our projects:\nWelo Data projects vary by scope and complexity, but all play a role in building more accurate, inclusive, and human-centered AI.\nDepending on your skills, you might:\n📝 Annotate or label text, images, or audio to train AI systems\n🔍 Evaluate search results, ads, or chatbot responses for quality and relevance\n💬 Create and test prompts to improve large language models (LLMs)\n🌍 Ensure content reflects cultural, linguistic, or industry-specific accuracy\nSome projects last a few days; others may extend over several weeks. Before each one, you’ll receive clear details on tasks, timelines, and compensation, so you can decide what works best for you.\nHow to Apply?\nClick the “Apply” button on our website to fill out a short form and join our talent database. It only takes a few minutes to get started and become part of our growing community.\n📬 Questions?\nIf you have any questions about the process, feel free to contact us at TalentRequests@welocalize.com .\nCompensation\nAdditional Information",
-   "tags": [
-    "data",
-    "web development",
-    "sql",
-    "ai",
-    "brand"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-04T21:31:38.056Z",
-   "repNote": "no posts calling “Welo Global” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-21)",
-   "firstSeen": "2026-12-04T22:02:05.481Z"
-  },
-  {
-   "id": "f-1abdiv7",
-   "title": "AI Trainers Network - Mongolian",
-   "org": "Welo Global",
-   "url": "https://jobicy.com/jobs/158789-ai-trainers-network-mongolian",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "job",
-   "jobType": "Full-Time",
-   "fields": [
-    "tech"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Anywhere",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-04T03:28:57+00:00",
-   "blurb": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in…",
-   "fullText": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries.\nAt Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter AI through the power of human contribution, offering limitless opportunities for our global community to grow, contribute, and work on their terms.\nAre you detail-oriented and curious about tech?\nWelo Data is building a global network of linguists, language enthusiasts, and culturally aware contributors to shape safer, smarter AI.\nBy joining our talent community, you’ll be first in line for flexible, remote projects in annotation, evaluation, and prompt creation—always on your terms.\nNote: This is not an active job opening. By applying, you’ll join our global contributor network. When a project aligns with your skills and availability, we’ll reach out with all the details, including scope, timeline, and compensation.\nWhat You’ll Need\n- Native or near-native fluency in Mongolian\n- Based in: Mongolia , Remote\n- English proficiency\n- Comfortable with digital tools\n- Detail-oriented and curious\nWhy Join Us?\n🚀 Limitless You – Work when and where you want, with room to grow\n🤖 Limitless AI – Contribute to smarter, more inclusive AI\n🌎 Be Part of Us – Join a global, supportive community\nAbout our projects:\nWelo Data projects vary by scope and complexity, but all play a role in building more accurate, inclusive, and human-centered AI.\nDepending on your skills, you might:\n📝 Annotate or label text, images, or audio to train AI systems\n🔍 Evaluate search results, ads, or chatbot responses for quality and relevance\n💬 Create and test prompts to improve large language models (LLMs)\n🌍 Ensure content reflects cultural, linguistic, or industry-specific accuracy\nSome projects last a few days; others may extend over several weeks. Before each one, you’ll receive clear details on tasks, timelines, and compensation, so you can decide what works best for you.\nHow to Apply?\nClick the “Apply” button on our website to fill out a short form and join our talent database. It only takes a few minutes to get started and become part of our growing community.\n📬 Questions?\nIf you have any questions about the process, feel free to contact us at TalentRequests@welocalize.com .\nCompensation\nAdditional Information",
-   "tags": [
-    "data",
-    "web development",
-    "sql",
-    "ai",
-    "brand"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-04T21:31:38.056Z",
-   "repNote": "no posts calling “Welo Global” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-21)",
-   "firstSeen": "2026-12-04T22:02:05.481Z"
-  },
-  {
-   "id": "f-vwqah5",
-   "title": "AI Trainers Network - Southeast Asia Talent Hub (Ex-Singapore Residents)",
-   "org": "Welo Global",
-   "url": "https://jobicy.com/jobs/158799-ai-trainers-network-southeast-asia-talent-hub-ex-singapore-residents",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "job",
-   "jobType": "Full-Time",
-   "fields": [
-    "tech"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Anywhere",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-04T03:28:48+00:00",
-   "blurb": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in…",
-   "fullText": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries.\nAt Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter AI through the power of human contribution, offering limitless opportunities for our global community to grow, contribute, and work on their terms.\nAre you detail-oriented and curious about tech?\nWelo Data is building a global network of linguists, language enthusiasts, and culturally aware contributors to shape safer, smarter AI.\nBy joining our talent community, you’ll be first in line for flexible, remote projects in annotation, evaluation, and prompt creation—always on your terms.\nNote: This is not an active job opening. By applying, you’ll join our global contributor network. When a project aligns with your skills and availability, we’ll reach out with all the details, including scope, timeline, and compensation.\nWhat You’ll Need\n- Native or near-native fluency in English\n- Based in: Malaysia, India, Philippines, Indonesia\n- English proficiency\n- Comfortable with digital tools\n- Detail-oriented and curious\nWhy Join Us?\n🚀 Limitless You – Work when and where you want, with room to grow\n🤖 Limitless AI – Contribute to smarter, more inclusive AI\n🌎 Be Part of Us – Join a global, supportive community\nAbout our projects:\nWelo Data projects vary by scope and complexity, but all play a role in building more accurate, inclusive, and human-centered AI.\nDepending on your skills, you might:\n📝 Annotate or label text, images, or audio to train AI systems\n🔍 Evaluate search results, ads, or chatbot responses for quality and relevance\n💬 Create and test prompts to improve large language models (LLMs)\n🌍 Ensure content reflects cultural, linguistic, or industry-specific accuracy\nSome projects last a few days; others may extend over several weeks. Before each one, you’ll receive clear details on tasks, timelines, and compensation, so you can decide what works best for you.\nHow to Apply?\nClick the “Apply” button on our website to fill out a short form and join our talent database. It only takes a few minutes to get started and become part of our growing community.\n📬 Questions?\nIf you have any questions about the process, feel free to contact us at TalentRequests@welocalize.com .\nCompensation\nAdditional Information",
-   "tags": [
-    "data",
-    "web development",
-    "sql",
-    "ai",
-    "brand"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-04T21:31:38.056Z",
-   "repNote": "no posts calling “Welo Global” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-21)",
-   "firstSeen": "2026-12-04T22:02:05.481Z"
+   "verifyNote": "listed as active and the posting page is live",
+   "checked": "2026-12-05T21:21:13.821Z",
+   "repNote": "no posts calling “Affirm” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-16)",
+   "firstSeen": "2026-12-05T21:28:24.534Z"
   },
   {
    "id": "f-18kotst",
@@ -1278,7 +849,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-04T21:31:51.727Z",
+   "checked": "2026-12-05T21:21:12.871Z",
    "repNote": "no posts calling “Grasshopper Bank” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-04)",
    "firstSeen": "2026-12-04T22:02:05.481Z"
   },
@@ -1309,37 +880,8 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-04T21:31:51.006Z",
+   "checked": "2026-12-05T21:21:11.630Z",
    "repNote": "no posts calling “neurohire.ai” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
-   "firstSeen": "2026-12-04T22:02:05.481Z"
-  },
-  {
-   "id": "f-1448rx7",
-   "title": "Associate Software Engineer",
-   "org": "Cotiviti",
-   "url": "https://careers-cotiviti.icims.com/jobs/20757/job?mobile=true&needsRedirect=false",
-   "source": "SimplifyJobs new-grad list",
-   "sourceUrl": "https://github.com/SimplifyJobs/New-Grad-Positions",
-   "kind": "job",
-   "jobType": "",
-   "fields": [
-    "tech"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Remote in USA",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-02T00:00:00.000Z",
-   "blurb": "Software role for new",
-   "fullText": "Software role for new grads.",
-   "tags": [
-    "software engineering"
-   ],
-   "rep": "job",
-   "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-04T21:31:49.332Z",
-   "repNote": "no posts calling “Cotiviti” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-04)",
    "firstSeen": "2026-12-04T22:02:05.481Z"
   },
   {
@@ -1363,7 +905,7 @@
    "deadline": null,
    "date": "2026-12-02T13:40:19+00:00",
    "blurb": "FireMon delivers Network Security Policy Control for the Modern Enterprise. Most enterprises run firewalls from multiple vendors alongside cloud security groups and microsegmentation platforms, and no single console can say whether it all…",
-   "fullText": "FireMon delivers Network Security Policy Control for the Modern Enterprise.\nMost enterprises run firewalls from multiple vendors alongside cloud security groups and microsegmentation platforms, and no single console can say whether it all works together. We believe policy is the control plane for network security: it defines what the environment should do, and the infrastructure carries it out. FireMon gives security teams one place to see, govern, and prove that their policy is doing what they intend, across on-prem, cloud, and hybrid environments Â\nThe Technical Account Manager (TAM) is a technical resource who advocates for designated customers and ensures customers' needs are known and managed across all offerings, including services, training, support, and product development. The TAM prioritizes customers' technical issues and communicates those priorities to support; communicates the status of services projects; conveys the needs and urgency of RFEs to product management and contributes to the product roadmap.\nYou will provide customers with status updates of open tickets and development/services projects; the upcoming release schedule; issues trending; upgrade recommendations; and guidance through early access/beta programs. This role will also require periodic onsite visits.\nAbout the role\n• Manage overall relationships with assigned end-users, including increasing adoption, and ensuring retention and satisfaction.\n• Provide project leadership for customers' major FireMon programs.\n• Collaborate cross-functionally with FireMon teamsâincluding Support, R&D, Product Management, and Salesâto address customer needs and deliver high-impact outcomes.\n• Management, and Sales, on customers' technical issues and projects.\n• Maintain current functional and technical knowledge of the FireMon product line.\n• Provide hands-on support to customers for system health checks, user and device management, troubleshooting, upgrades, and monitoring activities.\n• Manage multiple customer engagements, balancing priorities and driving resolution across requests.\n• Share insights and constructive feedback with internal teams to help improve products and customer experiences.\n• Document best practices in developing and deploying FireMon solutions in the customers' environments.\n• Be a technical resource for \"best practice\" and other customer questions, identifying alternate technical solutions to customers' business problems.\n• Partner with account teams to manage expectations and provide a clear view of customer progress and health throughout their lifecycle.\n• Commit to continuous learning by maintaining relevant certifications and gaining new ones each year.\nRequired Skills and Experience\n• Bachelorâs Degree in Computer Science, Information Technology, or another related field.\n• 5+ years of experience in roles such as technical project management, technical account management, professional services, or similar customer-facing technical roles.\n• Three or more years of experience managing or architecting complex network infrastructures. This includes the architecture, design, implementation, troubleshooting, and ongoing support of router/switch-based and software-definedÂ virtual networks.\n• Experience in client-server applications, Unix/Linux system administration, or software development. Experience includes debugging and troubleshooting, upgrading software, and applying security patches.\n• At least one active technical certification (e.g., CCNA or equivalent), with a willingness to pursue additional certifications annually as part of your professional growth.\n• Understanding of modern software development methodologies, including infrastructure design and architecture best practices.\n• Proven success in customer-facing rolesâespecially in implementation, or support settingsâwhere communication and relationship-building were key.\n• Strong analytical and problem-solving skills, with the ability to balance technical detail and customer impact.\n• Excellent organizational skills, with the ability to prioritize and manage multiple customer needs at once.\n• Effective communicator with the ability to engage stakeholders across various rolesâfrom hands-on technical teams to mid-level managers and senior IT leadership (CISO/CIO/CTO level) in enterprise environments.\nWhat it Takes to be Part of the FireMon Team\nFireMon provides persistent network security for hybrid environments through a powerful fusion of real-time asset visibility, continuous compliance, and automation. Since creating the first-ever network security policy management solution, FireMon has delivered command and control over complex network security infrastructures for more than 1,700 customers.\nÂ\nOur customers have unique and complex security problems that are difficult to solve. This doesnât intimidate us, it inspires us. It pushes us to be more creative and find solutions to ensure their success. If this sounds like a movement you'd be interested in joining, we invite you to apply today.\nFireMon provides equal employment opportunities to all employees, and applicants for employment, and prohibits discrimination and harassment of any type without regard to race, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.\nPlease mention the word **CHEER** and tag RMTM1LjE4LjIzOC4yNDc= when applying to show you read the job post completely (#RMTM1LjE4LjIzOC4yNDc=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "fullText": "FireMon delivers Network Security Policy Control for the Modern Enterprise.\nMost enterprises run firewalls from multiple vendors alongside cloud security groups and microsegmentation platforms, and no single console can say whether it all works together. We believe policy is the control plane for network security: it defines what the environment should do, and the infrastructure carries it out. FireMon gives security teams one place to see, govern, and prove that their policy is doing what they intend, across on-prem, cloud, and hybrid environments Â\nThe Technical Account Manager (TAM) is a technical resource who advocates for designated customers and ensures customers' needs are known and managed across all offerings, including services, training, support, and product development. The TAM prioritizes customers' technical issues and communicates those priorities to support; communicates the status of services projects; conveys the needs and urgency of RFEs to product management and contributes to the product roadmap.\nYou will provide customers with status updates of open tickets and development/services projects; the upcoming release schedule; issues trending; upgrade recommendations; and guidance through early access/beta programs. This role will also require periodic onsite visits.\nAbout the role\n• Manage overall relationships with assigned end-users, including increasing adoption, and ensuring retention and satisfaction.\n• Provide project leadership for customers' major FireMon programs.\n• Collaborate cross-functionally with FireMon teamsâincluding Support, R&D, Product Management, and Salesâto address customer needs and deliver high-impact outcomes.\n• Management, and Sales, on customers' technical issues and projects.\n• Maintain current functional and technical knowledge of the FireMon product line.\n• Provide hands-on support to customers for system health checks, user and device management, troubleshooting, upgrades, and monitoring activities.\n• Manage multiple customer engagements, balancing priorities and driving resolution across requests.\n• Share insights and constructive feedback with internal teams to help improve products and customer experiences.\n• Document best practices in developing and deploying FireMon solutions in the customers' environments.\n• Be a technical resource for \"best practice\" and other customer questions, identifying alternate technical solutions to customers' business problems.\n• Partner with account teams to manage expectations and provide a clear view of customer progress and health throughout their lifecycle.\n• Commit to continuous learning by maintaining relevant certifications and gaining new ones each year.\nRequired Skills and Experience\n• Bachelorâs Degree in Computer Science, Information Technology, or another related field.\n• 5+ years of experience in roles such as technical project management, technical account management, professional services, or similar customer-facing technical roles.\n• Three or more years of experience managing or architecting complex network infrastructures. This includes the architecture, design, implementation, troubleshooting, and ongoing support of router/switch-based and software-definedÂ virtual networks.\n• Experience in client-server applications, Unix/Linux system administration, or software development. Experience includes debugging and troubleshooting, upgrading software, and applying security patches.\n• At least one active technical certification (e.g., CCNA or equivalent), with a willingness to pursue additional certifications annually as part of your professional growth.\n• Understanding of modern software development methodologies, including infrastructure design and architecture best practices.\n• Proven success in customer-facing rolesâespecially in implementation, or support settingsâwhere communication and relationship-building were key.\n• Strong analytical and problem-solving skills, with the ability to balance technical detail and customer impact.\n• Excellent organizational skills, with the ability to prioritize and manage multiple customer needs at once.\n• Effective communicator with the ability to engage stakeholders across various rolesâfrom hands-on technical teams to mid-level managers and senior IT leadership (CISO/CIO/CTO level) in enterprise environments.\nWhat it Takes to be Part of the FireMon Team\nFireMon provides persistent network security for hybrid environments through a powerful fusion of real-time asset visibility, continuous compliance, and automation. Since creating the first-ever network security policy management solution, FireMon has delivered command and control over complex network security infrastructures for more than 1,700 customers.\nÂ\nOur customers have unique and complex security problems that are difficult to solve. This doesnât intimidate us, it inspires us. It pushes us to be more creative and find solutions to ensure their success. If this sounds like a movement you'd be interested in joining, we invite you to apply today.\nFireMon provides equal employment opportunities to all employees, and applicants for employment, and prohibits discrimination and harassment of any type without regard to race, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.\nPlease mention the word **CHEER** and tag RMjAuMTcxLjYuMTEw when applying to show you read the job post completely (#RMjAuMTcxLjYuMTEw). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "tags": [
     "product",
     "software engineering",
@@ -1372,8 +914,8 @@
     "design"
    ],
    "rep": "job",
-   "verifyNote": "posted 2 day(s) ago and still listed as active",
-   "checked": "2026-12-04T21:31:38.056Z",
+   "verifyNote": "posted 3 day(s) ago and still listed as active",
+   "checked": "2026-12-05T21:20:59.116Z",
    "repNote": "no posts calling “FireMon” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-03)",
    "firstSeen": "2026-12-03T16:27:29.625Z"
   },
@@ -1402,48 +944,8 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-04T21:31:48.460Z",
+   "checked": "2026-12-05T21:21:08.608Z",
    "repNote": "no posts calling “Affirm” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-16)",
-   "firstSeen": "2026-12-02T12:23:27.520Z"
-  },
-  {
-   "id": "f-bpcgu2",
-   "title": "Compliance Engineer",
-   "org": "TRM Labs",
-   "url": "https://remoteOK.com/remote-jobs/remote-compliance-engineer-trm-labs-1138380",
-   "source": "Remote OK",
-   "sourceUrl": "https://remoteok.com",
-   "kind": "job",
-   "jobType": "",
-   "fields": [
-    "tech",
-    "art",
-    "research"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "US Only",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-01T03:20:47+00:00",
-   "blurb": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct…",
-   "fullText": "Build a Safer World.\nTRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure.\nThe Security Team is responsible for and committed to securing all things at TRM. From our customers to our code, and everything in between, the security team is involved in all aspects of the business. We are looking for a Senior Compliance Engineer to own TRMâs compliance and GRC initiatives that ensure we continue to deliver best-in-class security and trust for our customers.\n• The impact you will have here:\n• Develop scalable and sustainable processes and tools for normalized controls, collecting audit evidence, monitoring controls, and conducting gap analyses.\n• Manage TRMâs existing security compliance and certification lifecycle (e.g., SOC 2 Type II, ISO 27001/27701, FedRAMP, CMMC) while planning for and prioritizing future compliance needs.\n• Operationalize the GRC program to maintain our regulatory certifications.\n• Manage customer due diligence requests including developing and maintaining security collateral for customers (e.g., SIG, CAIQ).\n• Conduct enterprise risk assessments and manage the risk registry.\n• Develop a vendor risk management program.\n• Identify areas for improvement based on input from customers, the go-to-market teams, and overall business objectives. Anticipate customer needs with respect to compliance and due diligence.\nWhat weâre looking for:\n• Develop automation to programmatically implement controls validations and evidence collections. Experience with Python or other programming and scripting languages is required.\n• Work to align advanced technologies and Privacy by Design principles from the first stages of development and ensure that the data use meets established regulatory compliance needs.\n• Strong understanding of Public Sector compliance security standards including NIST 800-53, SOC 2, CMMC, ISO, CyberEssentials UK, and other common compliance frameworks.\n• Experience with leading a cloud-first SaaS company through the audit procesess.\n• Strong focus on normalizing controls across frameworks and standards, with an eye toward improving maturity, scalability, and consistency over time, while looking beyond just âchecking the boxâ.\n• Privacy and GDPR experience is a plus.\n• Security certifications (e.g., CISSP, CISM) are a plus.\nTeam Characteristics:\n• Remote first, globally distributed team\n• Strong ownership and accountability\n• Strong technical expertise, previous software development background preferred\n• Open, honest, and timely information sharing\n• Willingness to help each other succeed\n• Healthy debate without personal conflict\n• Shared problem-solving\nAbout the Team\n• The culture of our team is built on mutual respect, where everyone's opinion is valued and heard.\n• We prioritize flexibility and efficiency, always seeking smarter ways to work without compromising quality.\n• Transparency is at the heart of how we operate, both within the team and with the business, as we focus on clearly communicating and addressing cyber risks.\n• Our collaborative approach ensures that we not only mitigate these risks but also align our efforts with business goals to protect and drive success.\nTime Zones:\n• Eastern Standard Time (EST - GMT-4)\n• Pacific Standard Time (PST - GMT-7)\n• Central European Summer Time (CET - GMT+2)\nLearn about TRM Speed in this position:\n• Automate Repetitive Compliance Checks - Manually verifying compliance across systems or reviewing logs can be time-intensive. At TRM, we build custom integrations through scripts, SOAR platforms, or compliance management software (e.g. Drata) to automate routine tasks like generating compliance reports, tracking or collecting audit evidence, and monitoring control effectiveness.\n• Build and leverage APIs for Cross-System Data Integration - Gathering compliance data from multiple systems can lead to delays and data silos. At TRM, we build and leverage automation and API's to pull real-time compliance data from critical systems into a centralized GRC tool or dashboard.\n• Shift Left in Compliance - Detecting non-compliance late in a project lifecycle often requires rework and delays. At TRM, we embed compliance checks early in the development lifecycle. We integrate security and compliance standards directly into CI/CD pipelines to flag issues before they reach production.\nThe following represents the expected range of compensation for this role:\n• The estimated base salary range for this role is $200,000-$220,000.\n• Additionally, this role may be eligible to participate in TRMâs equity plan.\n• Please note â we factor in the different costs for geographies outside the United States.\nApplication Instructions\nIf youâre interested in joining TRM, we encourage you to apply directly. Every application is reviewed by our Talent team.\nBefore applying, review the job description carefully and highlight the experience and impact that best demonstrate the required qualifications. Please also provide thoughtful and accurate answers to the application questions, as these will be used to evaluate your skills and qualifications for the role.\nIf you send your resume directly to someone at TRM, we canât guarantee it will reach the appropriate hiring team. Applying directly is the best way to ensure your application will be considered.\nInterviewing with TRM\nOur process is designed to understand how you think, solve problems, and deliver impact, while allowing you to evaluate TRM. Most interview processes include a case study, an AI skills assessment, and a Leadership Principles interview.\n• Recruiter Intro: Qualifications, motivations, and alignment with the role.\n• Hiring Manager: Deep dive into your relevant experience, skills, and impact.\n• First Round: 1â2 interviews focused on the skills most critical to the role.\n• Final Round: Hands-on case study. This is usually a panel-style session where we go deeper into your craft, problem-solving, and alignment with TRM.\n• References: Former colleagues who can provide insight into your work and impact.\n• Offer: Congrats! Your recruiter will present the offer and compensation details.\n• Welcome to TRM: We're excited to build a safer world with you!\nYour recruiter will share your specific interview plan and preparation guidance along the way.\nAI Fluency at TRM\nAI fluency is a baseline expectation at TRM.\nWe believe AI meaningfully changes how top performers operate. We expect every team member to use AI to accelerate and reimagine their craft, not just automate surface tasks.\nAt TRM, AI fluency means you are among the top 10 percent of operators in your function in how you apply AI to:\n• Accelerate repeatable workflows\n• Structure and solve problems\n• Improve output quality\n• Increase speed and leverage\nYou will be evaluated on applied AI fluency during the interview process.\nLife at TRM\nWe are building a safer world. That promise shows up in how we work every day.\nTRM moves FAST. We are a high-velocity, high-ownership team that expects clarity, follow-through, and impact. People who thrive here are energized by hard problems, experimentation, and continuous feedback. If something takes months elsewhere, it will ship here in days.\nOur work sits at the intersection of AI, national security, and fighting crime. The problems are complex, the stakes are real, and the environment evolves quickly. The pace and intensity of the work reflect the importance of the mission. As a result, the way we operate requires a high level of ownership, adaptability, collaboration, and creative problem-solving.\nAt TRM, you should expect:\n• Priorities and targets to change quickly\n• Operating with a high degree of ambiguity\n• A high level of personal ownership and acc",
-   "tags": [
-    "coding",
-    "policy",
-    "privacy",
-    "craft",
-    "python",
-    "software engineering",
-    "data",
-    "ai",
-    "design",
-    "museum"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 4 day(s) ago and still listed as active",
-   "checked": "2026-12-04T21:31:38.056Z",
-   "repNote": "no posts calling “TRM Labs” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-26)",
    "firstSeen": "2026-12-02T12:23:27.520Z"
   },
   {
@@ -1473,7 +975,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-04T21:31:47.515Z",
+   "checked": "2026-12-05T21:21:07.391Z",
    "repNote": "no posts calling “Weekday AI” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
    "firstSeen": "2026-12-01T04:28:13.504Z"
   },
@@ -1506,8 +1008,8 @@
     "pattern making"
    ],
    "rep": "job",
-   "verifyNote": "posted 10 day(s) ago and still listed as active",
-   "checked": "2026-12-04T21:31:38.056Z",
+   "verifyNote": "posted 11 day(s) ago and still listed as active",
+   "checked": "2026-12-05T21:20:59.116Z",
    "repNote": "no posts calling “Steward Web Development” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
    "firstSeen": "2026-12-01T04:28:13.504Z"
   },
@@ -1538,7 +1040,7 @@
    ],
    "rep": "call",
    "verifyNote": "application page is live; open until 2027-01-24",
-   "checked": "2026-12-04T21:31:29.473Z",
+   "checked": "2026-12-05T21:20:46.351Z",
    "repNote": "no posts calling “lincolncenter” a scam on Reddit (r/Scams, r/artbusiness) or Hacker News (checked 2026-11-26)",
    "firstSeen": "2026-11-26T22:57:08.717Z"
   },
@@ -1565,7 +1067,7 @@
    "tags": [],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-04T21:31:42.453Z",
+   "checked": "2026-12-05T21:21:04.945Z",
    "repNote": "no posts calling “Utilidata” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-25)",
    "firstSeen": "2026-11-25T23:08:18.621Z"
   },
@@ -1594,7 +1096,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-04T21:31:39.018Z",
+   "checked": "2026-12-05T21:21:00.451Z",
    "repNote": "no posts calling “Multi Media” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-25)",
    "firstSeen": "2026-11-25T23:08:18.621Z"
   },
@@ -1623,7 +1125,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-04T21:31:46.901Z",
+   "checked": "2026-12-05T21:21:07.096Z",
    "repNote": "no posts calling “USAble Life” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-11-24T23:36:02.641Z"
   },
@@ -1653,7 +1155,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-04T21:31:46.130Z",
+   "checked": "2026-12-05T21:21:06.294Z",
    "repNote": "no posts calling “Milliman” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-11-24T01:31:04.009Z"
   },
@@ -1683,7 +1185,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-04T21:31:43.075Z",
+   "checked": "2026-12-05T21:21:05.748Z",
    "repNote": "no posts calling “neurohire.ai” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-11-24T01:31:04.009Z"
   },
@@ -1710,7 +1212,7 @@
    "tags": [],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-04T21:31:43.024Z",
+   "checked": "2026-12-05T21:21:05.635Z",
    "repNote": "no posts calling “neurohire.ai” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-11-24T01:31:04.009Z"
   },
@@ -1741,7 +1243,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-04T21:31:38.455Z",
+   "checked": "2026-12-05T21:20:59.319Z",
    "repNote": "no posts calling “neurohire.ai” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-11-24T01:31:04.009Z"
   },
@@ -1770,7 +1272,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-04T21:31:47.435Z",
+   "checked": "2026-12-05T21:21:07.275Z",
    "repNote": "no posts calling “Affirm” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-16)",
    "firstSeen": "2026-11-21T20:40:28.498Z"
   },
@@ -1803,7 +1305,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-04T21:31:42.045Z",
+   "checked": "2026-12-05T21:21:04.246Z",
    "repNote": "no posts calling “Welo Global” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-21)",
    "firstSeen": "2026-11-21T20:40:28.498Z"
   },
@@ -1840,8 +1342,8 @@
     "research"
    ],
    "rep": "job",
-   "verifyNote": "posted 21 day(s) ago and still listed as active",
-   "checked": "2026-12-04T21:31:38.056Z",
+   "verifyNote": "posted 22 day(s) ago and still listed as active",
+   "checked": "2026-12-05T21:20:59.116Z",
    "repNote": "no posts calling “Metics Media” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1870,7 +1372,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-04T21:31:40.427Z",
+   "checked": "2026-12-05T21:21:03.087Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1899,7 +1401,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-04T21:31:40.517Z",
+   "checked": "2026-12-05T21:21:03.201Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1928,7 +1430,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-04T21:31:40.050Z",
+   "checked": "2026-12-05T21:21:02.483Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1957,7 +1459,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-04T21:31:40.182Z",
+   "checked": "2026-12-05T21:21:02.717Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1986,7 +1488,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-04T21:31:40.247Z",
+   "checked": "2026-12-05T21:21:02.846Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -2013,7 +1515,7 @@
    "tags": [],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-04T21:31:40.116Z",
+   "checked": "2026-12-05T21:21:02.605Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -2042,7 +1544,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-04T21:31:40.309Z",
+   "checked": "2026-12-05T21:21:02.964Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -2071,7 +1573,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-04T21:31:39.349Z",
+   "checked": "2026-12-05T21:21:01.251Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -2100,7 +1602,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-04T21:31:39.614Z",
+   "checked": "2026-12-05T21:21:01.599Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -2129,7 +1631,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-04T21:31:39.666Z",
+   "checked": "2026-12-05T21:21:01.716Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -2158,7 +1660,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-04T21:31:39.404Z",
+   "checked": "2026-12-05T21:21:01.359Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -2187,7 +1689,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-04T21:31:39.453Z",
+   "checked": "2026-12-05T21:21:01.478Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -2216,7 +1718,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-04T21:31:41.063Z",
+   "checked": "2026-12-05T21:21:03.693Z",
    "repNote": "no posts calling “Affirm” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-16)",
    "firstSeen": "2026-11-16T23:27:04.692Z"
   },
@@ -2247,7 +1749,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-04T21:31:39.988Z",
+   "checked": "2026-12-05T21:21:02.366Z",
    "repNote": "no posts calling “Upstart” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-15)",
    "firstSeen": "2026-11-15T19:56:14.709Z"
   },
@@ -2280,7 +1782,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-04T21:31:40.734Z",
+   "checked": "2026-12-05T21:21:03.502Z",
    "repNote": "no posts calling “Pragmatike” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-14)",
    "firstSeen": "2026-11-14T19:16:44.979Z"
   },
@@ -2312,8 +1814,8 @@
     "merchandising"
    ],
    "rep": "job",
-   "verifyNote": "posted 24 day(s) ago and still listed as active",
-   "checked": "2026-12-04T21:31:38.056Z",
+   "verifyNote": "posted 25 day(s) ago and still listed as active",
+   "checked": "2026-12-05T21:20:59.116Z",
    "repNote": "no posts calling “ShyftOff” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-13)",
    "firstSeen": "2026-11-13T21:02:23.518Z"
   },
@@ -2352,8 +1854,8 @@
     "machine learning"
    ],
    "rep": "job",
-   "verifyNote": "posted 5 day(s) ago and still listed as active",
-   "checked": "2026-12-04T21:31:38.056Z",
+   "verifyNote": "posted 6 day(s) ago and still listed as active",
+   "checked": "2026-12-05T21:20:59.116Z",
    "repNote": "no posts calling “Fluence International, Inc.” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-08)",
    "firstSeen": "2026-11-08T18:55:57.571Z"
   }
@@ -2563,6 +2065,16 @@
   "f-vwqah5": "2026-12-04T22:02:05.481Z",
   "f-18kotst": "2026-12-04T22:02:05.481Z",
   "f-uvi5us": "2026-12-04T22:02:05.481Z",
-  "f-1448rx7": "2026-12-04T22:02:05.481Z"
+  "f-1448rx7": "2026-12-04T22:02:05.481Z",
+  "f-zobbyn": "2026-12-05T21:28:24.534Z",
+  "f-11jayb3": "2026-12-05T21:28:24.534Z",
+  "f-ssq7cw": "2026-12-05T21:28:24.534Z",
+  "f-zoeitt": "2026-12-05T21:28:24.534Z",
+  "f-19mo0kg": "2026-12-05T21:28:24.534Z",
+  "f-1yqjyxw": "2026-12-05T21:28:24.534Z",
+  "f-cuggds": "2026-12-05T21:28:24.534Z",
+  "f-1d6cctw": "2026-12-05T21:28:24.534Z",
+  "f-1vccfe": "2026-12-05T21:28:24.534Z",
+  "f-h1m1jn": "2026-12-05T21:28:24.534Z"
  }
 }
