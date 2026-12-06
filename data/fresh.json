@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:28:24.534Z",
+ "updated": "2026-12-06T21:52:20.338Z",
  "sources": [
   {
    "name": "NYU ITP / IMA opportunities",
@@ -47,7 +47,7 @@
    "name": "Remotive",
    "url": "https://remotive.com",
    "ok": true,
-   "count": 14
+   "count": 13
   },
   {
    "name": "Jobicy",
@@ -59,13 +59,13 @@
    "name": "Remote OK",
    "url": "https://remoteok.com",
    "ok": true,
-   "count": 69
+   "count": 66
   },
   {
    "name": "SimplifyJobs new-grad list",
    "url": "https://github.com/SimplifyJobs/New-Grad-Positions",
    "ok": true,
-   "count": 106
+   "count": 105
   }
  ],
  "programs": {
@@ -89,17 +89,17 @@
      "location": "London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA"
     }
    ],
-   "checked": "2026-12-05T21:20:30.167Z"
+   "checked": "2026-12-06T21:21:30.136Z"
   },
   "outreachy": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-05T21:20:30.715Z"
+   "checked": "2026-12-06T21:21:30.501Z"
   },
   "gsoc": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-05T21:20:30.859Z"
+   "checked": "2026-12-06T21:21:30.603Z"
   },
   "mlh-fellowship": {
    "open": true,
@@ -111,7 +111,7 @@
      "url": "https://fellowship.mlh.com/"
     }
    ],
-   "checked": "2026-12-05T21:20:31.474Z"
+   "checked": "2026-12-06T21:21:31.147Z"
   },
   "codepath-instructor": {
    "open": true,
@@ -123,57 +123,57 @@
      "location": "Remote, United States"
     }
    ],
-   "checked": "2026-12-05T21:20:31.540Z"
+   "checked": "2026-12-06T21:21:31.196Z"
   },
   "venture-for-america": {
    "open": false,
    "reason": "page didn't load for our check (fetch failed)",
-   "checked": "2026-12-05T21:20:33.671Z"
+   "checked": "2026-12-06T21:21:33.341Z"
   },
   "techcongress": {
    "open": false,
    "reason": "page says it's closed",
-   "checked": "2026-12-05T21:20:33.895Z"
+   "checked": "2026-12-06T21:21:33.674Z"
   },
   "loc-junior-fellows": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-12-05T21:20:33.968Z"
+   "checked": "2026-12-06T21:21:33.709Z"
   },
   "smithsonian-internships": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-12-05T21:20:33.969Z"
+   "checked": "2026-12-06T21:21:33.709Z"
   },
   "fulbright": {
    "open": false,
    "reason": "page says it's closed",
-   "checked": "2026-12-05T21:20:34.345Z"
+   "checked": "2026-12-06T21:21:33.940Z"
   },
   "craft-research-fund": {
    "open": false,
    "reason": "page says it's closed",
-   "checked": "2026-12-05T21:20:34.564Z"
+   "checked": "2026-12-06T21:21:34.013Z"
   },
   "warhol-arts-writers": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-05T21:20:35.424Z"
+   "checked": "2026-12-06T21:21:34.487Z"
   },
   "pasold": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-12-05T21:20:35.424Z"
+   "checked": "2026-12-06T21:21:34.487Z"
   },
   "met-costume-institute": {
    "open": false,
    "reason": "page didn't load for our check (429)",
-   "checked": "2026-12-05T21:20:35.549Z"
+   "checked": "2026-12-06T21:21:34.549Z"
   },
   "arttable-fellowship": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-12-05T21:20:35.752Z"
+   "checked": "2026-12-06T21:21:34.818Z"
   },
   "processing-fellowship": {
    "open": true,
@@ -185,37 +185,37 @@
      "url": "https://processingfoundation.org/programs/open-calls/"
     }
    ],
-   "checked": "2026-12-05T21:20:36.053Z"
+   "checked": "2026-12-06T21:21:35.077Z"
   },
   "eyebeam-agency": {
    "open": false,
    "reason": "deadline has passed",
-   "checked": "2026-12-05T21:20:36.415Z"
+   "checked": "2026-12-06T21:21:35.332Z"
   },
   "solitude-web-residencies": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-12-05T21:20:36.416Z"
+   "checked": "2026-12-06T21:21:35.332Z"
   },
   "lacma-art-tech": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-05T21:20:36.541Z"
+   "checked": "2026-12-06T21:21:35.402Z"
   },
   "rhizome-microgrants": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-12-05T21:20:36.643Z"
+   "checked": "2026-12-06T21:21:35.459Z"
   },
   "creative-capital": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-05T21:20:36.774Z"
+   "checked": "2026-12-06T21:21:35.524Z"
   },
   "fashion-trust-us": {
    "open": false,
    "reason": "deadline has passed",
-   "checked": "2026-12-05T21:20:37.031Z"
+   "checked": "2026-12-06T21:21:35.668Z"
   },
   "outschool": {
    "open": true,
@@ -226,7 +226,7 @@
      "url": "https://teach.outschool.com/"
     }
    ],
-   "checked": "2026-12-05T21:20:37.373Z"
+   "checked": "2026-12-06T21:21:35.887Z"
   },
   "smithsonian-transcription": {
    "open": true,
@@ -237,7 +237,7 @@
      "url": "https://transcription.si.edu/"
     }
    ],
-   "checked": "2026-12-05T21:20:37.511Z"
+   "checked": "2026-12-06T21:21:35.953Z"
   },
   "loc-by-the-people": {
    "open": true,
@@ -248,7 +248,7 @@
      "url": "https://crowd.loc.gov/"
     }
    ],
-   "checked": "2026-12-05T21:20:37.584Z"
+   "checked": "2026-12-06T21:21:35.987Z"
   },
   "zooniverse": {
    "open": true,
@@ -259,7 +259,7 @@
      "url": "https://www.zooniverse.org/projects?discipline=arts"
     }
    ],
-   "checked": "2026-12-05T21:20:37.986Z"
+   "checked": "2026-12-06T21:21:36.289Z"
   }
  },
  "removed": {
@@ -272,8 +272,8 @@
    "no sign on the page that it's open": 6,
    "page blocks automated checks and has no future deadline we can confirm": 3,
    "deadline passed": 14,
-   "scam cross-check not finished yet": 54,
-   "called a scam on Reddit / Hacker News": 2
+   "scam cross-check not finished yet": 65,
+   "called a scam on Reddit / Hacker News": 4
   },
   "flagged": [
    {
@@ -282,9 +282,9 @@
     "why": "charges an application / entry fee"
    },
    {
-    "title": "GTM Engineer, Marketing",
-    "org": "Tremendous",
-    "why": "scam red flags: asks you to buy things"
+    "title": "Technical Sourcer - Data Science/Machine Learning",
+    "org": "Plaid",
+    "why": "scam red flags: MLM / commission-only"
    },
    {
     "title": "Software Development Engineer 3",
@@ -292,68 +292,163 @@
     "why": "scam red flags: asks you to buy things"
    },
    {
-    "title": "Board Certified Behavior Analyst (BCBA) - Relocation",
-    "org": "Above and Beyond Therapy",
+    "title": "Site Reliability Engineer (Forward Deployed)",
+    "org": "Teleport",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Board Certified Behavior Analyst (BCBA)",
-    "org": "Above and Beyond Therapy",
+    "title": "Marketing Engineer (AI Agents)",
+    "org": "Cresta",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Board Certified Behavior Analyst (BCBA",
-    "org": "Above and Beyond Therapy",
+    "title": "Applied Data Scientist",
+    "org": "Cresta",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Platform Engineer",
-    "org": "GovSignals",
+    "title": "Content Developer",
+    "org": "CentralReach",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Research Engineer - Distributed Training",
-    "org": "Prime Intellect",
+    "title": "Product Engineer",
+    "org": "Melotech",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Maintenance Planner",
-    "org": "Gatik AI",
+    "title": "AI/ML Engineer",
+    "org": "Melotech",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Product at Nash",
-    "org": "Nash",
+    "title": "Product Manager, Core",
+    "org": "XBOW",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "AI Application Security Engineer",
-    "org": "Brain Co.",
+    "title": "Founders Associate Intern | Summer 2027",
+    "org": "Melotech",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Customer Research Advisor",
-    "org": "dscout",
+    "title": "Founders Associate",
+    "org": "Melotech",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "AI Research Engineer",
-    "org": "dscout",
+    "title": "Data Scientist",
+    "org": "Melotech",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "1775 RPG/AS400 & JD Edwards EnterpriseOne Developer",
-    "org": "Softgic",
+    "title": "Full-Stack Developer, Music & Audio",
+    "org": "Melotech",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Security Analyst - Governance, Risk, and Compliance",
+    "org": "LaunchDarkly",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Sales Commissions Analyst",
+    "org": "LaunchDarkly",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Research Engineer: Clinical Simulation & Agent Evals",
+    "org": "League",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "AI Platform Engineer",
+    "org": "Polygon Labs",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Full-Time Remote Math Teacher",
+    "org": "Think Academy US",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Elementary School Math Teacher",
+    "org": "Think Academy US",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Early Childhood Math Teacher",
+    "org": "Think Academy US",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "1-on-1 Middle School Math Tutor (Remote in US, Part-Time)",
+    "org": "Think Academy US",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "1-on-1 Math Tutor for Grades 1-4 (US Remote, Part-Time)",
+    "org": "Think Academy US",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "1 on 1 Math Competition Tutor (Remote in US, Part-Time)",
+    "org": "Think Academy US",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "1 on 1 High School Math Tutor (Remote in US, Part-Time)",
+    "org": "Think Academy US",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Forward Deployed Engineer",
+    "org": "Fin",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "NetSuite Developer / Admin",
+    "org": "EDB",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Dental Field Trainer - Chicago",
+    "org": "Dandy",
+    "why": "called a scam on Reddit / Hacker News (2 posts)"
+   },
+   {
+    "title": "Compliance Analyst (Night Shift- Pacific Time)",
+    "org": "AlphaSense",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Technical Content Marketing Manager",
+    "org": "Socure",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Legal Counsel, Identity & Trust Products",
+    "org": "Socure",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "L1 Support Engineer - Portuguese (Part-time)",
+    "org": "Instructure",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Machine Learning Manager, Feed Ecosystems",
+    "org": "Reddit",
+    "why": "called a scam on Reddit / Hacker News (5 posts)"
+   },
+   {
+    "title": "Product Manager",
+    "org": "EULER",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
     "title": "Membership Content Producer",
     "org": "Healthy Gamer",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Technical Product Manager",
-    "org": "Miratech",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
@@ -380,318 +475,59 @@
     "title": "Engineering Manager, Reddit Perspectives",
     "org": "Reddit",
     "why": "called a scam on Reddit / Hacker News (5 posts)"
-   },
-   {
-    "title": "Technical Consultant Business Central Mid Market",
-    "org": "Ramp",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Technical Consultant S 4HANA Enterprise",
-    "org": "Ramp",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Underground Transmission Engineer - U.S. Remote",
-    "org": "AECOM",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Strategic Compensation & Total Rewards Analyst",
-    "org": "Tailscale",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "AI Tutor – Applied Math",
-    "org": "SpaceX",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Freelance AV QC Technician",
-    "org": "Wordbank",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Freelance Copywriter",
-    "org": "Coalition Technologies ",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Marketing Insights Analyst, Growth Marketing",
-    "org": "Coinbase",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Security Engineer - Incident Management",
-    "org": "Spotify",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Future Opportunities â Design, Engineering, Product Strategy & Delivery",
-    "org": "TXI Digital",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "AI Tutor – Math",
-    "org": "SpaceX",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "AI Tutor",
-    "org": "SpaceX",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "AI Tutor - Oromo",
-    "org": "SpaceX",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Content Reviewer - United States",
-    "org": "TELUS Digital",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Remote Office Assistant",
-    "org": "Coalition Technologies ",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Product Operations Analyst - Digital Health",
-    "org": "Evio",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Product Manager - Mobile Digital Experience & Integration",
-    "org": "Empower",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Product Manager - Web Digital Experience & Integration",
-    "org": "Empower",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Systems/Software Engineer - Interface Development",
-    "org": "CACI",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
    }
   ]
  },
  "items": [
   {
-   "id": "f-19mo0kg",
-   "title": "AI Trainers Network - Swahili",
-   "org": "Welo Global",
-   "url": "https://jobicy.com/jobs/158800-ai-trainers-network-swahili",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "job",
-   "jobType": "Full-Time",
-   "fields": [
-    "tech"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Anywhere",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-05T03:11:27+00:00",
-   "blurb": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in…",
-   "fullText": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries.\nAt Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter AI through the power of human contribution, offering limitless opportunities for our global community to grow, contribute, and work on their terms.\nAre you detail-oriented and curious about tech?\nWelo Data is building a global network of linguists, language enthusiasts, and culturally aware contributors to shape safer, smarter AI.\nBy joining our talent community, you’ll be first in line for flexible, remote projects in annotation, evaluation, and prompt creation—always on your terms.\nNote: This is not an active job opening. By applying, you’ll join our global contributor network. When a project aligns with your skills and availability, we’ll reach out with all the details, including scope, timeline, and compensation.\nWhat You’ll Need\n- Native or near-native fluency in Swahili\n- Based in: Kenya, Tanzania or The Democratic Republic of Congo\n- English proficiency\n- Comfortable with digital tools\n- Detail-oriented and curious\nWhy Join Us?\n🚀 Limitless You – Work when and where you want, with room to grow\n🤖 Limitless AI – Contribute to smarter, more inclusive AI\n🌎 Be Part of Us – Join a global, supportive community\nAbout our projects:\nWelo Data projects vary by scope and complexity, but all play a role in building more accurate, inclusive, and human-centered AI.\nDepending on your skills, you might:\n📝 Annotate or label text, images, or audio to train AI systems\n🔍 Evaluate search results, ads, or chatbot responses for quality and relevance\n💬 Create and test prompts to improve large language models (LLMs)\n🌍 Ensure content reflects cultural, linguistic, or industry-specific accuracy\nSome projects last a few days; others may extend over several weeks. Before each one, you’ll receive clear details on tasks, timelines, and compensation, so you can decide what works best for you.\nHow to Apply?\nClick the “Apply” button on our website to fill out a short form and join our talent database. It only takes a few minutes to get started and become part of our growing community.\n📬 Questions?\nIf you have any questions about the process, feel free to contact us at TalentRequests@welocalize.com .\nCompensation\nAdditional Information",
-   "tags": [
-    "data",
-    "web development",
-    "sql",
-    "ai",
-    "brand"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-05T21:20:59.116Z",
-   "repNote": "no posts calling “Welo Global” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-21)",
-   "firstSeen": "2026-12-05T21:28:24.534Z"
-  },
-  {
-   "id": "f-1yqjyxw",
-   "title": "AI Trainers Network - Somali",
-   "org": "Welo Global",
-   "url": "https://jobicy.com/jobs/158798-ai-trainers-network-somali",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "contract",
-   "jobType": "Contract",
-   "fields": [
-    "tech"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Anywhere",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-05T03:11:25+00:00",
-   "blurb": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in…",
-   "fullText": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries.\nAt Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter AI through the power of human contribution, offering limitless opportunities for our global community to grow, contribute, and work on their terms.\nAre you detail-oriented and curious about tech?\nWelo Data is building a global network of linguists, language enthusiasts, and culturally aware contributors to shape safer, smarter AI.\nBy joining our talent community, you’ll be first in line for flexible, remote projects in annotation, evaluation, and prompt creation—always on your terms.\nNote: This is not an active job opening. By applying, you’ll join our global contributor network. When a project aligns with your skills and availability, we’ll reach out with all the details, including scope, timeline, and compensation.\nWhat You’ll Need\n- Native or near-native fluency in Somali\n- Based in: Worldwide, Remote\n- English proficiency\n- Comfortable with digital tools\n- Detail-oriented and curious\nWhy Join Us?\n🚀 Limitless You – Work when and where you want, with room to grow\n🤖 Limitless AI – Contribute to smarter, more inclusive AI\n🌎 Be Part of Us – Join a global, supportive community\nAbout our projects:\nWelo Data projects vary by scope and complexity, but all play a role in building more accurate, inclusive, and human-centered AI.\nDepending on your skills, you might:\n📝 Annotate or label text, images, or audio to train AI systems\n🔍 Evaluate search results, ads, or chatbot responses for quality and relevance\n💬 Create and test prompts to improve large language models (LLMs)\n🌍 Ensure content reflects cultural, linguistic, or industry-specific accuracy\nSome projects last a few days; others may extend over several weeks. Before each one, you’ll receive clear details on tasks, timelines, and compensation, so you can decide what works best for you.\nHow to Apply?\nClick the “Apply” button on our website to fill out a short form and join our talent database. It only takes a few minutes to get started and become part of our growing community.\n📬 Questions?\nIf you have any questions about the process, feel free to contact us at TalentRequests@welocalize.com .\nCompensation\nAdditional Information",
-   "tags": [
-    "data",
-    "web development",
-    "sql",
-    "ai",
-    "brand"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-05T21:20:59.116Z",
-   "repNote": "no posts calling “Welo Global” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-21)",
-   "firstSeen": "2026-12-05T21:28:24.534Z"
-  },
-  {
-   "id": "f-cuggds",
-   "title": "AI Trainers Network - Romanian",
-   "org": "Welo Global",
-   "url": "https://jobicy.com/jobs/158794-ai-trainers-network-romanian",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "job",
-   "jobType": "Full-Time",
-   "fields": [
-    "tech"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Anywhere",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-05T03:11:23+00:00",
-   "blurb": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in…",
-   "fullText": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries.\nAt Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter AI through the power of human contribution, offering limitless opportunities for our global community to grow, contribute, and work on their terms.\nAre you detail-oriented and curious about tech?\nWelo Data is building a global network of linguists, language enthusiasts, and culturally aware contributors to shape safer, smarter AI.\nBy joining our talent community, you’ll be first in line for flexible, remote projects in annotation, evaluation, and prompt creation—always on your terms.\nNote: This is not an active job opening. By applying, you’ll join our global contributor network. When a project aligns with your skills and availability, we’ll reach out with all the details, including scope, timeline, and compensation.\nWhat You’ll Need\n- Native or near-native fluency in Romanian\n- Based in: Romania, Republic of Moldova\n- English proficiency\n- Comfortable with digital tools\n- Detail-oriented and curious\nWhy Join Us?\n🚀 Limitless You – Work when and where you want, with room to grow\n🤖 Limitless AI – Contribute to smarter, more inclusive AI\n🌎 Be Part of Us – Join a global, supportive community\nAbout our projects:\nWelo Data projects vary by scope and complexity, but all play a role in building more accurate, inclusive, and human-centered AI.\nDepending on your skills, you might:\n📝 Annotate or label text, images, or audio to train AI systems\n🔍 Evaluate search results, ads, or chatbot responses for quality and relevance\n💬 Create and test prompts to improve large language models (LLMs)\n🌍 Ensure content reflects cultural, linguistic, or industry-specific accuracy\nSome projects last a few days; others may extend over several weeks. Before each one, you’ll receive clear details on tasks, timelines, and compensation, so you can decide what works best for you.\nHow to Apply?\nClick the “Apply” button on our website to fill out a short form and join our talent database. It only takes a few minutes to get started and become part of our growing community.\n📬 Questions?\nIf you have any questions about the process, feel free to contact us at TalentRequests@welocalize.com .\nCompensation\nAdditional Information",
-   "tags": [
-    "data",
-    "web development",
-    "sql",
-    "ai",
-    "brand"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-05T21:20:59.116Z",
-   "repNote": "no posts calling “Welo Global” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-21)",
-   "firstSeen": "2026-12-05T21:28:24.534Z"
-  },
-  {
-   "id": "f-1d6cctw",
-   "title": "AI Trainers Network - Irish",
-   "org": "Welo Global",
-   "url": "https://jobicy.com/jobs/158734-ai-trainers-network-irish",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "job",
-   "jobType": "Full-Time",
-   "fields": [
-    "tech"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Anywhere",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-05T03:11:16+00:00",
-   "blurb": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in…",
-   "fullText": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries.\nAt Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter AI through the power of human contribution, offering limitless opportunities for our global community to grow, contribute, and work on their terms.\nAre you detail-oriented and curious about tech?\nWelo Data is building a global network of linguists, language enthusiasts, and culturally aware contributors to shape safer, smarter AI.\nBy joining our talent community, you’ll be first in line for flexible, remote projects in annotation, evaluation, and prompt creation—always on your terms.\nNote: This is not an active job opening. By applying, you’ll join our global contributor network. When a project aligns with your skills and availability, we’ll reach out with all the details, including scope, timeline, and compensation.\nWhat You’ll Need\n- Native or near-native fluency in Irish\n- Based in: Ireland , Remote\n- English proficiency\n- Comfortable with digital tools\n- Detail-oriented and curious\nWhy Join Us?\n🚀 Limitless You – Work when and where you want, with room to grow\n🤖 Limitless AI – Contribute to smarter, more inclusive AI\n🌎 Be Part of Us – Join a global, supportive community\nAbout our projects:\nWelo Data projects vary by scope and complexity, but all play a role in building more accurate, inclusive, and human-centered AI.\nDepending on your skills, you might:\n📝 Annotate or label text, images, or audio to train AI systems\n🔍 Evaluate search results, ads, or chatbot responses for quality and relevance\n💬 Create and test prompts to improve large language models (LLMs)\n🌍 Ensure content reflects cultural, linguistic, or industry-specific accuracy\nSome projects last a few days; others may extend over several weeks. Before each one, you’ll receive clear details on tasks, timelines, and compensation, so you can decide what works best for you.\nHow to Apply?\nClick the “Apply” button on our website to fill out a short form and join our talent database. It only takes a few minutes to get started and become part of our growing community.\n📬 Questions?\nIf you have any questions about the process, feel free to contact us at TalentRequests@welocalize.com .\nCompensation\nAdditional Information",
-   "tags": [
-    "data",
-    "web development",
-    "sql",
-    "ai",
-    "brand"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-05T21:20:59.116Z",
-   "repNote": "no posts calling “Welo Global” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-21)",
-   "firstSeen": "2026-12-05T21:28:24.534Z"
-  },
-  {
-   "id": "f-zobbyn",
-   "title": "Financial Analyst",
-   "org": "Canonical",
-   "url": "https://jobicy.com/jobs/158999-financial-analyst-5",
+   "id": "f-1ptvehv",
+   "title": "Full-Stack Engineer - Ads Engine",
+   "org": "Elevenlabs",
+   "url": "https://jobicy.com/jobs/159123-full-stack-engineer-ads-engine",
    "source": "Jobicy",
    "sourceUrl": "https://jobicy.com",
    "kind": "job",
    "jobType": "Full-Time",
    "fields": [
     "tech",
-    "art"
+    "art",
+    "research"
    ],
    "pay": "paid",
    "where": "remote",
-   "whereNote": "LATAM,  Canada,  USA",
+   "whereNote": "Bulgaria,  Poland,  UK,  USA",
    "payNote": "",
    "deadline": null,
-   "date": "2026-12-05T03:09:13+00:00",
-   "blurb": "The role of a Financial Analyst at Canonical As a Financial Analyst, you'll be a core member of the FP&A Team and wider finance team. You will play a key part in our monthly business reviews, quarterly forecasting, annual planning,…",
-   "fullText": "The role of a Financial Analyst at Canonical\nAs a Financial Analyst, you'll be a core member of the FP&A Team and wider finance team. You will play a key part in our monthly business reviews, quarterly forecasting, annual planning, financial modeling, and continuously drive cross-functional business alignment. Our ideal candidate is a highly analytical independent thinker, who has a desire to learn how to leverage business judgment, driven by data, to advise on critical financial, commercial and strategic decisions.\nLocation: This is a remote role in Americas time zones.\nKey Responsibilities\n• Generate insights into business operations by analyzing unit economics, drivers of variance, and other KPIs\n• Support quarterly and annual financial planning, forecasting, reporting, and monthly budget reviews\n• Provide analysis of commercial initiatives that have a strategic or financial impact on the business\n• Create objective analyses and processes for a fast-growing tech company to scale efficiently and make data-driven decisions\n• Support multi-functional change projects designed to enhance systems, processes, and data accuracy\n• Partner with and communicate business progress to key stakeholders against financial and strategic targets\nValued skills and experience\n• An exceptional academic track record from both high school and university\n• Drive and a track record of going above-and-beyond expectations\n• Strong problem-solving and analytical abilities\n• Excellent presentation and communication skills\n• Curiosity and willingness to work on a wide range of projects\n• Proficiency in spreadsheets and financial modeling\n• Understanding of core accounting principles\n• Professional written and spoken English\n• Excellent interpersonal skills, curiosity, flexibility, and accountability\n• Passion, thoughtfulness, and self-motivation\n• Excellent communication and presentation skills\n• Result-oriented, with a personal drive to meet commitments\n• Ability to travel twice a year, for company events up to two weeks long\n• Previous experience in an analytically focused finance or business role\nAdditional skills that you might also bring\n• Bachelor's degree in finance, business, or related field\n• Experience with Business Intelligence reporting, CRM and ERP systems\n• Experience with Budgeting and Planning Software, or Data Visualization tools\nWhat we offer you\nWe consider geographical location, experience, and performance in shaping compensation worldwide. We revisit compensation annually (and more often for graduates and associates) to ensure we recognize outstanding performance. In addition to base pay, we offer a performance-driven annual bonus or commission. We provide all team members with additional benefits which reflect our values and ideals. We balance our programs to meet local needs and ensure fairness globally.\n• Distributed work environment with twice-yearly team sprints in person\n• Personal learning and development budget of USD 2,000 per year\n• Annual compensation review\n• Recognition rewards\n• Annual holiday leave\n• Maternity and paternity leave\n• Team Member Assistance Program & Wellness Platform\n• Opportunity to travel to new locations to meet colleagues\n• Priority Pass and travel upgrades for long-haul company events\nAbout Canonical\nCanonical is a pioneering tech firm at the forefront of the global move to open source. As the company that publishes Ubuntu, one of the most important open source projects and the platform for AI, IoT and the cloud, we are changing the world on a daily basis. We recruit on a global basis and set a very high standard for people joining the company. We expect excellence - in order to succeed, we need to be the best at what we do. Canonical has been a remote-first company since its inception in 2004.​ Working here is a step into the future, and will challenge you to think differently, work smarter, learn new skills, and raise your game.\nCanonical is an equal opportunity employer\nWe are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products. Whatever your identity, we will give your application fair consideration.\n#LI-remote",
+   "date": "2026-12-06T03:12:48+00:00",
+   "blurb": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of…",
+   "fullText": "About ElevenLabs\nElevenLabs is an AI research and product company transforming how we interact with technology.\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always.\nWe have expanded from voice into three main platforms:\n•\nElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale.\n•\nElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages.\n•\nElevenAPI gives developers access to our leading AI audio foundational models.\nEverything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you.\nHow we work\n•\nHigh-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy.\n•\nImpact not job titles: We don’t have job titles. Instead, it’s about the impact you have. No task is above or beneath you.\n•\nAI first: We use AI to move faster with higher-quality results. We do this across the whole company—from engineering to growth to operations.\n•\nExcellence everywhere: Everything we do should match the quality of our AI models.\n•\nGlobal team: We prioritize your talent, not your location.\nWhat we offer\n•\nInnovative culture: You’ll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of what’s possible.\n•\nGrowth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities.\n•\nLearning & development : ElevenLabs proactively supports professional development through an annual discretionary stipend.\n•\nSocial travel : We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose.\n•\nAnnual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and Cancún\n•\nCo-working : If you’re not located near one of our main hubs, we offer a monthly co-working stipend.\nAbout the role\nWe build an ads engine that learns as it goes: brand book, taste, and what actually performs in every market. It plans, generates, localizes, launches and learns from ads across the major ad platforms, using ElevenLabs’ full audio and video stack.\nYou’ll be a founding engineer for a product area of your own. There’s no PM and no handed-down spec. You’ll talk to users, decide what to build, and ship it across the stack, from data pipelines and agent tools to the UI. Early work could include feeding competitive intelligence into the engine’s weekly briefs or launching a new ad format.\nWe’re looking for founders and founding engineers. You’d rather ship a rough v0 on Friday than a perfect design doc. Strong engineering is the minimum. What sets people apart is product judgment and ownership.\nRequirements\n•\nHas built and shipped a product end-to-end without anyone handing them a spec, ideally as a founder or one of the first engineers.\n•\nStrong full-stack product engineer (frontend- or backend-leaning is fine) who can build a pipeline, an agent tool and the UI\n•\nBuilds with LLMs and agents pragmatically: tools, retrieval and evals, not model research.\n•\nTalks to users without being asked, and can say what they’d build first and why.\nBonus: experience with ad platforms, adtech or marketing tools; analytics and attribution; web builders and CMSs; taste in creative.\nLocation\nThis role is remote-first, so it can be executed from anywhere between the US East Coast and India, with the ability to operate in European timezones required. If you prefer, you can work from our offices in Bangalore, Dublin, London, New York and Warsaw.\n#LI-Remote\nWe are an equal opportunity employer and do not discriminate on the basis of race, religion, national origin, gender, sexual orientation, age, veteran status, disability or other legally protected statuses.",
    "tags": [
+    "web development",
     "data",
-    "ai",
-    "open source",
-    "art criticism"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-05T21:20:59.116Z",
-   "repNote": "no posts calling “Canonical” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-18)",
-   "firstSeen": "2026-12-05T21:28:24.534Z"
-  },
-  {
-   "id": "f-11jayb3",
-   "title": "Observability Engineering Manager",
-   "org": "Canonical",
-   "url": "https://jobicy.com/jobs/158930-observability-engineering-manager",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "job",
-   "jobType": "Full-Time",
-   "fields": [
-    "tech",
-    "art"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "EMEA,  Canada,  USA",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-05T03:08:02+00:00",
-   "blurb": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data…",
-   "fullText": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution.\nThe company is founder-led, profitable, and growing.\nWe are hiring an Observability Engineering Manager who will lead the development of the distributed tracing or service mesh products as part of our Observability group.\nEngineering managers at Canonical are always coders who are able to review and lead both architecture and code. They should also be astute judges of character, and comfortable setting expectations and holding colleagues accountable to them.\nWe are building an observability stack that is easy to deploy and operate on Kubernetes. This is part of a broader initiative to deliver the world's best suite of open source tools, where we provide deep integration and automation for best-of-breed open source offerings that cover metrics, logging, telemetry, alerting, tracing and profiling. Our goal is to make observability tools integral and pervasive across software practices .\nOur implementation of Kubernetes operators is opinionated, resilient, and scalable, providing deep insights out of the box. The user experience is polished and seamless for the end-users, and its administrators will enjoy smooth, lightweight Day 1 and Day 2 operations. We are excited to be improving the state of the art for open-source observability.\nThis is an exciting opportunity for a software engineer passionate about open source software, Linux, Kubernetes, and Observability. Build a rewarding, meaningful career working with the best and brightest people in technology at Canonical, the growing international software company behind Ubuntu.\nAs an Engineering Manager at Canonical, you must be technically strong, but your main responsibility is to run an effective team and develop the colleagues you manage. You will develop and review code as a leader, but know that the best way to improve the product is to ensure that the whole team is focused, productive and unblocked. You are expected to help them grow as engineers, do meaningful work, do it outstandingly well, find professional and personal satisfaction, and work well with colleagues and the community. You will also be expected to be a positive influence on culture, facilitate technical delivery, and regularly reflect with your team on strategy and execution. You will collaborate closely with other Engineering Managers, product managers, and architects, producing an engineering roadmap with ambitious and achievable goals.\nWe expect Engineering Managers to be fluent in the programming language, architecture, and components that their team uses. Code reviews and architectural leadership are part of the job. The commitment to healthy engineering practices, documentation, quality and performance optimisation is as important, as is the requirement for fair and clear management, and the obligation to ensure a high-performing team.\nLocation: This role can be home based in the EMEA or Americas regions.\nThe role entails\n• Manage a distributed team of engineers and its observability portfolio\n• Organize and lead the team’s processes in order to help it achieve its objectives\n• Conduct one-on-one meetings with team members\n• Identify and measure team health indicators\n• Interact with a vibrant community\n• Review code produced by other engineers\n• Attend conferences to represent Canonical and its Observability Stack\nWhat we are looking for in you\n• An exceptional academic track record from both high school and university\n• A proven track record of professional experience of software delivery\n• Professional software development experience, preferably with a track record in open source\n• Willingness to travel up to 4 times a year for internal events\n• Professional written and spoken English\n• Experience with Linux (Debian or Ubuntu preferred)\n• Excellent interpersonal skills, curiosity, flexibility, and accountability\n• Passion, thoughtfulness, and self-motivation\n• Excellent communication and presentation skills\n• Result-oriented, with a personal drive to meet commitments\nNice-to-have skills\n• Experience as an engineering manager, with a track record of building great, high performance teams\n• Professional Python development experience\n• A working knowledge of Go\n• Open source contribution experience\n• Interest and experience with container technologies\n• A proven understanding of the importance of observability and monitoring for keeping software running smoothly\n• Experience designing and implementing observability solutions\nWhat we offer colleagues\nWe consider geographical location, experience, and performance in shaping compensation worldwide. We revisit compensation annually (and more often for graduates and associates) to ensure we recognize outstanding performance. In addition to base pay, we offer a performance-driven annual bonus or commission. We provide all team members with additional benefits which reflect our values and ideals. We balance our programs to meet local needs and ensure fairness globally.\n• Distributed work environment with twice-yearly team sprints in person\n• Personal learning and development budget of USD 2,000 per year\n• Annual compensation review\n• Recognition rewards\n• Annual holiday leave\n• Maternity and paternity leave\n• Team Member Assistance Program & Wellness Platform\n• Opportunity to travel to new locations to meet colleagues\n• Priority Pass and travel upgrades for long-haul company events\nAbout Canonical\nCanonical is a pioneering tech firm at the forefront of the global move to open source. As the company that publishes Ubuntu, one of the most important open-source projects and the platform for AI, IoT, and the cloud, we are changing the world of software. We recruit on a global basis and set a very high standard for people joining the company. We expect excellence; in order to succeed, we need to be the best at what we do. Most colleagues at Canonical have worked from home since our inception in 2004.​ Working here is a step into the future and will challenge you to think differently, work smarter, learn new skills, and raise your game.\nCanonical is an equal opportunity employer\nWe are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products. Whatever your identity, we will give your application fair consideration.\n#LI-remote",
-   "tags": [
     "software engineering",
-    "coding",
-    "data",
-    "open source",
-    "python",
     "ai",
     "ux",
     "product",
     "startup",
-    "art"
+    "video",
+    "design",
+    "social media"
    ],
    "rep": "job",
    "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-05T21:20:59.116Z",
-   "repNote": "no posts calling “Canonical” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-18)",
-   "firstSeen": "2026-12-05T21:28:24.534Z"
+   "checked": "2026-12-06T21:21:55.589Z",
+   "repNote": "no posts calling “Elevenlabs” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-13)",
+   "firstSeen": "2026-12-06T21:52:20.338Z"
   },
   {
-   "id": "f-ssq7cw",
-   "title": "Paid Media Influencer Analyst",
-   "org": "hims &#038; hers",
-   "url": "https://jobicy.com/jobs/158916-paid-media-influencer-analyst",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
+   "id": "f-1w5su0m",
+   "title": "Training Specialist/Healthcare Education Trainer (Remote Opportunity)",
+   "org": "Mind Computing",
+   "url": "https://remoteOK.com/remote-jobs/remote-training-specialist-healthcare-education-trainer-remote-opportunity-mind-computing-1138625",
+   "source": "Remote OK",
+   "sourceUrl": "https://remoteok.com",
    "kind": "job",
-   "jobType": "Full-Time",
+   "jobType": "",
    "fields": [
     "tech",
     "art",
@@ -699,71 +535,74 @@
    ],
    "pay": "paid",
    "where": "remote",
-   "whereNote": "USA",
-   "payNote": "",
+   "whereNote": "US Only",
+   "payNote": "$75,000–$85,000 / yr",
    "deadline": null,
-   "date": "2026-12-05T03:07:41+00:00",
-   "blurb": "Hims & Hers is the leading health and wellness platform, on a mission to help the world feel great through the power of better health. We are redefining healthcare by putting the customer first and delivering access to care that is…",
-   "fullText": "Hims & Hers is the leading health and wellness platform, on a mission to help the world feel great through the power of better health. We are redefining healthcare by putting the customer first and delivering access to care that is affordable, accessible, and personal, from diagnosis to treatment to delivery. No two people are the same, so we provide access to personalized care designed for results. By normalizing health & wellness challenges and innovating on their solutions, we’re making better health outcomes easier to achieve.\nHims & Hers is a public company, traded on the NYSE under the ticker symbol “HIMS.” To learn more about the brand and offerings, you can visit hims.com/about and hims.com/how-it-works . For information on the company’s outstanding benefits, culture, and its talent-first flexible/remote work approach, see below and visit www.hims.com/careers-professionals .\nAbout the Role:\nInfluencer content is one of the highest-performing creative sources across our Meta and TikTok conversion programs, and we're investing further in it. We're hiring a Paid Media Influencer Analyst to sit at the intersection of our Influencer and Paid Media teams — sourcing, editing, launching, and measuring influencer-driven ads across multiple hims & hers product categories.\nYou'll work hand-in-hand with our influencer/creator team to help shape content that's built to convert, then take that content live through Meta Partnership Ads (allowlisting) and TikTok Spark Ads, and manage it like any other high-performing ad in the account. This role is ideal for someone who loves creator content but also wants to own the performance side — testing, optimizing, and scaling what works.\nYou Will:\n•\nPartner with the Influencer/Creator team to source and vet creators whose content and audience fit Hims & Hers paid media conversion goals across all product categories.\n•\nWrite and guide all paid media influencer briefs and edits to ensure influencer content is optimized for conversion-focused paid ads, not just organic engagement.\n•\nSet up and launch influencer ads via Meta Partnership Ads (branded content allowlisting) and TikTok Spark Ads, ensuring proper permissions, tagging, and boosting are in place.\n•\nManage and optimize live influencer ad campaigns, budget pacing, audience testing, and creative refresh to hit conversion and efficiency targets across categories.\n•\nMeasure and report on influencer ad performance separately from and alongside brand/creative-led paid social, surfacing which influencers, formats, and hooks are driving results.\n•\nBuild a repeatable system for tracking creator relationships, whitelisting status, content rights, and performance history.\n•\nApply paid media amplification best practices to influencer content, including format, cropping, captions, and CTA placement by platform.\n•\nFeed performance learnings back to the Influencer team to inform which creators and content styles to prioritize for future partnerships.\n•\nPartner with Legal and Medical to ensure influencer content and disclosures meet healthcare marketing compliance requirements.\nYou Have:\n•\nExperience working directly with an influencer team, guiding content creation and editing toward conversion-focused paid outcomes (not just organic reach).\n•\nHands-on experience with Meta Partnership Ads/branded content tools (allowlisting), including permissions setup and troubleshooting.\n•\nHands-on experience running TikTok Spark Ads off creator organic posts.\n•\nWorking knowledge of paid media amplification best practices for influencer and creator content across Meta and TikTok.\n•\nExperience in ecommerce or direct-to-consumer paid social, with the analytical skills to manage budget, measure performance, and optimize toward efficiency targets.\n•\nStrong cross-functional collaboration skills — you can work fluidly between creative/influencer partners and performance media teams.\n•\nComfort with lightweight content editing/review to keep creator content on-brand and platform-ready ahead of launch.\nNice to Have:\n•\nExperience in telehealth, healthcare, wellness, or another regulated or highly-compliant advertising category.\n•\nFamiliarity with influencer/creator management platforms (e.g., Grin, Aspire, CreatorIQ).\n•\nBasic video editing skills (CapCut, Premiere, or similar) to guide or make quick creative tweaks.\n•\nExperience testing and scaling UGC or creator content beyond influencer-specific programs.\nOur Benefits (there are more but here are some highlights):\n•\nCompetitive salary & equity compensation for full-time roles\n•\nUnlimited PTO, company holidays, and quarterly mental health days\n•\nComprehensive health benefits including medical, dental & vision, and parental leave\n•\nEmployee Stock Purchase Program (ESPP)\n•\n401k benefits with employer matching contribution\n•\nOffsite team retreats\nWe are committed to building a workforce that reflects diverse perspectives and prioritizes ethics, wellness, and a strong sense of belonging. If you're excited about this role, we encourage you to apply—even if you're not sure if your background or experience is a perfect match.\nHims considers all qualified applicants for employment, including applicants with arrest or conviction records, in accordance with the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance, the California Fair Chance Act, and any similar state or local fair chance laws.\nIt is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability.\nHims & Hers is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If you need assistance or an accommodation due to a disability, please contact us at accommodations@forhims.com and describe the needed accommodation. Your privacy is important to us, and any information you share will only be used for the legitimate purpose of considering your request for accommodation. Hims & Hers gives consideration to all qualified applicants without regard to any protected status, including disability. Please do not send resumes to this email address.\nTo learn more about how we collect, use, retain, and disclose Personal Information, please visit our Global Candidate Privacy Statement .",
+   "date": "2026-12-05T14:20:04+00:00",
+   "blurb": "Mind Computing is seeking a full-time and 100% remote Trainer (Healthcare Education & Training Specialist) to support a project with the Department of Veterans Affairs (VA). The ideal candidate will design, develop, and deliver training…",
+   "fullText": "Mind Computing is seeking a full-time and 100% remote Trainer (Healthcare Education & Training Specialist) to support a project with the Department of Veterans Affairs (VA). The ideal candidate will design, develop, and deliver training programs for VA clinicians, administrative staff, and other healthcare stakeholders to support the adoption of new systems, processes, and best practices across clinical and operational environments.\nThis role will collaborate with VA stakeholders, subject matter experts, and project teams to develop engaging instructor-led, virtual, and self-paced learning solutions that promote workforce readiness, user adoption, and successful organizational change.\nThe candidate must reside within the continental US.\nResponsibilities:\n• Design, develop, and maintain instructor-led, virtual, and self-paced training materials to support healthcare modernization initiatives.\n• Facilitate training sessions for clinicians, administrative staff, and other healthcare stakeholders through classroom instruction, webinars, and virtual platforms.\n• Apply adult learning principles and instructional design methodologies to create effective and engaging learning experiences.\n• Develop training documentation, user guides, standard operating procedures (SOPs), job aids, and quick reference materials.\n• Collaborate with project managers, subject matter experts, business analysts, and VA stakeholders to identify training needs and learning objectives.\n• Support system implementations and process improvements through end-user training, knowledge transfer, and change management activities.\n• Evaluate training effectiveness through assessments, participant feedback, and performance metrics, making adjustments as needed.\n• Develop and facilitate train-the-trainer programs and knowledge-sharing initiatives to support ongoing user adoption.\n• Support communication and adoption strategies to promote successful implementation and utilization of new systems and processes.\n• Contribute to team objectives and take on additional responsibilities as needed.\nQualifications:\n• Bachelor's degree in Education, Instructional Design, Healthcare Administration, Organizational Development, Communications, Business, or a related field.\n• 5+ years of experience developing and delivering training programs in healthcare, government, information technology, or a related environment.\n• Experience facilitating instructor led and virtual training sessions for diverse audiences.\n• Knowledge of adult learning principles, instructional design methodologies, and training evaluation techniques.\n• Experience developing training materials, user guides, SOPs, job aids, and other instructional documentation.\n• Proficiency with virtual training platforms and learning technologies such as Microsoft Teams, Webex, Zoom, or Learning Management Systems (LMS).\n• Demonstrated exposure to modern AI tools and technologies, with the ability and willingness to adopt and apply AI solutions to improve workflows and productivity.\n• Excellent written, verbal, presentation, and facilitation skills.\n• Ability to communicate complex concepts clearly and effectively to both technical and non-technical audiences.\nAdditional Qualifications:\n• Master's degree in Education, Instructional Design, Organizational Development, Healthcare Administration, or a related field.\n• Experience supporting VA programs, federal healthcare initiatives, or large scale organizational change efforts.\n• Familiarity with VA healthcare operations, electronic health records (EHRs), scheduling systems, telehealth workflows, or clinical business processes.\n• Experience supporting healthcare system implementations, workforce transformation, and end user adoption initiatives.\n• Experience developing blended learning solutions, eLearning content, and train-the-trainer programs.\n• Relevant Learning and Development certifications, such as ATD, CPTD, Certified Instructional Designer, or equivalent credentials.\n• Ability to obtain a government clearance.\nBenefits:\n• Medical/Dental/Vision\n• 401k with Employer Match\n• PTO + Federal Holidays\n• Corporate Laptop\n• Training Opportunities\n• Remote Opportunity\nNote: Selected candidates will be required to complete fingerprinting at a government facility and undergo a background check as part of the hiring process.\nMind Computing is an equal opportunity employer. Qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, disability, or protected veteran status.\nAt this time, we are unable to offer sponsorship.\nPlease mention the word **GUSTO** and tag RNjQuMjM2LjE3Ni4yMzI= when applying to show you read the job post completely (#RNjQuMjM2LjE3Ni4yMzI=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "tags": [
-    "video",
-    "social media",
-    "product",
+    "teaching",
+    "ai",
     "policy",
+    "design",
+    "craft"
+   ],
+   "rep": "job",
+   "verifyNote": "posted 1 day(s) ago and still listed as active",
+   "checked": "2026-12-06T21:21:55.589Z",
+   "repNote": "no posts calling “Mind Computing” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-06)",
+   "firstSeen": "2026-12-06T21:52:20.338Z"
+  },
+  {
+   "id": "f-6aoq9a",
+   "title": "Threat Intelligence Analyst, Asset Tracer",
+   "org": "TRM Labs",
+   "url": "https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-asset-tracer-trm-labs-1138602",
+   "source": "Remote OK",
+   "sourceUrl": "https://remoteok.com",
+   "kind": "job",
+   "jobType": "",
+   "fields": [
+    "tech",
+    "art",
+    "research"
+   ],
+   "pay": "paid",
+   "where": "remote",
+   "whereNote": "US Only",
+   "payNote": "$99,116–$168,000 / yr",
+   "deadline": null,
+   "date": "2026-12-05T06:40:03+00:00",
+   "blurb": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct…",
+   "fullText": "Build a Safer World.\nTRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure.\nAbout the Role\nSerious criminal networks are built to make money and keep it. Seizing what they sell matters, but taking the companies, property, and proceeds that let them launder and reinvest is what makes the business stop paying. It is also a craft that is hard to find.\nThat wealth rarely sits in anyone's own name. It sits behind shell companies, nominees, trade invoices and professional launderers, across more than one jurisdiction. Following it needs a different craft from blockchain tracing: the corporate investigator's skill of working out who really owns and controls what. The volume of registries, filings and trade documents is far too high to read by hand, so this team traces with AI at the centre: triaging documents, translating them and drafting first-pass link maps, with human judgment in charge of every call that matters.\nTRM's intelligence team works every day with government and law enforcement partners to investigate and disrupt these networks. This role builds a corporate asset tracing capability that follows the rest of the trail and applies it across illicit finance. It is some of the most consequential work at TRM.\nAs an Intelligence Analyst, Asset Tracing , you will be the first person here doing it. You will set the method, the sources, and the standard, then run real traces against it, from a first lead to an ownership map and a view on which assets a partner could realistically restrain or seize. This is a hands-on role for someone who wants to do the tracing directly and write the playbook others will follow, with a pod lead and a team of blockchain and all-source analysts around you.\nWe want people with relentless curiosity and a bias for building and improving how they work, using every method available, AI included.\nThe impact you will have here:\n• Run traces end to end. Take a lead, whether a company, a name or a payment, through registries, filings, court and property records to the entities and owners behind it: lead â structure â owners â assets, on your own cases under normal review.\n• Trace with AI at the centre. Use AI every day for document triage, filing summaries, translation and first-pass link maps, build and improve the scripts, tools and workflows you use, and verify what it gives you. Know where human judgment has to stay in charge.\n• Find what is worth acting on. Identify property, companies, vessels, accounts and other holdings tied to a subject, and judge which ones a partner could realistically restrain or seize, and what would hold up if tested.\n• Follow the money across borders and across the on-chain line. Read bank and trade documents, spot trade-based and informal value transfer schemes, and work alongside our blockchain analysts so the picture does not stop where the crypto does.\n• Build defensible outputs. Every ownership map and partner note you produce should hold up when tested by government and law enforcement partners: fact kept apart from inference, confidence on every call, and what would change the view.\n• Map networks, not just companies. Build a picture of how a network actually holds and moves its money, rather than a catalogue of entities.\n• Work at the speed of investigation. Deliver real answers when a partner needs them in days, not on a self-paced research timeline.\n• Build the capability. Write the method, source list, templates, and quality checks so the next tracer, and the rest of the pod, can work to the same standard from day one.\n• Share what works with AI. Document the prompts, workflows, and tools that work so others can use them, and know where human judgment has to stay in charge.\n• Work as a team. Co-run traces with our analysts and hand work off cleanly without losing momentum.\nWhat we are looking for:\n• You are a tracer. 3 to 5+ years of investigative or investment due diligence, corporate intelligence, asset recovery, or financial investigation, at an advisory or disputes and investigations firm, a regulator or law enforcement unit, or a bank's financial crime intelligence team. You have taken a body of evidence and driven it to a real outcome, such as a recovery, a freezing or restraint order, or a report a client acted on, not just written a report about it.\n• Relentless curiosity and AI fluency (required). You bring a bias for building and improving how you work using every method available, AI included. You use AI in your own work every day, you script or build tools where it helps (SQL, Python or similar), and you have a clear, honest view of where AI helps and where it does not.\n• You have traced entities that did not want to be found. Layered structures, nominees, offshore vehicles, more than one jurisdiction. You can explain what you did when the database came back empty.\n• You are comfortable with financial evidence. Bank records, trade documents, corporate accounts. You are curious about crypto and willing to learn it.\n• You like building. You have set up a method, template or capability where none existed, and you want to do it again. There is no existing desk to inherit here.\n• You write for action. You can produce a clear, defensible package under review: bottom line first, fact kept apart from inference, confidence stated.\n• You can work a case with other people, not just alone. You can point to investigations you co-ran, or handed off cleanly without losing momentum.\n• You work at the speed of investigation. A client or partner needing an answer in days, not weeks, and you can point to examples.\n• Genuine interest in the mission. Some exposure to financial crime, organised crime or sanctions work is a plus. We will teach you the ecosystem specifics. We are looking for the instinct and the drive.\n• Fully remote, US or UK based, with a preference for US East Coast. Expect occasional travel.\nNice to have:\n• Crypto or on-chain experience. A genuine advantage, but we teach on-chain tradecraft. We cannot teach the instinct built from years of tracing targets who are hiding things.\n• Organised crime, fraud or sanctions casework. It will shorten your ramp, but the team knows this space well and will bring you up to speed.\n• Spanish, or a degree of fluency in it, is a genuine benefit for working corporate records and sources, though not essential. Mandarin, Portuguese or Russian also help.\n• Court, litigation support or enforcement experience, such as freezing orders or civil recovery.\nAbout the Team:\n• You will sit within TRM's Primary Intelligence organization, alongside other threat categories made up of intelligence analysts, on-chain investigators and data scientists.\n• A distributed team that works async first through Slack and Notion, with structured syncs for alignment.\n• High autonomy, high standards, low bureaucracy. You work directly with analysts, data scientists, and the partners and customers who rely on the output.\nApplication Instructions\nIf youâre interested in joining TRM, we encourage you to apply directly. Every application is reviewed by our Talent team.\nBefore applying, review the job description carefully and highlight the experience and impact that best demonstrate the required qualifications. Please also provide thoughtful and accurate answers to the application questions, as these will be used to evaluate your skills and qualifications for the role.\nIf you send your resume directly to someone at TRM, we canât guarantee it will reach the appropriate hiring team. Applying directly is the best way to ensure your application will be considered.\nInterviewing with TRM\nOur process is designed to understand how you think, solve problems, and deliver impact, while",
+   "tags": [
+    "policy",
+    "sql",
     "privacy",
     "craft",
-    "merchandising",
-    "brand",
-    "history"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-05T21:20:59.116Z",
-   "repNote": "no posts calling “hims &#038; hers” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-05)",
-   "firstSeen": "2026-12-05T21:28:24.534Z"
-  },
-  {
-   "id": "f-1vccfe",
-   "title": "AI Trainers Network - English (Unites States)",
-   "org": "Welo Global",
-   "url": "https://jobicy.com/jobs/158874-ai-trainers-network-english-unites-states",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "contract",
-   "jobType": "Contract",
-   "fields": [
-    "tech"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "USA",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-05T03:06:56+00:00",
-   "blurb": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in…",
-   "fullText": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries.\nAt Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter AI through the power of human contribution, offering limitless opportunities for our global community to grow, contribute, and work on their terms.\nAre you detail-oriented and curious about tech?\nWelo Data is building a global network of linguists, language enthusiasts, and culturally aware contributors to shape safer, smarter AI.\nBy joining our talent community, you'll be first in line for flexible, remote projects in annotation, evaluation, and prompt creation—always on your terms.\nNote: This is not an active job opening. By applying, you'll join our global contributor network. When a project aligns with your skills and availability, we'll reach out with all the details, including scope, timeline, and compensation.\nWhat You'll Need\n- Native or near-native fluency in English\n- Based in: United States\n- Comfortable with digital tools\n- Detail-oriented and curious\nWhy Join Us?\n🚀 Limitless You – Work when and where you want, with room to grow\n🤖 Limitless AI – Contribute to smarter, more inclusive AI\n🌎 Be Part of Us – Join a global, supportive community\nAbout our projects:\nWelo Data projects vary by scope and complexity, but all play a role in building more accurate, inclusive, and human-centered AI.\nDepending on your skills, you might:\n📝 Annotate or label text, images, or audio to train AI systems\n🔍 Evaluate search results, ads, or chatbot responses for quality and relevance\n💬 Create and test prompts to improve large language models (LLMs)\n🌍 Ensure content reflects cultural, linguistic, or industry-specific accuracy\nSome projects last a few days; others may extend over several weeks. Before each one, you'll receive clear details on tasks, timelines, and compensation, so you can decide what works best for you.\nHow to Apply?\nClick the “Apply” button on our website to fill out a short form and join our talent database. It only takes a few minutes to get started and become part of our growing community.\n📬 Questions?\nIf you have any questions about the process, feel free to contact us at TalentRequests@welocalize.com .\nCompensation\nAdditional Information",
-   "tags": [
+    "research",
+    "python",
+    "software engineering",
+    "coding",
     "data",
-    "web development",
-    "sql",
-    "ai",
-    "brand"
+    "ai"
    ],
    "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-05T21:20:59.116Z",
-   "repNote": "no posts calling “Welo Global” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-21)",
-   "firstSeen": "2026-12-05T21:28:24.534Z"
+   "verifyNote": "posted 2 day(s) ago and still listed as active",
+   "checked": "2026-12-06T21:21:55.589Z",
+   "repNote": "no posts calling “TRM Labs” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-26)",
+   "firstSeen": "2026-12-06T21:52:20.338Z"
   },
   {
-   "id": "f-zoeitt",
-   "title": "Engineering Manager - Public Cloud, Python, Golang",
-   "org": "Canonical",
-   "url": "https://jobicy.com/jobs/149985-engineering-manager-public-cloud-python-golang",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
+   "id": "f-4h415v",
+   "title": "Threat Intelligence Analyst, All Source",
+   "org": "TRM Labs",
+   "url": "https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-all-source-trm-labs-1138596",
+   "source": "Remote OK",
+   "sourceUrl": "https://remoteok.com",
    "kind": "job",
-   "jobType": "Full-Time",
+   "jobType": "",
    "fields": [
     "tech",
     "art",
@@ -771,29 +610,69 @@
    ],
    "pay": "paid",
    "where": "remote",
-   "whereNote": "EMEA,  LATAM,  Canada,  USA",
+   "whereNote": "US Only",
    "payNote": "",
    "deadline": null,
-   "date": "2026-12-05T03:06:19+00:00",
-   "blurb": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data…",
-   "fullText": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution.\nThe company is founder-led, profitable, and growing.\nWe are hiring an Engineering Manager to lead one of our teams that work closely with Amazon, Microsoft, Google and other world-class cloud partners to optimize Ubuntu for their infrastructure. Our team builds, tests, and publishes the base Ubuntu images used by millions to ensure optimal performance and security in their cloud estate. We aim to deliver the very best public cloud VM experience, as well as specialized images for specific purposes on each cloud. Our goal is to celebrate and enable their particular points of differentiation on their clouds, while also ensure a common operating experience for their users.\nAs an engineering manager you need to bring both technical and management skills to the leadership of your team. You will also need to represent the team in direct partner engagement. You’ll be responsible for the stability and functionality that our cloud users have come to expect. You will strive to automate the delivery of existing and new Ubuntu image products applied to all modern workloads from web servers to GPU-aided AI for servers, VM’s and containers.\nAs an engineering manager at Canonical your primary responsibility is to the people you support: ensuring that they are growing as engineers, doing valuable work, and generally having a great time at Canonical. As a lead for strong engineers, technical leadership and a solid background in software development is a must, so that you’re able to challenge and grow your team members. You will have the opportunity to influence the culture, facilitate technical delivery, and work with your team on strategy and execution.\nWe work in Python and Golang, and expect engineering managers to be fluent in the language, architecture and components that their team is building with. Code reviews and architectural leadership are part of the job. As manager, the commitment to healthy engineering practices, documentation, quality and performance optimisation are equally important technical responsibilities, as is the requirement for fair and clear management, and the obligation to ensure a high performing team.\nThe role entails\n• Build and lead a team of engineers in your and similar timezones\n• Develop talent through coaching, mentoring, feedback and hands-on career development\n• Demonstrate sound engineering principles and directly contribute toward your team’s goals\n• Set and manage expectations with other engineering teams, management, and external stakeholders\n• Lead modern, agile software development practices\n• Ensure a healthy, collaborative engineering culture in line with the company values\n• Be an active part of the leadership team and collaborate with other leaders in the organisation\n• Build automated, highly reliable image delivery, testing and publication pipelines\n• Engage with many other teams at Canonical, as well as the open source community and commercial partners\n• Work from home with global travel up to 15% for internal and external events\nWhat we are looking for in you\n• You love to mentor, develop and grow people, and have a track record of doing it\n• You are knowledgeable and passionate about software development\n• You are focused on success and the delivery of timely, high quality software\n• You have experience and commitment to agile development methodologies\n• You have a Bachelor’s or equivalent in Computer Science, STEM or similar degree\n• Software development experience in Python or Golang\n• Effective written and verbal communication skills\n• Practical experience with at least one of Microsoft Azure, Google Cloud, or AWS\nWhat we offer colleagues\nWe consider geographical location, experience, and performance in shaping compensation worldwide. We revisit compensation annually (and more often for graduates and associates) to ensure we recognize outstanding performance. In addition to base pay, we offer a performance-driven annual bonus or commission. We provide all team members with additional benefits which reflect our values and ideals. We balance our programs to meet local needs and ensure fairness globally.\n• Distributed work environment with twice-yearly team sprints in person\n• Personal learning and development budget of USD 2,000 per year\n• Annual compensation review\n• Recognition rewards\n• Annual holiday leave\n• Maternity and paternity leave\n• Team Member Assistance Program & Wellness Platform\n• Opportunity to travel to new locations to meet colleagues\n• Priority Pass and travel upgrades for long-haul company events\nAbout Canonical\nCanonical is a pioneering tech firm at the forefront of the global move to open source. As the company that publishes Ubuntu, one of the most important open-source projects and the platform for AI, IoT, and the cloud, we are changing the world of software. We recruit on a global basis and set a very high standard for people joining the company. We expect excellence; in order to succeed, we need to be the best at what we do. Most colleagues at Canonical have worked from home since our inception in 2004.​ Working here is a step into the future and will challenge you to think differently, work smarter, learn new skills, and raise your game.\nCanonical is an equal opportunity employer\nWe are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products. Whatever your identity, we will give your application fair consideration.\n#LI-remote",
+   "date": "2026-12-05T04:40:03+00:00",
+   "blurb": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct…",
+   "fullText": "Build a Safer World.\nTRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure.\nAbout the Role\nSerious criminal networks do not live on the blockchain alone. They advertise, recruit, negotiate and hide across social media, messaging channels, forums, corporate records and domains, and in the people around them.\nFollowing the money is only part of disrupting them. Partners now come to us not just with a wallet but with a question: who is behind this, what else is linked to them, and what can you tell us by the end of the week? Answering that takes an all-source picture, built fast and stated with honest confidence. The volume is far too high to do by hand, so this team investigates with AI at the centre: triaging, enriching and spotting patterns at a scale no analyst could manage alone, with human judgment in charge of every call that matters.\nTRM's intelligence team works every day with government and law enforcement partners to investigate and disrupt these networks. This role takes that work all-source, and it is some of the most consequential work at TRM.\nAs an Intelligence Analyst, All-Source , you will use AI to enrich every lead we work from open, social and corporate sources at a scale no analyst could manage alone, and you will build and run how we answer requests for information: how they come in, get triaged, answered, checked and tracked. This is a hands-on role for someone who wants to do the investigating directly and build the function others will rely on, with a pod lead, blockchain analysts, and an asset tracer around you.\nWe want people with relentless curiosity and a bias for building and improving how they work, using every method available, AI included.\nThe impact you will have here:\n• Enrich every lead. Take a wallet, a handle, a company or a name and build out the identity, accounts, infrastructure, associates and locations behind it: lead â identifiers â accounts â network.\n• Investigate with AI at the centre. Use AI every day to triage, summarise, translate and spot patterns across large datasets, build and improve the scripts, tools and workflows your team uses, and verify what it gives you. Know where human judgment has to stay in charge.\n• Run all-source collection. Combine open source and social media investigation, forum and messaging channel collection, and corporate and people data to identify and attribute actors, lawfully and with good operational security.\n• Resolve who is who. Decide whether two accounts, names or companies are the same actor, say how sure you are, and what would change your mind.\n• Build defensible outputs. Every lead, assessment and answer you produce should hold up when tested by government and law enforcement partners.\n• Map networks, not just indicators. Build a picture of how a network actually operates, rather than a catalogue of isolated selectors.\n• Build the request function. Set up how requests come in, get triaged, answered, quality-checked and tracked, and make sure answers go out fast, consistent and with confidence stated.\n• Work at the speed of investigation. Deliver real answers when requests need them in hours or days, and tell the requester plainly what you could not find.\n• Build the capability. Write the method, templates and quality checks so the whole team can work all-source.\n• Share what works with AI. Document the prompts, workflows and tools that work so others can use them, and know where human judgment has to stay in charge.\n• Work as a team. Co-run cases with our blockchain analysts and asset tracer, and hand work off cleanly.\nWhat we are looking for:\n• You are an operator. 3 to 5+ years as an all-source or open-source analyst or investigator in government, law enforcement, corporate intelligence, platform trust and safety, or threat intelligence. You have taken a body of information and driven it to a real outcome, not just written about it.\n• Relentless curiosity and AI fluency (required). You bring a bias for building and improving how you work using every method available, AI included. You use AI in your own work every day, you script or build tools where it helps (SQL, Python or similar), and you have a clear, honest view of where AI helps and where it does not.\n• You have real collection capability. Hands-on social media intelligence, open web and forum collection, and corporate and people datasets, whether that is building or adapting tools or engaging subjects and sources yourself. You can explain your own method, including what you did when a tool failed.\n• You have breadth. You are not tied to a few tools or datasets. You can pivot between them to get to an answer.\n• You work at the speed of investigation. You have answered requests in hours or days, not on a self-paced timeline, and you can point to examples.\n• You can work a case with other people, not just alone. You have co-run investigations and handed work off cleanly. Lone wolves need not apply.\n• You write for action. You can produce a clear, defensible answer under review: bottom line first, fact kept apart from inference, confidence stated.\n• You like building. You have set up a process, tracker or capability where none existed and want to do it again. There is no existing function to inherit here.\n• Genuine interest in the mission. Some exposure to organised crime, counter-terrorism or other serious harm work is a plus. We will teach you the ecosystem specifics. We are looking for the instinct and the drive.\n• Fully remote, US or UK based, with a preference for US East Coast. Expect occasional travel.\nNice to have:\n• Crypto or on-chain experience. A genuine advantage, but we teach the on-chain side and you will work next to blockchain analysts.\n• Organised crime, counter-terrorism or other serious harm casework. It will shorten your ramp, but the team knows this space well and will bring you up to speed.\n• Spanish, or a degree of fluency in it, is a genuine benefit for working sources, though not essential. Mandarin, Portuguese or Russian also help.\nAbout the Team:\n• You will sit within TRM's Primary Intelligence organization, alongside other threat categories made up of intelligence analysts, on-chain investigators and data scientists.\n• A distributed team that works async first through Slack and Notion, with structured syncs for alignment.\n• High autonomy, high standards, low bureaucracy. You work directly with analysts, data scientists, and the partners and customers who rely on the output.\nApplication Instructions\nIf youâre interested in joining TRM, we encourage you to apply directly. Every application is reviewed by our Talent team.\nBefore applying, review the job description carefully and highlight the experience and impact that best demonstrate the required qualifications. Please also provide thoughtful and accurate answers to the application questions, as these will be used to evaluate your skills and qualifications for the role.\nIf you send your resume directly to someone at TRM, we canât guarantee it will reach the appropriate hiring team. Applying directly is the best way to ensure your application will be considered.\nInterviewing with TRM\nOur process is designed to understand how you think, solve problems, and deliver impact, while allowing you to evaluate TRM. Most interview processes include a case study, an AI skills assessment, and a Leadership Principles interview.\n• Recruiter Intro: Qualifications, motivations, and alignment with the role.\n• Hiring Manager: Deep dive into your relevant experience, skills, and impact.\n• First Round: 1â2 interviews focused on the skills most critical to the role.\n• Final Round: Hands-on case study. This is usually a panel-style session where we go",
    "tags": [
-    "mentoring",
-    "software engineering",
-    "data",
-    "open source",
-    "python",
-    "coding",
-    "ai",
+    "policy",
     "privacy",
-    "startup",
-    "writing"
+    "open source",
+    "craft",
+    "social media",
+    "python",
+    "sql",
+    "data",
+    "ai",
+    "museum"
    ],
    "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-05T21:20:59.116Z",
-   "repNote": "no posts calling “Canonical” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-18)",
-   "firstSeen": "2026-12-05T21:28:24.534Z"
+   "verifyNote": "posted 2 day(s) ago and still listed as active",
+   "checked": "2026-12-06T21:21:55.589Z",
+   "repNote": "no posts calling “TRM Labs” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-26)",
+   "firstSeen": "2026-12-06T21:52:20.338Z"
+  },
+  {
+   "id": "f-1n2tout",
+   "title": "Technical Product Manager",
+   "org": "Miratech",
+   "url": "https://remoteOK.com/remote-jobs/remote-technical-product-manager-miratech-1138573",
+   "source": "Remote OK",
+   "sourceUrl": "https://remoteok.com",
+   "kind": "job",
+   "jobType": "",
+   "fields": [
+    "tech",
+    "art",
+    "research"
+   ],
+   "pay": "paid",
+   "where": "remote",
+   "whereNote": "US Only",
+   "payNote": "",
+   "deadline": null,
+   "date": "2026-12-04T13:20:05+00:00",
+   "blurb": "Company Description Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's…",
+   "fullText": "Company Description\nMiratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's largest enterprises. By partnering with both large and small players, we stay at the leading edge of technology, remain nimble even as a global leader, and create technology that helps our clients further enhance their business. We are a values driven organization and our culture of Relentless Performance has enabled over 99% of Miratech's engagements to succeed by meeting or exceeding our scope, schedule, and/or budget objectives since our inception in 1989. Miratech has coverage across five continents and operates in 25 countries worldwide. Miratech retains over 1000 full-time professionals and has achieved sustained shareholder value growth exceeding 25% annually over many years.\nJob Description\nWe are seeking a Technical Product Manager to lead the strategy, planning, and delivery of enterprise Customer Experience solutions supporting healthcare operations. This individual will act as the bridge between business and technology teams, driving product roadmap execution, backlog prioritization, stakeholder alignment, and successful product delivery while ensuring solutions deliver measurable business value and an enhanced customer experience.\nResponsibilities\n• Own and maintain the product roadmap, ensuring alignment with business objectives, customer needs, and technical strategy.\n• Collaborate with Product, Engineering, Architecture, UX, and Operations teams to define and deliver scalable technical solutions.\n• Translate business requirements into detailed user stories, acceptance criteria, and prioritized product backlogs.\n• Lead backlog refinement, sprint planning, release planning, and delivery execution using Agile methodologies.\n• Manage cross-functional dependencies, integrations, risks, and technical constraints throughout the product lifecycle.\n• Monitor product performance, customer feedback, and operational metrics to identify improvement opportunities and drive product enhancements.\n• Partner with stakeholders to define success metrics, measure outcomes, and ensure achievement of business goals.\n• Drive continuous innovation by evaluating emerging technologies, automation opportunities, and AI-enabled capabilities.\nQualifications\n• 6+ years of experience in Product Management, Technical Product Management, Business Analysis, or a related technology role.\n• 4+ years of experience working directly with Software Engineering teams in Agile/Scrum environments.\n• Strong understanding of SDLC, software architecture, APIs, integrations, cloud technologies, and modern application development practices.\n• Proven experience translating business requirements into technical requirements, user stories, and product roadmaps.\n• Experience managing product backlogs, prioritization frameworks, release planning, and dependency management.\n• Strong analytical and problem-solving skills with the ability to make data-driven product decisions.\n• Excellent verbal and written communication skills with demonstrated ability to influence both technical and business stakeholders.\n• Demonstrated leadership skills with experience driving cross-functional teams and initiatives without direct authority.\nNice to Have\n• Technical Product Management experience within large-scale enterprise environments.\n• Experience with Conversational AI, Voice Bots, Chatbots, Generative AI solutions, Digital Products, or Automation Platforms.\n• Knowledge of Healthcare, Health Insurance (Payer/Provider), Healthcare Technology, or other regulated industries.\n• Experience with product management tools such as Jira, Rally, Azure DevOps and Confluence.\n• Experience working with cloud-native solutions, enterprise integrations, APIs, and customer-facing digital platforms.\nAdditional Information\nWe offer:\n• Culture of Relentless Performance: Â join an unstoppable technology development team with a 99% project success rate and more than 30% year-over-year revenue growth.\n• Competitive Pay and Benefits: Â enjoy a comprehensive compensation and benefits package, including health insurance, language courses, and a relocation program.\n• Work From Anywhere Culture: Â make the most of the flexibility that comes with remote work.\n• Growth Mindset: Â reap the benefits of a range of professional development opportunities, including certification programs, mentorship and talent investment programs, internal mobility and internship opportunities.\n• Global Impact: Â collaborate on impactful projects for top global clients and shape the future of industries.\n• Welcoming Multicultural Environment: Â be a part of a dynamic, global team and thrive in an inclusive and supportive work environment with open communication and regular team-building company social events.\n• Social Sustainability Values: Â join our sustainable business practices focused on five pillars, including IT education, community empowerment, fair operating practices, environmental sustainability, and gender equality.\n* Miratech is an equal opportunity employer and does not discriminate against any employee or applicant for employment on the basis of race, color, religion, sex, national origin, age, disability, veteran status, sexual orientation, gender identity, or any other protected status under applicable law.\nPlease mention the word **DAWN** and tag RNjQuMjM2LjE3Ni4yMzI= when applying to show you read the job post completely (#RNjQuMjM2LjE3Ni4yMzI=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "tags": [
+    "product",
+    "software engineering",
+    "ai",
+    "sustainability",
+    "coding",
+    "data",
+    "ux",
+    "policy",
+    "generative art",
+    "teaching"
+   ],
+   "rep": "job",
+   "verifyNote": "posted 2 day(s) ago and still listed as active",
+   "checked": "2026-12-06T21:21:55.589Z",
+   "repNote": "no posts calling “Miratech” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-06)",
+   "firstSeen": "2026-12-06T21:52:20.338Z"
   },
   {
    "id": "f-h1m1jn",
@@ -820,7 +699,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-05T21:21:13.821Z",
+   "checked": "2026-12-06T21:22:06.473Z",
    "repNote": "no posts calling “Affirm” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-16)",
    "firstSeen": "2026-12-05T21:28:24.534Z"
   },
@@ -849,7 +728,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-05T21:21:12.871Z",
+   "checked": "2026-12-06T21:22:05.554Z",
    "repNote": "no posts calling “Grasshopper Bank” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-04)",
    "firstSeen": "2026-12-04T22:02:05.481Z"
   },
@@ -880,44 +759,9 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-05T21:21:11.630Z",
+   "checked": "2026-12-06T21:22:04.532Z",
    "repNote": "no posts calling “neurohire.ai” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-12-04T22:02:05.481Z"
-  },
-  {
-   "id": "f-1izjhoj",
-   "title": "Technical Account Manager",
-   "org": "FireMon",
-   "url": "https://remoteOK.com/remote-jobs/remote-technical-account-manager-firemon-1138455",
-   "source": "Remote OK",
-   "sourceUrl": "https://remoteok.com",
-   "kind": "job",
-   "jobType": "",
-   "fields": [
-    "tech",
-    "art",
-    "research"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "US Only",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-02T13:40:19+00:00",
-   "blurb": "FireMon delivers Network Security Policy Control for the Modern Enterprise. Most enterprises run firewalls from multiple vendors alongside cloud security groups and microsegmentation platforms, and no single console can say whether it all…",
-   "fullText": "FireMon delivers Network Security Policy Control for the Modern Enterprise.\nMost enterprises run firewalls from multiple vendors alongside cloud security groups and microsegmentation platforms, and no single console can say whether it all works together. We believe policy is the control plane for network security: it defines what the environment should do, and the infrastructure carries it out. FireMon gives security teams one place to see, govern, and prove that their policy is doing what they intend, across on-prem, cloud, and hybrid environments Â\nThe Technical Account Manager (TAM) is a technical resource who advocates for designated customers and ensures customers' needs are known and managed across all offerings, including services, training, support, and product development. The TAM prioritizes customers' technical issues and communicates those priorities to support; communicates the status of services projects; conveys the needs and urgency of RFEs to product management and contributes to the product roadmap.\nYou will provide customers with status updates of open tickets and development/services projects; the upcoming release schedule; issues trending; upgrade recommendations; and guidance through early access/beta programs. This role will also require periodic onsite visits.\nAbout the role\n• Manage overall relationships with assigned end-users, including increasing adoption, and ensuring retention and satisfaction.\n• Provide project leadership for customers' major FireMon programs.\n• Collaborate cross-functionally with FireMon teamsâincluding Support, R&D, Product Management, and Salesâto address customer needs and deliver high-impact outcomes.\n• Management, and Sales, on customers' technical issues and projects.\n• Maintain current functional and technical knowledge of the FireMon product line.\n• Provide hands-on support to customers for system health checks, user and device management, troubleshooting, upgrades, and monitoring activities.\n• Manage multiple customer engagements, balancing priorities and driving resolution across requests.\n• Share insights and constructive feedback with internal teams to help improve products and customer experiences.\n• Document best practices in developing and deploying FireMon solutions in the customers' environments.\n• Be a technical resource for \"best practice\" and other customer questions, identifying alternate technical solutions to customers' business problems.\n• Partner with account teams to manage expectations and provide a clear view of customer progress and health throughout their lifecycle.\n• Commit to continuous learning by maintaining relevant certifications and gaining new ones each year.\nRequired Skills and Experience\n• Bachelorâs Degree in Computer Science, Information Technology, or another related field.\n• 5+ years of experience in roles such as technical project management, technical account management, professional services, or similar customer-facing technical roles.\n• Three or more years of experience managing or architecting complex network infrastructures. This includes the architecture, design, implementation, troubleshooting, and ongoing support of router/switch-based and software-definedÂ virtual networks.\n• Experience in client-server applications, Unix/Linux system administration, or software development. Experience includes debugging and troubleshooting, upgrading software, and applying security patches.\n• At least one active technical certification (e.g., CCNA or equivalent), with a willingness to pursue additional certifications annually as part of your professional growth.\n• Understanding of modern software development methodologies, including infrastructure design and architecture best practices.\n• Proven success in customer-facing rolesâespecially in implementation, or support settingsâwhere communication and relationship-building were key.\n• Strong analytical and problem-solving skills, with the ability to balance technical detail and customer impact.\n• Excellent organizational skills, with the ability to prioritize and manage multiple customer needs at once.\n• Effective communicator with the ability to engage stakeholders across various rolesâfrom hands-on technical teams to mid-level managers and senior IT leadership (CISO/CIO/CTO level) in enterprise environments.\nWhat it Takes to be Part of the FireMon Team\nFireMon provides persistent network security for hybrid environments through a powerful fusion of real-time asset visibility, continuous compliance, and automation. Since creating the first-ever network security policy management solution, FireMon has delivered command and control over complex network security infrastructures for more than 1,700 customers.\nÂ\nOur customers have unique and complex security problems that are difficult to solve. This doesnât intimidate us, it inspires us. It pushes us to be more creative and find solutions to ensure their success. If this sounds like a movement you'd be interested in joining, we invite you to apply today.\nFireMon provides equal employment opportunities to all employees, and applicants for employment, and prohibits discrimination and harassment of any type without regard to race, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.\nPlease mention the word **CHEER** and tag RMjAuMTcxLjYuMTEw when applying to show you read the job post completely (#RMjAuMTcxLjYuMTEw). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
-   "tags": [
-    "product",
-    "software engineering",
-    "policy",
-    "privacy",
-    "design"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 3 day(s) ago and still listed as active",
-   "checked": "2026-12-05T21:20:59.116Z",
-   "repNote": "no posts calling “FireMon” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-03)",
-   "firstSeen": "2026-12-03T16:27:29.625Z"
   },
   {
    "id": "f-1winbu0",
@@ -944,7 +788,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-05T21:21:08.608Z",
+   "checked": "2026-12-06T21:22:01.831Z",
    "repNote": "no posts calling “Affirm” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-16)",
    "firstSeen": "2026-12-02T12:23:27.520Z"
   },
@@ -975,7 +819,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-05T21:21:07.391Z",
+   "checked": "2026-12-06T21:22:00.923Z",
    "repNote": "no posts calling “Weekday AI” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
    "firstSeen": "2026-12-01T04:28:13.504Z"
   },
@@ -1008,8 +852,8 @@
     "pattern making"
    ],
    "rep": "job",
-   "verifyNote": "posted 11 day(s) ago and still listed as active",
-   "checked": "2026-12-05T21:20:59.116Z",
+   "verifyNote": "posted 12 day(s) ago and still listed as active",
+   "checked": "2026-12-06T21:21:55.589Z",
    "repNote": "no posts calling “Steward Web Development” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
    "firstSeen": "2026-12-01T04:28:13.504Z"
   },
@@ -1040,7 +884,7 @@
    ],
    "rep": "call",
    "verifyNote": "application page is live; open until 2027-01-24",
-   "checked": "2026-12-05T21:20:46.351Z",
+   "checked": "2026-12-06T21:21:43.539Z",
    "repNote": "no posts calling “lincolncenter” a scam on Reddit (r/Scams, r/artbusiness) or Hacker News (checked 2026-11-26)",
    "firstSeen": "2026-11-26T22:57:08.717Z"
   },
@@ -1067,7 +911,7 @@
    "tags": [],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-05T21:21:04.945Z",
+   "checked": "2026-12-06T21:21:58.651Z",
    "repNote": "no posts calling “Utilidata” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-25)",
    "firstSeen": "2026-11-25T23:08:18.621Z"
   },
@@ -1096,7 +940,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-05T21:21:00.451Z",
+   "checked": "2026-12-06T21:21:56.083Z",
    "repNote": "no posts calling “Multi Media” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-25)",
    "firstSeen": "2026-11-25T23:08:18.621Z"
   },
@@ -1125,7 +969,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-05T21:21:07.096Z",
+   "checked": "2026-12-06T21:22:00.706Z",
    "repNote": "no posts calling “USAble Life” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-11-24T23:36:02.641Z"
   },
@@ -1155,7 +999,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-05T21:21:06.294Z",
+   "checked": "2026-12-06T21:21:59.896Z",
    "repNote": "no posts calling “Milliman” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-11-24T01:31:04.009Z"
   },
@@ -1185,7 +1029,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-05T21:21:05.748Z",
+   "checked": "2026-12-06T21:21:59.269Z",
    "repNote": "no posts calling “neurohire.ai” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-11-24T01:31:04.009Z"
   },
@@ -1212,38 +1056,7 @@
    "tags": [],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-05T21:21:05.635Z",
-   "repNote": "no posts calling “neurohire.ai” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
-   "firstSeen": "2026-11-24T01:31:04.009Z"
-  },
-  {
-   "id": "f-53e8n",
-   "title": "Data Scientist",
-   "org": "neurohire.ai",
-   "url": "https://apply.workable.com/neurohire-dot-a-i/j/FC707275E0/apply",
-   "source": "SimplifyJobs new-grad list",
-   "sourceUrl": "https://github.com/SimplifyJobs/New-Grad-Positions",
-   "kind": "job",
-   "jobType": "",
-   "fields": [
-    "tech"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Remote in USA",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-11-06T15:20:31.000Z",
-   "blurb": "AI/ML/Data role for new",
-   "fullText": "AI/ML/Data role for new grads.",
-   "tags": [
-    "data",
-    "ai",
-    "machine learning"
-   ],
-   "rep": "job",
-   "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-05T21:20:59.319Z",
+   "checked": "2026-12-06T21:21:58.949Z",
    "repNote": "no posts calling “neurohire.ai” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-11-24T01:31:04.009Z"
   },
@@ -1272,7 +1085,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-05T21:21:07.275Z",
+   "checked": "2026-12-06T21:22:00.843Z",
    "repNote": "no posts calling “Affirm” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-16)",
    "firstSeen": "2026-11-21T20:40:28.498Z"
   },
@@ -1305,7 +1118,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-05T21:21:04.246Z",
+   "checked": "2026-12-06T21:21:58.296Z",
    "repNote": "no posts calling “Welo Global” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-21)",
    "firstSeen": "2026-11-21T20:40:28.498Z"
   },
@@ -1342,8 +1155,8 @@
     "research"
    ],
    "rep": "job",
-   "verifyNote": "posted 22 day(s) ago and still listed as active",
-   "checked": "2026-12-05T21:20:59.116Z",
+   "verifyNote": "posted 23 day(s) ago and still listed as active",
+   "checked": "2026-12-06T21:21:55.589Z",
    "repNote": "no posts calling “Metics Media” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1372,7 +1185,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-05T21:21:03.087Z",
+   "checked": "2026-12-06T21:21:57.570Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1401,7 +1214,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-05T21:21:03.201Z",
+   "checked": "2026-12-06T21:21:57.649Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1430,7 +1243,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-05T21:21:02.483Z",
+   "checked": "2026-12-06T21:21:57.213Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1459,7 +1272,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-05T21:21:02.717Z",
+   "checked": "2026-12-06T21:21:57.358Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1488,7 +1301,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-05T21:21:02.846Z",
+   "checked": "2026-12-06T21:21:57.426Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1515,7 +1328,7 @@
    "tags": [],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-05T21:21:02.605Z",
+   "checked": "2026-12-06T21:21:57.285Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1544,7 +1357,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-05T21:21:02.964Z",
+   "checked": "2026-12-06T21:21:57.496Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1573,7 +1386,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-05T21:21:01.251Z",
+   "checked": "2026-12-06T21:21:56.466Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1602,7 +1415,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-05T21:21:01.599Z",
+   "checked": "2026-12-06T21:21:56.681Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1631,7 +1444,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-05T21:21:01.716Z",
+   "checked": "2026-12-06T21:21:56.752Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1660,7 +1473,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-05T21:21:01.359Z",
+   "checked": "2026-12-06T21:21:56.540Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1689,7 +1502,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-05T21:21:01.478Z",
+   "checked": "2026-12-06T21:21:56.612Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1718,7 +1531,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-05T21:21:03.693Z",
+   "checked": "2026-12-06T21:21:58.073Z",
    "repNote": "no posts calling “Affirm” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-16)",
    "firstSeen": "2026-11-16T23:27:04.692Z"
   },
@@ -1749,7 +1562,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-05T21:21:02.366Z",
+   "checked": "2026-12-06T21:21:57.143Z",
    "repNote": "no posts calling “Upstart” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-15)",
    "firstSeen": "2026-11-15T19:56:14.709Z"
   },
@@ -1782,7 +1595,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-05T21:21:03.502Z",
+   "checked": "2026-12-06T21:21:57.897Z",
    "repNote": "no posts calling “Pragmatike” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-14)",
    "firstSeen": "2026-11-14T19:16:44.979Z"
   },
@@ -1814,8 +1627,8 @@
     "merchandising"
    ],
    "rep": "job",
-   "verifyNote": "posted 25 day(s) ago and still listed as active",
-   "checked": "2026-12-05T21:20:59.116Z",
+   "verifyNote": "posted 26 day(s) ago and still listed as active",
+   "checked": "2026-12-06T21:21:55.589Z",
    "repNote": "no posts calling “ShyftOff” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-13)",
    "firstSeen": "2026-11-13T21:02:23.518Z"
   },
@@ -1854,10 +1667,41 @@
     "machine learning"
    ],
    "rep": "job",
-   "verifyNote": "posted 6 day(s) ago and still listed as active",
-   "checked": "2026-12-05T21:20:59.116Z",
+   "verifyNote": "posted 7 day(s) ago and still listed as active",
+   "checked": "2026-12-06T21:21:55.589Z",
    "repNote": "no posts calling “Fluence International, Inc.” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-08)",
    "firstSeen": "2026-11-08T18:55:57.571Z"
+  },
+  {
+   "id": "f-1w28kwk",
+   "title": "Freelance Writer",
+   "org": "IAPWE",
+   "url": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979",
+   "source": "Remotive",
+   "sourceUrl": "https://remotive.com",
+   "kind": "contract",
+   "jobType": "freelance",
+   "fields": [
+    "fashion",
+    "research"
+   ],
+   "pay": "paid",
+   "where": "remote",
+   "whereNote": "Worldwide",
+   "payNote": "$50-$75 /hour",
+   "deadline": null,
+   "date": "2026-12-04T16:53:08",
+   "blurb": "Our organization is seeking content writers to create articles and blog posts on a variety of topics. The rate of pay is $20 per 100 words (this comes out to approximately $100 per article or $50 per hour). Some topics you may be asked to…",
+   "fullText": "Our organization is seeking content writers to create articles and blog posts on a variety of topics.\nThe rate of pay is $20 per 100 words (this comes out to approximately $100 per article or $50 per hour).\nSome topics you may be asked to write about include the following (you can always turn down a topic if you do not feel comfortable writing about it, however if you have experience or expertise in a specific area, please let us know):\n• Health & beauty\n• Fitness\n• Home Decor\n• Fashion\n• Sports\n• Do it yourself\n• Finance\n• Legal\n• Medical\n• Family/Parenting\n• Relationships\n• Real Estate\n• Restaurants\n• Contracting (plumbing, pool building, remodeling, etc.)\nThese are just some of the more general industries and topics that we cover.\nRequirements :\n• We ask that all work be completed using a word processor such as Microsoft Word or Open Office\n• A reliable internet connection and the ability to meet deadlines\n• Good communication skills and respond in a timely manner to editorial staff when they ask for updates on tasks, etc\n• Work well as a team member with the rest of our content management and editorial staff\nNote : Applicants to this job signaled that accessing some writing tasks may require payment.",
+   "tags": [
+    "writing",
+    "fashion"
+   ],
+   "rep": "job",
+   "verifyNote": "posted 2 day(s) ago and still listed as active",
+   "checked": "2026-12-06T21:21:55.589Z",
+   "repNote": "no posts calling “IAPWE” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-07)",
+   "firstSeen": "2026-11-07T18:36:52.748Z"
   }
  ],
  "seen": {
@@ -2075,6 +1919,11 @@
   "f-cuggds": "2026-12-05T21:28:24.534Z",
   "f-1d6cctw": "2026-12-05T21:28:24.534Z",
   "f-1vccfe": "2026-12-05T21:28:24.534Z",
-  "f-h1m1jn": "2026-12-05T21:28:24.534Z"
+  "f-h1m1jn": "2026-12-05T21:28:24.534Z",
+  "f-1ptvehv": "2026-12-06T21:52:20.338Z",
+  "f-1w5su0m": "2026-12-06T21:52:20.338Z",
+  "f-6aoq9a": "2026-12-06T21:52:20.338Z",
+  "f-4h415v": "2026-12-06T21:52:20.338Z",
+  "f-1n2tout": "2026-12-06T21:52:20.338Z"
  }
 }
