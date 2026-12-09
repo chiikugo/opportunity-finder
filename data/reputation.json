@@ -150,11 +150,11 @@
   "throttled": true
  },
  "fluence international, inc.": {
-  "verdict": "clean",
+  "verdict": "pending",
   "reports": [],
-  "checked": "2026-11-08T18:43:40.298Z",
+  "checked": "2026-12-09T00:35:53.919Z",
   "via": "Reddit (Arctic Shift archive)",
-  "throttled": false
+  "throttled": true
  },
  "asian cultural council grant opportunities": {
   "verdict": "clean",
@@ -355,7 +355,7 @@
  "coalition technologies": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-08T03:23:04.117Z",
+  "checked": "2026-12-09T00:33:52.014Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": true
  },
@@ -526,7 +526,7 @@
     "url": "https://news.ycombinator.com/item?id=32113136"
    }
   ],
-  "checked": "2026-12-08T03:12:05.733Z",
+  "checked": "2026-12-09T00:18:15.415Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": true
  },
@@ -584,21 +584,15 @@
  },
  "iapwe": {
   "verdict": "pending",
-  "reports": [
-   {
-    "where": "r/Scams",
-    "title": "[US] Freelance writers-beware of IAPWE/CS Apptrack email scam",
-    "url": "https://www.reddit.com/r/Scams/comments/1v1zipk"
-   }
-  ],
-  "checked": "2026-12-08T03:19:32.664Z",
+  "reports": [],
+  "checked": "2026-12-09T00:31:50.298Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": true
  },
  "telus digital": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-08T03:25:06.424Z",
+  "checked": "2026-12-09T00:36:54.995Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": true
  },
@@ -611,8 +605,14 @@
  },
  "ashby": {
   "verdict": "pending",
-  "reports": [],
-  "checked": "2026-12-08T03:16:15.672Z",
+  "reports": [
+   {
+    "where": "r/Scams",
+    "title": "Avoid Ashby & Cole (formerly Lunar Thread) — Marine Ecom Buy-Up LLC drop shipping & return scam",
+    "url": "https://www.reddit.com/r/Scams/comments/1y85x9d"
+   }
+  ],
+  "checked": "2026-12-09T00:20:29.081Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": true
  },
@@ -626,7 +626,7 @@
  "language services associates": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-11-24T23:26:12.663Z",
+  "checked": "2026-12-09T00:21:29.981Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": true
  },
@@ -647,7 +647,7 @@
  "oddball": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-11-24T23:11:21.924Z",
+  "checked": "2026-12-09T00:22:30.503Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": true
  },
@@ -723,7 +723,7 @@
  "think academy us": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-06T21:30:15.827Z",
+  "checked": "2026-12-09T00:19:15.824Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": true
  },
@@ -1755,7 +1755,7 @@
  "acutech group, inc.": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-11-19T21:43:03.644Z",
+  "checked": "2026-12-09T00:16:12.101Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": true
  },
@@ -2383,7 +2383,7 @@
  "precision medicine group": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-11-27T22:13:44.186Z",
+  "checked": "2026-12-09T00:15:11.503Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": true
  },
@@ -2571,7 +2571,7 @@
     "url": "https://news.ycombinator.com/item?id=47452679"
    }
   ],
-  "checked": "2026-12-08T03:24:05.382Z",
+  "checked": "2026-12-09T00:34:53.129Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": true
  },
@@ -2711,7 +2711,7 @@
  "euler": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-08T03:18:18.251Z",
+  "checked": "2026-12-09T00:30:49.518Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": true
  },
@@ -2846,7 +2846,7 @@
  "healthy gamer": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-08T03:20:42.811Z",
+  "checked": "2026-12-09T00:32:50.943Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": true
  },
@@ -2944,21 +2944,21 @@
  "proofpoint": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-08T03:02:37.406Z",
+  "checked": "2026-12-09T00:23:31.380Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": true
  },
  "tinyurl": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-08T03:03:38.744Z",
+  "checked": "2026-12-09T00:24:32.238Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": true
  },
  "founding creative lead": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-08T03:04:48.473Z",
+  "checked": "2026-12-09T00:26:33.609Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": true
  },
@@ -2993,7 +2993,90 @@
  "intermedia": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-08T03:17:17.030Z",
+  "checked": "2026-12-09T00:29:46.072Z",
+  "via": "Reddit (Arctic Shift archive)",
+  "throttled": true
+ },
+ "numa": {
+  "verdict": "pending",
+  "reports": [],
+  "checked": "2026-12-09T00:10:53.993Z",
+  "via": "Reddit (Arctic Shift archive)",
+  "throttled": true
+ },
+ "chargepoint": {
+  "verdict": "pending",
+  "reports": [],
+  "checked": "2026-12-09T00:11:54.551Z",
+  "via": "Reddit (Arctic Shift archive)",
+  "throttled": true
+ },
+ "generator health": {
+  "verdict": "pending",
+  "reports": [],
+  "checked": "2026-12-09T00:12:55.499Z",
+  "via": "Reddit (Arctic Shift archive)",
+  "throttled": true
+ },
+ "encharge ai": {
+  "verdict": "pending",
+  "reports": [],
+  "checked": "2026-12-09T00:14:08.317Z",
+  "via": "Reddit (Arctic Shift archive)",
+  "throttled": true
+ },
+ "signers national": {
+  "verdict": "pending",
+  "reports": [],
+  "checked": "2026-12-09T00:17:14.430Z",
+  "via": "Reddit (Arctic Shift archive)",
+  "throttled": true
+ },
+ "experian": {
+  "verdict": "pending",
+  "reports": [],
+  "checked": "2026-12-09T00:25:32.846Z",
+  "via": "Reddit (Arctic Shift archive)",
+  "throttled": true
+ },
+ "clarium": {
+  "verdict": "pending",
+  "reports": [],
+  "checked": "2026-12-09T00:27:44.282Z",
+  "via": "Reddit (Arctic Shift archive)",
+  "throttled": true
+ },
+ "cfra research": {
+  "verdict": "pending",
+  "reports": [],
+  "checked": "2026-12-09T00:28:45.212Z",
+  "via": "Reddit (Arctic Shift archive)",
+  "throttled": true
+ },
+ "pathward": {
+  "verdict": "pending",
+  "reports": [],
+  "checked": "2026-12-09T00:37:55.784Z",
+  "via": "Reddit (Arctic Shift archive)",
+  "throttled": true
+ },
+ "aweber": {
+  "verdict": "pending",
+  "reports": [
+   {
+    "where": "Hacker News",
+    "title": "Aweber Affiliate Program Is a SCAM Don’t Send Them Traffic",
+    "url": "https://news.ycombinator.com/item?id=8451370"
+   }
+  ],
+  "checked": "2026-12-09T00:38:56.506Z",
+  "via": "Reddit (Arctic Shift archive)",
+  "throttled": true
+ },
+ "usaa": {
+  "verdict": "pending",
+  "reports": [],
+  "checked": "2026-12-09T00:39:57.125Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": true
  }
