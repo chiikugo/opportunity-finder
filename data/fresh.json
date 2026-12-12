@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T07:11:58.059Z",
+ "updated": "2026-12-12T07:08:28.577Z",
  "sources": [
   {
    "name": "NYU ITP / IMA opportunities",
@@ -35,7 +35,7 @@
    "name": "Fashionista",
    "url": "https://fashionista.com/",
    "ok": true,
-   "count": 1
+   "count": 2
   },
   {
    "name": "ProFellow",
@@ -47,7 +47,7 @@
    "name": "Remotive",
    "url": "https://remotive.com",
    "ok": true,
-   "count": 13
+   "count": 12
   },
   {
    "name": "Jobicy",
@@ -59,13 +59,13 @@
    "name": "Remote OK",
    "url": "https://remoteok.com",
    "ok": true,
-   "count": 65
+   "count": 67
   },
   {
    "name": "SimplifyJobs new-grad list",
    "url": "https://github.com/SimplifyJobs/New-Grad-Positions",
    "ok": true,
-   "count": 92
+   "count": 90
   }
  ],
  "programs": {
@@ -89,17 +89,17 @@
      "location": "London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA"
     }
    ],
-   "checked": "2026-12-11T06:40:08.707Z"
+   "checked": "2026-12-12T06:36:56.554Z"
   },
   "outreachy": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-11T06:40:09.436Z"
+   "checked": "2026-12-12T06:36:56.952Z"
   },
   "gsoc": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-11T06:40:09.578Z"
+   "checked": "2026-12-12T06:36:57.064Z"
   },
   "mlh-fellowship": {
    "open": true,
@@ -111,7 +111,7 @@
      "url": "https://fellowship.mlh.com/"
     }
    ],
-   "checked": "2026-12-11T06:40:09.979Z"
+   "checked": "2026-12-12T06:36:57.526Z"
   },
   "codepath-instructor": {
    "open": true,
@@ -123,57 +123,57 @@
      "location": "Remote, United States"
     }
    ],
-   "checked": "2026-12-11T06:40:10.022Z"
+   "checked": "2026-12-12T06:36:57.590Z"
   },
   "venture-for-america": {
    "open": false,
    "reason": "page didn't load for our check (fetch failed)",
-   "checked": "2026-12-11T06:40:12.140Z"
+   "checked": "2026-12-12T06:36:59.776Z"
   },
   "techcongress": {
    "open": false,
    "reason": "page says it's closed",
-   "checked": "2026-12-11T06:40:12.435Z"
+   "checked": "2026-12-12T06:37:00.206Z"
   },
   "loc-junior-fellows": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-12-11T06:40:12.485Z"
+   "checked": "2026-12-12T06:37:00.277Z"
   },
   "smithsonian-internships": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-12-11T06:40:12.486Z"
+   "checked": "2026-12-12T06:37:00.277Z"
   },
   "fulbright": {
    "open": false,
    "reason": "page says it's closed",
-   "checked": "2026-12-11T06:40:12.958Z"
+   "checked": "2026-12-12T06:37:00.556Z"
   },
   "craft-research-fund": {
    "open": false,
    "reason": "page says it's closed",
-   "checked": "2026-12-11T06:40:13.034Z"
+   "checked": "2026-12-12T06:37:00.671Z"
   },
   "warhol-arts-writers": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-11T06:40:13.715Z"
+   "checked": "2026-12-12T06:37:01.284Z"
   },
   "pasold": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-12-11T06:40:13.716Z"
+   "checked": "2026-12-12T06:37:01.284Z"
   },
   "met-costume-institute": {
    "open": false,
    "reason": "page didn't load for our check (429)",
-   "checked": "2026-12-11T06:40:13.840Z"
+   "checked": "2026-12-12T06:37:01.487Z"
   },
   "arttable-fellowship": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-12-11T06:40:14.113Z"
+   "checked": "2026-12-12T06:37:01.581Z"
   },
   "processing-fellowship": {
    "open": true,
@@ -185,37 +185,37 @@
      "url": "https://processingfoundation.org/programs/open-calls/"
     }
    ],
-   "checked": "2026-12-11T06:40:14.598Z"
+   "checked": "2026-12-12T06:37:01.772Z"
   },
   "eyebeam-agency": {
    "open": false,
    "reason": "deadline has passed",
-   "checked": "2026-12-11T06:40:14.794Z"
+   "checked": "2026-12-12T06:37:02.147Z"
   },
   "solitude-web-residencies": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-12-11T06:40:14.794Z"
+   "checked": "2026-12-12T06:37:02.147Z"
   },
   "lacma-art-tech": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-11T06:40:15.071Z"
+   "checked": "2026-12-12T06:37:03.331Z"
   },
   "rhizome-microgrants": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-12-11T06:40:15.130Z"
+   "checked": "2026-12-12T06:37:03.426Z"
   },
   "creative-capital": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-11T06:40:15.206Z"
+   "checked": "2026-12-12T06:37:03.529Z"
   },
   "fashion-trust-us": {
    "open": false,
    "reason": "deadline has passed",
-   "checked": "2026-12-11T06:40:15.691Z"
+   "checked": "2026-12-12T06:37:03.950Z"
   },
   "outschool": {
    "open": true,
@@ -226,7 +226,7 @@
      "url": "https://teach.outschool.com/"
     }
    ],
-   "checked": "2026-12-11T06:40:15.995Z"
+   "checked": "2026-12-12T06:37:04.277Z"
   },
   "smithsonian-transcription": {
    "open": true,
@@ -237,7 +237,7 @@
      "url": "https://transcription.si.edu/"
     }
    ],
-   "checked": "2026-12-11T06:40:16.119Z"
+   "checked": "2026-12-12T06:37:04.405Z"
   },
   "loc-by-the-people": {
    "open": true,
@@ -248,7 +248,7 @@
      "url": "https://crowd.loc.gov/"
     }
    ],
-   "checked": "2026-12-11T06:40:16.174Z"
+   "checked": "2026-12-12T06:37:04.502Z"
   },
   "zooniverse": {
    "open": true,
@@ -259,7 +259,7 @@
      "url": "https://www.zooniverse.org/projects?discipline=arts"
     }
    ],
-   "checked": "2026-12-11T06:40:16.534Z"
+   "checked": "2026-12-12T06:37:04.844Z"
   }
  },
  "removed": {
@@ -267,12 +267,12 @@
    "no link to an actual application": 15,
    "news round-up, not a listing": 13,
    "charges an application / entry fee": 1,
-   "scam red flags": 2,
+   "scam red flags": 1,
    "application page is dead": 4,
    "page blocks automated checks and has no future deadline we can confirm": 3,
-   "no sign on the page that it's open": 4,
+   "no sign on the page that it's open": 5,
    "deadline passed": 13,
-   "scam cross-check not finished yet": 63,
+   "scam cross-check not finished yet": 57,
    "called a scam on Reddit / Hacker News": 1
   },
   "flagged": [
@@ -282,14 +282,74 @@
     "why": "charges an application / entry fee"
    },
    {
-    "title": "Engineering Manager, Rewards",
-    "org": "Consensys",
-    "why": "scam red flags: unusual payment method"
-   },
-   {
     "title": "ðï¸Affiliate Manager Sales Manager Job Code 179582160868857",
     "org": "Coconut",
     "why": "scam red flags: interview or contact over a chat app"
+   },
+   {
+    "title": "Systems Engineer",
+    "org": "NETGEAR",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Community & School Leader Marketing Manager",
+    "org": "ClassDojo",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Financial Data Sales Associate, EMEA",
+    "org": "Databento",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Early Childhood Math Teacher (PT)",
+    "org": "Think Academy US",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Field Deployment Analyst (CBP)",
+    "org": "Agile Defense",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "DevOps & Atlassian Engineer",
+    "org": "Agile Defense",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Cyber Watch Analyst 3, Swing Shift - Weekends",
+    "org": "Agile Defense",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Cyber Watch Analyst 3, Night Shift - Weekends",
+    "org": "Agile Defense",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Cyber Watch Analyst 2, Swing Shift - Weekends",
+    "org": "Agile Defense",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Cyber Watch Analyst 2, Night Shift",
+    "org": "Agile Defense",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Cyber Watch Analyst 2, Day Shift - Weekends",
+    "org": "Agile Defense",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Cyber Watch Analyst 1, Swing Shift",
+    "org": "Agile Defense",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Cyber Watch Analyst 1, Night Shift",
+    "org": "Agile Defense",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
     "title": "Platform Product Manager - Healthcare SaaS",
@@ -307,113 +367,23 @@
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Community Intern (Reedsy Learning)",
-    "org": "Reedsy",
+    "title": "Copywriter",
+    "org": "Gravity Global",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Community Growth Manager",
-    "org": "Reedsy",
+    "title": "Business Operations & Admin Coordinator",
+    "org": "D2B",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Applied Scientist",
-    "org": "Quilter",
+    "title": "Financial Analyst",
+    "org": "Transfr",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Machine Learning Engineer, TTS",
-    "org": "Cantina Labs",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Research Scientist, Real-Time Video Generation",
-    "org": "Cantina Labs",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Machine Learning Engineer, Voice Conversion",
-    "org": "Cantina Labs",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Machine Learning Engineer, Ops",
-    "org": "Cantina Labs",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Software Engineer - Console",
-    "org": "XBOW",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Machine Learning Engineer, Core Evaluations",
-    "org": "Cantina Labs",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Manager, Professional Services",
-    "org": "Keyfactor, Inc.",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "International Audio/Video Remote Kurdish and Arabic or Persian Interpreter",
-    "org": "Language Services Associates",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "DevOps Engineer",
-    "org": "WalkMe",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Content Engineer, Developer Relations",
-    "org": "Harness",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "AppSec Sales Engineer",
-    "org": "Harness",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Manager, Strategy & Analytics",
-    "org": "Beyond Finance",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "International Audio/Video Remote Georgian Interpreter",
-    "org": "Language Services Associates",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "International Audio/Video Remote Burmese and Karen Interpreter",
-    "org": "Language Services Associates",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Solution Engineer (Pre-Sales)",
-    "org": "Zip",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Business Systems Engineer",
-    "org": "ClickUp",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Cyber Watch Analyst 1, Day Shift - Weekends",
-    "org": "Agile Defense",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Product Manager, Payment Messaging",
-    "org": "VGS",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Software Engineer, Autonomous Vehicles",
-    "org": "Helm.ai",
+    "title": "Real Estate & Property Law Specialist",
+    "org": "Turing Enterprise Inc.",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
@@ -475,10 +445,190 @@
     "title": "Founding Creative Lead — 3D Games, Robotics & Film (NYC; Equity Initially)",
     "org": "",
     "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Freelance Writer",
+    "org": "IAPWE",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Freelance Copywriter",
+    "org": "Coalition Technologies ",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Full-Stack Developer",
+    "org": "Fluence International, Inc.",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Content Reviewer - United States",
+    "org": "TELUS Digital",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Technology Trainee",
+    "org": "BNSF Railway",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Product – Platform & Enterprise Full Stack Software Engineer",
+    "org": "BNSF Railway",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
    }
   ]
  },
  "items": [
+  {
+   "id": "f-19g2fka",
+   "title": "Software Engineer",
+   "org": "Carrot",
+   "url": "https://jobicy.com/jobs/168504-software-engineer-19",
+   "source": "Jobicy",
+   "sourceUrl": "https://jobicy.com",
+   "kind": "job",
+   "jobType": "Full-Time",
+   "fields": [
+    "tech",
+    "art"
+   ],
+   "pay": "paid",
+   "where": "remote",
+   "whereNote": "Anywhere",
+   "payNote": "",
+   "deadline": null,
+   "date": "2026-12-11T12:45:46+00:00",
+   "blurb": "About Carrot : Carrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand…",
+   "fullText": "About Carrot :\nCarrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand multinational employers, health plans, and health systems trust Carrot to support millions of members across 195 countries – from pre-pregnancy through menopause and major life moments in between. Carrot's comprehensive clinical program delivers industry-leading cost savings for plan sponsors and award-winning experiences and improved outcomes for millions of people worldwide.\nCarrot is widely regarded as a defining force in healthcare innovation as a recipient of several top-tier awards, including Fast Company's 'Most Innovative Companies' and CNBC's '100 Barrier Breaking Startups'. The company is regularly cited by leading global outlets — including The Economist, Bloomberg, The Wall Street Journal, NPR, ABC News, and Harvard Business Review — as a leading voice on digital health, the future of work, and family health. Learn more at get-carrot.com .\nThe Opportunity 🚀\nWe’re hiring a Software Engineer who thrives in high-autonomy environments and wants to own meaningful product and platform outcomes from end to end. This is a role for engineers who enjoy operating with urgency, navigating ambiguity, and delivering production-ready solutions without waiting for perfect conditions.\nYou’ll work closely with product, design, and engineering peers to solve complex problems that directly impact Carrot members, customers, and business performance. You’ll also help shape how our organization leverages AI-assisted development to increase speed, quality, and leverage across the engineering function.\nWhat You’ll Own 💼\n• Own meaningful work as the directly responsible individual (DRI). Take well-defined and sometimes ill-defined problems in your domain, like a product 1-pager, a member pain point, or a partner integration, and own them end-to-end. Design, build, ship, monitor, fix, iterate.\n• Design for flexibility. Carrot aims to be flexible to the needs of the market, our customers, and our members. Our engineering practices should reflect this. When you are breaking down a body of work or sequencing changes, you should aim to deliver value incrementally, so that each small change unlocks value for the business and users.\n• Make the technical calls within your scope. Make speed-vs-durability tradeoffs and live with the consequences. On cross-cutting or contested calls, bring a recommendation and drive toward a decision rather than waiting for one.\n• Operate what you build. You are on the hook for reliability, observability, and incident response in your domain, and you pull in your team early when something is beyond what you can handle alone.\n• Use AI as leverage. You have developing, well-grounded opinions about AI tools and how they best accelerate work. You know when to trust the model and how to push back when you’re unsure. You share what works with your team.\n• Be a rising tide. You raise the level of those around you through thoughtful code reviews, pairing, and sharing what you learn. You seek out feedback and learn quickly from the senior engineers around you.\n• Drive measurable outcomes. Every initiative ties back to a member metric, a cost line, a reliability target, or a revenue lever. You can articulate why what you’re building matters, and you ask what success looks like before you start, flagging it when an initiative can’t answer that question.\nHow Engineering works at Carrot\nCarrot's engineering org is oriented around a few simple ideas:\nAI has changed what a small team can ship.\nHave a bias for action.\nOwn your outcomes.\nWhat used to take a team of engineers a quarter can now be done by a smaller group of engineers in a week or two, if those engineers know how to wield the tools and make decisions based on product context. We are organized around that reality not as an experiment, but as the operating mode.\nConcretely, that means:\n• Small teams, individual ownership. We work in small, focused teams that move quickly together, and every initiative has one named DRI, either a PM or an engineer. The DRI owns the outcome, drives the decisions, and is accountable when it ships and when it breaks. As an engineer, you’ll be a DRI where appropriate, and when not, you’ll support the DRI and hold product and others accountable to their responsibilities, including bringing the right context, not blocking progress, and ensuring outcomes are achieved.\n• Push the pace. You are expected to set the tempo, not match it. If a review is sitting, you nudge it. If a decision is stalled, you force it. If the team is moving slower than the problem demands, you name it and figure out why.\n• Protect focus. Disciplined focus is an asset. When something interrupts you or your team, be it a flaky alert, a recurring question from another team, a manual step that lives in someone’s head, a Slack ping that should have been a doc, you fix it at the source so it stops happening.\n• AI is in the critical path. We are not “exploring” AI tooling. Agentic workflows are the default. You are building leverage with these tools week over week.\n• Accountable to outcomes. “Done” is measured in production behavior, member impact, and ultimately business results. We trust engineers to make local decisions, and we hold them accountable for the results.\nAbout You ✨\nThis is the disposition we're hiring for, and this is the part that determines whether you'll enjoy yourself and thrive.\nHigh agency. You are undeterred by imperfect conditions. Missing context, ambiguous ownership, and half-built tooling. Here, you get real autonomy to go fast and make progress, and the rest of the org is held accountable for not being a blocker.\nOptimize for delivery. Perfect isn't the target. Good enough, shipped, and ready to iterate is the stance. We hold quality in line with speed, because without both, we will not go far. We don't wait for certainty, and we don't mistake polish for progress.\nYou decide quickly. We are not optimizing for consensus. We often operate in a low information environment. As such, you will be empowered to decide. We expect you to work closely with the people aligned to your target outcome, and to pull in others when their input genuinely changes the answer. But excessive collaboration is not a virtue here.\nYou hold a high bar, including for yourself. You give and receive direct, specific feedback. You name problems early, and you don't let things drift because the conversation is uncomfortable.\nYou likely have:\n• 2+ years of software engineering experience , with a track record of leading initiatives end-to-end. You've been the DRI on your own work and shipped things that mattered.\n• Comfortable in ambiguity. You can take a loosely defined problem, ask the right questions, and turn it into a working thing. You know when to make the call and when to pull in someone with more context.\n• Fluent with AI-assisted development. You use Codex, Claude Code, or equivalent daily. But more importantly, you are developing your own patterns and workflows, and have experienced where current tools and workflows break down. You have concrete examples from your own work.\n• Strong fundamentals in our stack or adjacent technologies. C#/.NET, TypeScript, React, SQL, distributed systems, cloud infrastructure (Azure and/or AWS). You've operated production systems, not just built them.\n• Collaborate across boundaries. You work effectively with product, design, and other teams, and you earn trust through reliable delivery and clear communication.\n• You share what you learn. You give clear, constructive feedback in reviews and welcome it in return.\n• Healthcare or regulated-industry experience is a plus but not required.\nWhy This Role Matters 🧡\nFertility and family-building care is one of the most personal, consequential journeys a person can take. The technology Carrot bui",
+   "tags": [
+    "software engineering",
+    "javascript",
+    "react",
+    "coding",
+    "c++",
+    "sql",
+    "ai",
+    "ux",
+    "product",
+    "privacy"
+   ],
+   "rep": "job",
+   "verifyNote": "posted 1 day(s) ago and still listed as active",
+   "checked": "2026-12-12T06:37:24.188Z",
+   "repNote": "no posts calling “Carrot” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-16)",
+   "firstSeen": "2026-12-12T07:08:28.577Z"
+  },
+  {
+   "id": "f-vq0p4u",
+   "title": "People Systems & Payroll Analyst",
+   "org": "Carrot",
+   "url": "https://jobicy.com/jobs/168499-people-systems-payroll-analyst",
+   "source": "Jobicy",
+   "sourceUrl": "https://jobicy.com",
+   "kind": "job",
+   "jobType": "Full-Time",
+   "fields": [
+    "tech",
+    "art",
+    "research"
+   ],
+   "pay": "paid",
+   "where": "remote",
+   "whereNote": "Anywhere",
+   "payNote": "",
+   "deadline": null,
+   "date": "2026-12-11T12:45:36+00:00",
+   "blurb": "About Carrot : Carrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand…",
+   "fullText": "About Carrot :\nCarrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand multinational employers, health plans, and health systems trust Carrot to support millions of members across 195 countries – from pre-pregnancy through menopause and major life moments in between. Carrot's comprehensive clinical program delivers industry-leading cost savings for plan sponsors and award-winning experiences and improved outcomes for millions of people worldwide.\nCarrot is widely regarded as a defining force in healthcare innovation as a recipient of several top-tier awards, including Fast Company's 'Most Innovative Companies' and CNBC's '100 Barrier Breaking Startups'. The company is regularly cited by leading global outlets — including The Economist, Bloomberg, The Wall Street Journal, NPR, ABC News, and Harvard Business Review — as a leading voice on digital health, the future of work, and family health. Learn more at get-carrot.com .\nThe Opportunity 🚀\nCarrot's People team is building a way of working where systems, automation, and AI carry the repetitive load so our people can focus on work that needs judgment. As our People Systems & Payroll Analyst, you will be the architect behind that shift, owning the infrastructure, reporting, and workflows that keep the employee experience accurate and efficient across a growing global workforce.\nDay to day, you will lead our Rippling HRIS implementation, one of the most significant systems projects on the People roadmap, from configuration and data migration through rollout. You will design workflow automation across People systems, introduce AI tools for repetitive People Operations tasks, and build the reporting leaders rely on. You will also run multistate and international payroll in our current systems (ADP Workforce Now, with Deel for employer-of-record) and carry it onto Rippling as the platform comes online.\nThis role is for someone who would rather be the systems architect who happens to run payroll well than a payroll processor who dabbles in systems. You will shape the tools, standards, and habits that define how the People team operates for years to come.\nWhat You’ll Own 💼\nIn this role, you will:\n• Lead the Rippling HRIS implementation end-to-end, partnering with the Sr. Director, People Operations on system configuration, data migration, and rollout.\n• Design, build, and maintain workflow automation across People systems to steadily reduce manual administrative work.\n• Lead adoption of AI tools for repetitive People Operations tasks, in partnership with the broader People team.\n• Build and maintain People Operations reporting and analytics, delivering recurring and ad hoc insights to leadership.\n• Run accurate, on-time multistate and international payroll in our current systems (ADP Workforce Now, and Deel for employer-of-record), and lead the transition of payroll onto Rippling as the implementation comes online.\n• Maintain data integrity and strong controls across payroll and HR systems.\n• Partner with the Total Rewards Sr. Manager on payroll-related compliance and reporting needs.\nWhat Success Looks Like 📈\nIn your first 12–18 months, you will have:\n• Delivered the Rippling HRIS implementation on the agreed timeline, with employee data migrated, validated, and signed off before cutover.\n• Moved payroll onto Rippling while keeping pay accurate and on time through the transition, across states and international employees.\n• Run every payroll cycle in our current systems accurately and on schedule, with documented reconciliations and clear controls.\n• Launched workflow automations across People systems that measurably reduce manual administrative work.\n• Established recurring People Operations reporting, with a clear cadence, that leaders trust and use to make decisions.\n• Brought AI tools into repeatable People Operations tasks, with documented practices the broader team has adopted.\nAbout You ✨\nYou likely have:\n• 3-5 years of experience in HRIS systems and/or payroll administration.\n• Prior experience supporting or administering an HRIS (Rippling, Workday, or similar).\n• Hands-on experience with ADP or a comparable payroll platform, including full-cycle multistate payroll and payroll tax compliance.\n• Strong Excel and data skills, and comfort working with sensitive, confidential employee data.\n• A systems-first mindset, with genuine curiosity about using automation and AI to replace manual process.\nNice to Have ⭐\nWhile not required, we would be especially excited if you bring:\n• Direct Rippling admin or implementation experience.\n• Experience optimizing business processes and workflows.\n• Exposure to applying AI tools (for example, Glean or Claude) in an HR or People Operations context.\n• Experience running international payroll through employer-of-record (EOR) providers such as Deel.\nWhy This Role Matters 🧡\nCarrot exists to expand access to fertility and family-building care, and the People team makes sure the people delivering on that mission are paid accurately and on time, supported by systems they can trust. For our employees, pay is personal. Getting it right every cycle, across every state and country, builds the confidence that lets everyone focus on the work.\nThis role also sets the foundation for how the People team scales. The Rippling implementation, the automation you build, and the way we adopt AI will shape how efficiently we support a growing workforce for years to come, and will give leadership reliable data for the decisions ahead.\nInterview Process 🤝\nWe believe in a thoughtful and transparent interview process designed to create alignment for both candidates and our team.\nFor this role, candidates can expect:\n• Recruiter Screen: 30 minutes\n• Hiring Manager Interview: 30–45 minutes\n• Cross-Functional Panel Interviews: 30–45 minutes\n• Hiring Manager Wrap-Up: 15 minutes\nThroughout the process, we will share additional context about the team, business priorities, customer landscape, and what success looks like in this role.\nWhy Candidates Join Carrot 🌍\nCarrot offers the opportunity to do meaningful work in service of a deeply human mission.\nHighlights include:\n• A mission-driven company focused on expanding access to fertility and family-forming care globally.\n• A high-growth environment where leaders are empowered to shape strategy and drive impact.\n• Competitive compensation, equity, and comprehensive benefits.\n• Flexible Time Off and a culture that actively encourages employees to recharge.\n• Comprehensive parental leave and family-forming benefits.\n• A collaborative, inclusive, and values-driven culture.\n• The opportunity to work alongside passionate, thoughtful teammates committed to improving healthcare outcomes worldwide.\nCompensation 💰\nCarrot offers a holistic Total Rewards package designed to support you in all aspects of life, inside and outside of work. Our benefits include comprehensive health and wellness coverage, retirement savings plans, parental leave, family-forming assistance, and a competitive compensation package.\nCompensation for this role is structured as base salary plus equity, giving you ownership in Carrot's long-term growth. This role does not include an annual bonus or variable compensation.\nBase salary ranges are aligned to geographic markets:\n• Premium markets (within 50 miles of Seattle, the San Francisco Bay Area, or New York City): $106,000.00 $120,000.00\n• National markets (all other US locations): $96,000.00 $115,000.00\nYour actual starting salary within the range will be based on your job-related skills and experience, confirmed during the interview process.\nFraud and Security Notice: Please note that all communication regarding job opportunities at Carrot will come exclusively from an @get-carrot.com email address. If you receive messages from any other domain, please disregard them and repo",
+   "tags": [
+    "data",
+    "ai",
+    "privacy",
+    "design",
+    "qualitative"
+   ],
+   "rep": "job",
+   "verifyNote": "posted 1 day(s) ago and still listed as active",
+   "checked": "2026-12-12T06:37:24.188Z",
+   "repNote": "no posts calling “Carrot” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-16)",
+   "firstSeen": "2026-12-12T07:08:28.577Z"
+  },
+  {
+   "id": "f-12jgxq4",
+   "title": "Content Operations - Audiobooks",
+   "org": "Elevenlabs",
+   "url": "https://jobicy.com/jobs/168491-content-operations-audiobooks",
+   "source": "Jobicy",
+   "sourceUrl": "https://jobicy.com",
+   "kind": "job",
+   "jobType": "Full-Time",
+   "fields": [
+    "tech",
+    "art",
+    "research"
+   ],
+   "pay": "paid",
+   "where": "remote",
+   "whereNote": "Brazil,  Canada,  Spain,  UK,  USA",
+   "payNote": "",
+   "deadline": null,
+   "date": "2026-12-11T12:36:56+00:00",
+   "blurb": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of…",
+   "fullText": "About ElevenLabs\nElevenLabs is an AI research and product company transforming how we interact with technology.\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always.\nWe have expanded from voice into three main platforms:\n•\nElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale.\n•\nElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages.\n•\nElevenAPI gives developers access to our leading AI audio foundational models.\nEverything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you.\nHow we work\n•\nHigh-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy.\n•\nImpact not job titles: We don’t have job titles. Instead, it’s about the impact you have. No task is above or beneath you.\n•\nAI first: We use AI to move faster with higher-quality results. We do this across the whole company—from engineering to growth to operations.\n•\nExcellence everywhere: Everything we do should match the quality of our AI models.\n•\nGlobal team: We prioritize your talent, not your location.\nWhat we offer\n•\nInnovative culture: You’ll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of what’s possible.\n•\nGrowth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities.\n•\nLearning & development : ElevenLabs proactively supports professional development through an annual discretionary stipend.\n•\nSocial travel : We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose.\n•\nAnnual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and Cancún\n•\nCo-working : If you’re not located near one of our main hubs, we offer a monthly co-working stipend.\nAbout the role\nProductions is the 'done for you' managed services wing of ElevenLabs made for creators and media businesses. We bring together our AI audio tools and human experts to unlock human-edited dubs, audiobooks, and more in 15+ languages directly on the ElevenLabs platform.\nHere are a few recent projects Productions has helped bring to life:\n•\nDubbing for some of the world's biggest creators (DudePerfect, Lex Fridman, Andrew Huberman) and media businesses\n•\nAudiobook production for leading publishers and digital storytelling platforms\n•\nVoice creation, sound design, and other audio engineering services for ElevenLabs' largest customers\n•\nYou can learn more about Productions here: https://elevenlabs.io/productions\nJoining us in Content Operations, you will:\n•\nOwn end-to-end project delivery of our Productions, from content intake to team staffing to timely project delivery\n•\nOwn your own book of accounts and be the face of Productions in front of customers, scoping projects before kick off, answering adhoc queries, and growing contracts beyond their original value\n•\nCollaborate with Engineering, Operations and Language teams to improve our documentation, process and automation capabilities\nRequirements\n•\nProject management – you’re a ruthless operator and thrive when trusted with many conflicting priorities\n•\nCommercial exposure - you have experience in a customer-facing role (e.g. CSM, account manager, Sales)\n•\nPace - you enjoy operating in an early‑stage, high‑growth environment, including implementing new ideas and iterating quickly\n•\nTeam collaboration - you’re skilled at collaborating across various functions and driving the best possible team outcome\n•\nBonus points for:\n•\nExperience in Ops-heavy roles\n•\nExperience in the localization or audio production industry\nLocation\nThis role is remote and can be executed globally. If you prefer, you can work from our offices in Bangalore, Dublin, London, New York, San Francisco, Tokyo, and Warsaw.\n#LI-Remote\nWe are an equal opportunity employer and do not discriminate on the basis of race, religion, national origin, gender, sexual orientation, age, veteran status, disability or other legally protected statuses.\nTo find out how we use and protect your personal data during the hiring process, please see our Candidate Privacy Notice .",
+   "tags": [
+    "data",
+    "ai",
+    "product",
+    "privacy",
+    "video",
+    "design",
+    "research"
+   ],
+   "rep": "job",
+   "verifyNote": "posted 1 day(s) ago and still listed as active",
+   "checked": "2026-12-12T06:37:24.188Z",
+   "repNote": "no posts calling “Elevenlabs” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-13)",
+   "firstSeen": "2026-12-12T07:08:28.577Z"
+  },
+  {
+   "id": "f-wprbzy",
+   "title": "Production Manager (English Speaking)",
+   "org": "Elevenlabs",
+   "url": "https://jobicy.com/jobs/168488-production-manager-english-speaking",
+   "source": "Jobicy",
+   "sourceUrl": "https://jobicy.com",
+   "kind": "job",
+   "jobType": "Full-Time",
+   "fields": [
+    "tech",
+    "art",
+    "research"
+   ],
+   "pay": "paid",
+   "where": "remote",
+   "whereNote": "Canada,  Germany,  Netherlands,  Poland,  Spain,  Sweden,  UK,  USA",
+   "payNote": "",
+   "deadline": null,
+   "date": "2026-12-11T12:36:48+00:00",
+   "blurb": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of…",
+   "fullText": "About ElevenLabs\nElevenLabs is an AI research and product company transforming how we interact with technology.\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always.\nWe have expanded from voice into three main platforms:\n•\nElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale.\n•\nElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages.\n•\nElevenAPI gives developers access to our leading AI audio foundational models.\nEverything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you.\nHow we work\n•\nHigh-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy.\n•\nImpact not job titles: We don’t have job titles. Instead, it’s about the impact you have. No task is above or beneath you.\n•\nAI first: We use AI to move faster with higher-quality results. We do this across the whole company—from engineering to growth to operations.\n•\nExcellence everywhere: Everything we do should match the quality of our AI models.\n•\nGlobal team: We prioritize your talent, not your location.\nWhat we offer\n•\nInnovative culture: You’ll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of what’s possible.\n•\nGrowth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities.\n•\nLearning & development : ElevenLabs proactively supports professional development through an annual discretionary stipend.\n•\nSocial travel : We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose.\n•\nAnnual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and Cancún\n•\nCo-working : If you’re not located near one of our main hubs, we offer a monthly co-working stipend.\nAbout the role\nProductions is the 'done for you' managed services wing of ElevenLabs made for creators and media businesses. We bring together our AI audio tools and human experts to unlock human-edited dubs, audiobooks, and more in 15+ languages directly on the ElevenLabs platform.\nHere are a few recent projects Productions has helped bring to life:\n•\nDubbing for some of the world's biggest creators (DudePerfect, Lex Fridman, Andrew Huberman), media businesses (Headspace) and broadcasters (Mediaset)\n•\nAudiobook production for leading publishers and digital storytelling platforms\n•\nVoice creation, sound design, and other audio engineering services for ElevenLabs' largest customers\n•\nYou can learn more about Productions here: https://elevenlabs.io/productions\nAs a Production Manager, you drive the success of Productions for one or multiple language teams, including:\n•\nOnboarding and training linguists and other audio professionals (Producers) to use the ElevenLabs platform\n•\nBuilding quality control and monitoring systems for your language to ensure the dubs, audiobooks, and other content we deliver sound natural and professional-grade\n•\nWorking with the Productions product and engineering team to optimize our tools and processes for high-quality content creation\n•\nDefine our editorial line and set our creative direction, such as style guides, voice casting, translation and adaptation principles\nRequirements\nWhile we don’t require any formal experience, certifications, or degrees, the following will set you apart as a candidate for a Production Manager role:\n•\nNative speaker of or native-level knowledge of English.\n•\nExperience building and/or running a production team inside a language service provider (LSP), localization agency, media company, or similar for one or multiple of the following:\n•\nTranscripts\n•\nTranslations\n•\nDubs\n•\nAudiobooks\n•\nStrong attention to detail : you should have keen eyes and ears in your native language and be capable of spotting even the smallest inconsistencies or mistakes that keep something from reading or sounding 100% natural.\n•\nComfortable giving feedback: you will be responsible for the quality of content the team produces in your language and should feel comfortable setting and maintaining a high bar.\n•\nBonus points for:\n•\nFamiliarity with the ElevenLabs platform, including our transcript editor, Studio, and dubbing products\n•\nNative-level abilities in multiple non-English languages\nLocation\nThis role is remote and can be executed globally. If you prefer, you can work from our offices in London, New York, San Francisco, and Warsaw.\n#LI-Remote\nWe are an equal opportunity employer and do not discriminate on the basis of race, religion, national origin, gender, sexual orientation, age, veteran status, disability or other legally protected statuses.\nTo find out how we use and protect your personal data during the hiring process, please see our Candidate Privacy Notice .",
+   "tags": [
+    "data",
+    "ai",
+    "product",
+    "privacy",
+    "video",
+    "design",
+    "writing",
+    "social media",
+    "research"
+   ],
+   "rep": "job",
+   "verifyNote": "posted 1 day(s) ago and still listed as active",
+   "checked": "2026-12-12T06:37:24.188Z",
+   "repNote": "no posts calling “Elevenlabs” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-13)",
+   "firstSeen": "2026-12-12T07:08:28.577Z"
+  },
   {
    "id": "f-zj2lof",
    "title": "Software Engineering Manager (Backend SaaS)",
@@ -514,8 +664,8 @@
     "policy"
    ],
    "rep": "job",
-   "verifyNote": "posted 0 day(s) ago and still listed as active",
-   "checked": "2026-12-11T06:40:39.072Z",
+   "verifyNote": "posted 1 day(s) ago and still listed as active",
+   "checked": "2026-12-12T06:37:24.188Z",
    "repNote": "no posts calling “Canonical” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-18)",
    "firstSeen": "2026-12-11T07:11:58.059Z"
   },
@@ -553,47 +703,9 @@
     "art criticism"
    ],
    "rep": "job",
-   "verifyNote": "posted 0 day(s) ago and still listed as active",
-   "checked": "2026-12-11T06:40:39.072Z",
+   "verifyNote": "posted 1 day(s) ago and still listed as active",
+   "checked": "2026-12-12T06:37:24.188Z",
    "repNote": "no posts calling “Canonical” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-18)",
-   "firstSeen": "2026-12-11T07:11:58.059Z"
-  },
-  {
-   "id": "f-1x9a0ex",
-   "title": "Support Engineer (AMER - Weekends)",
-   "org": "Supabase",
-   "url": "https://jobicy.com/jobs/152807-support-engineer-amer-weekends",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "job",
-   "jobType": "Full-Time",
-   "fields": [
-    "tech",
-    "art"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "LATAM,  Canada,  USA",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-11T03:21:42+00:00",
-   "blurb": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated…",
-   "fullText": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth.\nWe are seeking Support Engineers to provide world-class developer support for anyone experiencing issues or seeking guidance when using Supabase. The support team is globally distributed with a strong focus on minimizing time to fix, and works closely with the product engineering and growth teams.\nYou will:\n•\nProvide initial and timely responses to all support cases for a variety of topics, from billing or pre-sales requests to optimization or implementation questions.\n•\nTriage support cases including directing users to previous answers, code examples, documentation, or escalating to specific technical or business team members.\n•\nMonitor multiple feedback channels, e.g. Github Issues & Discussions (check them here: https://github.com/supabase/supabase/issues ).\n•\nIdentify where internal tooling might be developed or obtained to improve support efficiency.\n•\nReproduce issues, create test cases and improve test coverage, if you have experience with testing.\nYou are:\n•\nExperienced in customer support, with 3+ years of experience providing developer support to technical customers.\n•\nProficient in SQL (ideally PostgreSQL). You feel comfortable with complex SQL queries. If you have a database administration experience, it’s a plus.\n•\nExcellent communication skills and fluency in English.\n•\nSkilled in using Linux/Unix operating systems and the command line.\n•\nExperienced working with GitHub Issues and Discussions.\n•\nBonus points if you're familiar with popular JavaScript frameworks like React, Vue, and Svelte and have some experience with Node.js.\n•\nHaving a degree in Computer Science is a plus too.\nTimezones & Logistics\n•\nIt’s a full-time position with 4 10-hour shifts, permanently covering weekends during NASA hours: 16:00-02:00 UTC\n•\nWe are primarily looking for someone in North or South America timezones for this shift.\n•\nThis position covers Friday → Monday based on the above UTC times, so this may vary slightly for your specific timezone.\nWhat We Offer\n•\nFully Remote\nWe hire globally. We believe you can do your best work from anywhere. There are no Supabase offices, but we provide a WeWork membership or co-working allowance you can use anywhere in the world.\n•\nESOP\nEvery team member receives ESOP (equity ownership) in the company. We want everyone to share in the upside of what we’re building together.\n•\nTech Allowance\nUse this budget to set up your ideal work environment—laptop, monitor, headphones, or whatever helps you do your best work.\n•\nHealth Benefits\nSupabase covers 100% of health insurance for employees and 80% for dependents, wherever you are. Your wellbeing and your family’s health are important to us.\n•\nAnnual Off-Sites\nOnce a year, the entire company gathers in a new city for a week of connection, collaboration, and fun. It’s a highlight of our year.\n•\nFlexible Work\nWe operate asynchronously and trust you to manage your own time. You know what needs to be done and when.\n•\nProfessional Development\nEvery team member receives an annual education allowance to spend on learning—courses, books, conferences, or anything that supports your growth.\nAbout the Team\nSupabase was born-remote and open-source-first. We believe our globally distributed team is our secret weapon in building tools developers love.\n•\n~400 team members\n•\n60+ countries\n•\n20+ languages spoken\n•\nOver $1B raised (including our $500M Series F)\n•\n540,000+ community members\nWe move fast, build in public, and use what we ship. If it’s in your project, we probably use it in ours too. We believe deeply in the open-source ecosystem and strive to support—not replace—existing tools and communities.",
-   "tags": [
-    "javascript",
-    "sql",
-    "software engineering",
-    "open source",
-    "react",
-    "coding",
-    "git",
-    "product",
-    "teaching"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 0 day(s) ago and still listed as active",
-   "checked": "2026-12-11T06:40:39.072Z",
-   "repNote": "no posts calling “Supabase” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-16)",
    "firstSeen": "2026-12-11T07:11:58.059Z"
   },
   {
@@ -617,7 +729,7 @@
    "deadline": null,
    "date": "2026-12-09T17:20:17+00:00",
    "blurb": "About Healthy Gamer If you grew up on the Internet like us, you know mental health is more important than ever. But many people face obstacles when seeking traditional mental health care, like finding the right support or having the right…",
-   "fullText": "About Healthy Gamer\nIf you grew up on the Internet like us, you know mental health is more important than ever. But many people face obstacles when seeking traditional mental health care, like finding the right support or having the right insurance.\nAt Healthy Gamer, we think modern mental health care should be inclusive and affordable. Our coaching service has helped over 13,000 people across 77 countries since it launched in November 2019. Our movement is gaining traction, putting us in the top 0.1% of Twitch streamers and the top 1% of YouTube channels. And weâre working on even more resources to help people find a way forward when they need it.\nWeâve made an impact in the gaming community, but thatâs not where our mission ends. We want to change how people think about and deal with mental health, and weâre looking for passionate people to help us get there. We are building teams of the best and the brightest in mental wellness, and we are having fun doing it.\nWhat You'll Do\nDr. K has spent years making videos that explain mental health in plain, honest language. Most of that work lives on YouTube, where search engines and AI assistants canât find it as easily as they should. We want to change that.\nAs our AI Content Manager, youâll run the engine that turns those video transcripts into articles people can find. That means articles that rank on Google (SEO), answer questions directly in search results (AEO), and get cited by AI assistants like ChatGPT and Perplexity (GEO). Youâll build and refine the AI workflows, edit every draft until it sounds like a person wrote it, and publish about 15 articles a month to our site. The goal is steady growth in search and AI-driven traffic, without giving up clinical accuracy or the voice our audience trusts.\nResponsibilities:\n• Run the content engine week to week, turning YouTube transcripts into blog articles, plus supporting email drafts, LinkedIn drafts, and short-clip suggestions.\n• Build, test, and improve the AI workflows behind the engine (prompts, checklists, and review steps), and document them so others on the team can run them.\n• Plan each article before drafting: choose the primary keyword, map it to a content cluster, and write short framing notes for the audience.\n• Edit every draft for voice, flow, and accuracy. Cut anything that reads like a template or sounds like a machine wrote it.\n• Optimize each article for SEO, AEO, and GEO: keywords in the right places, clear answers to the questions people ask, well-structured headings, meta titles and descriptions, alt text, and internal links.\n• Check clinical language against our accuracy checklist, use person-first and non-stigmatizing language, and send articles to clinical review when needed.\n• Make sure every research claim links to a source from the video or our approved citation list.\n• Publish to our Framer CMS: upload articles and metadata, choose featured images and graphics, tag content, and schedule about 15 articles a month.\n• Refresh existing blog posts so older content keeps earning traffic.\n• Track keyword rankings, organic traffic, and AI-driven traffic in Semrush and Amplitude, and report weekly and monthly on whatâs working.\n• Work with our marketing, design, development, and performance teams, plus our technical SEO agency, to keep the site easy for search engines and AI tools to read.\nWho You Are:\n• A strong editor who can take an AI draft and make it sound like a person with something to say.\n• A systems thinker who likes building repeatable workflows and improving them over time.\n• Curious about AI tools and clear-eyed about where they fall short.\n• Careful with facts, especially when the topic is mental health.\n• Organized and self-directed. You can keep a steady publishing schedule without daily check-ins.\nThis role is not responsible for:\n• Designing or building website templates and site architecture. Our design and development team owns those.\n• Technical SEO audits and site fixes. Our technical SEO agency handles those.\n• Final clinical sign-off. Articles that need it go to clinical review.\n• Final approval or posting of LinkedIn content. You write the drafts, and the team approves and posts them.\n• Making videos or cutting short clips. You suggest timestamps, and the content team decides what to cut.\n• Paid advertising or performance campaigns.\nQualifications\nMust have:\n• 5+ years writing or editing content for SEO, with published articles that rank.\n• Hands-on experience building content workflows with AI tools such as Claude, ChatGPT, or similar, including writing and testing prompts.\n• A working knowledge of AEO and GEO: how answer engines and AI assistants decide which content to show and cite.\n• Experience writing about mental health, healthcare, or another field where accuracy matters.\n• Experience publishing in a CMS such as Framer, Webflow, or WordPress.\n• Comfort with SEO and analytics tools such as Semrush, Ahrefs, or Google Search Console.\nNice to have:\n• Experience with Framer specifically.\n• Experience turning video or podcast content into written articles.\n• You know gaming and internet culture, or you already watch Dr. K.\nWhy you'll love this work\n• Remote from day one. Work from anywhere in the US, with a team that knows how to collaborate online.\n• Real impact. Your articles help people find mental health support, often for the first time.\n• A team that listens. Your recommendations shape how the content engine grows.\n• Room to grow. You'll help shape a new content program as it expands into new topics and formats.\nPlease mention the word **FLEXIBLE** and tag RNC4xNTQuNTEuODI= when applying to show you read the job post completely (#RNC4xNTQuNTEuODI=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "fullText": "About Healthy Gamer\nIf you grew up on the Internet like us, you know mental health is more important than ever. But many people face obstacles when seeking traditional mental health care, like finding the right support or having the right insurance.\nAt Healthy Gamer, we think modern mental health care should be inclusive and affordable. Our coaching service has helped over 13,000 people across 77 countries since it launched in November 2019. Our movement is gaining traction, putting us in the top 0.1% of Twitch streamers and the top 1% of YouTube channels. And weâre working on even more resources to help people find a way forward when they need it.\nWeâve made an impact in the gaming community, but thatâs not where our mission ends. We want to change how people think about and deal with mental health, and weâre looking for passionate people to help us get there. We are building teams of the best and the brightest in mental wellness, and we are having fun doing it.\nWhat You'll Do\nDr. K has spent years making videos that explain mental health in plain, honest language. Most of that work lives on YouTube, where search engines and AI assistants canât find it as easily as they should. We want to change that.\nAs our AI Content Manager, youâll run the engine that turns those video transcripts into articles people can find. That means articles that rank on Google (SEO), answer questions directly in search results (AEO), and get cited by AI assistants like ChatGPT and Perplexity (GEO). Youâll build and refine the AI workflows, edit every draft until it sounds like a person wrote it, and publish about 15 articles a month to our site. The goal is steady growth in search and AI-driven traffic, without giving up clinical accuracy or the voice our audience trusts.\nResponsibilities:\n• Run the content engine week to week, turning YouTube transcripts into blog articles, plus supporting email drafts, LinkedIn drafts, and short-clip suggestions.\n• Build, test, and improve the AI workflows behind the engine (prompts, checklists, and review steps), and document them so others on the team can run them.\n• Plan each article before drafting: choose the primary keyword, map it to a content cluster, and write short framing notes for the audience.\n• Edit every draft for voice, flow, and accuracy. Cut anything that reads like a template or sounds like a machine wrote it.\n• Optimize each article for SEO, AEO, and GEO: keywords in the right places, clear answers to the questions people ask, well-structured headings, meta titles and descriptions, alt text, and internal links.\n• Check clinical language against our accuracy checklist, use person-first and non-stigmatizing language, and send articles to clinical review when needed.\n• Make sure every research claim links to a source from the video or our approved citation list.\n• Publish to our Framer CMS: upload articles and metadata, choose featured images and graphics, tag content, and schedule about 15 articles a month.\n• Refresh existing blog posts so older content keeps earning traffic.\n• Track keyword rankings, organic traffic, and AI-driven traffic in Semrush and Amplitude, and report weekly and monthly on whatâs working.\n• Work with our marketing, design, development, and performance teams, plus our technical SEO agency, to keep the site easy for search engines and AI tools to read.\nWho You Are:\n• A strong editor who can take an AI draft and make it sound like a person with something to say.\n• A systems thinker who likes building repeatable workflows and improving them over time.\n• Curious about AI tools and clear-eyed about where they fall short.\n• Careful with facts, especially when the topic is mental health.\n• Organized and self-directed. You can keep a steady publishing schedule without daily check-ins.\nThis role is not responsible for:\n• Designing or building website templates and site architecture. Our design and development team owns those.\n• Technical SEO audits and site fixes. Our technical SEO agency handles those.\n• Final clinical sign-off. Articles that need it go to clinical review.\n• Final approval or posting of LinkedIn content. You write the drafts, and the team approves and posts them.\n• Making videos or cutting short clips. You suggest timestamps, and the content team decides what to cut.\n• Paid advertising or performance campaigns.\nQualifications\nMust have:\n• 5+ years writing or editing content for SEO, with published articles that rank.\n• Hands-on experience building content workflows with AI tools such as Claude, ChatGPT, or similar, including writing and testing prompts.\n• A working knowledge of AEO and GEO: how answer engines and AI assistants decide which content to show and cite.\n• Experience writing about mental health, healthcare, or another field where accuracy matters.\n• Experience publishing in a CMS such as Framer, Webflow, or WordPress.\n• Comfort with SEO and analytics tools such as Semrush, Ahrefs, or Google Search Console.\nNice to have:\n• Experience with Framer specifically.\n• Experience turning video or podcast content into written articles.\n• You know gaming and internet culture, or you already watch Dr. K.\nWhy you'll love this work\n• Remote from day one. Work from anywhere in the US, with a team that knows how to collaborate online.\n• Real impact. Your articles help people find mental health support, often for the first time.\n• A team that listens. Your recommendations shape how the content engine grows.\n• Room to grow. You'll help shape a new content program as it expands into new topics and formats.\nPlease mention the word **FLEXIBLE** and tag RMjAuNjQuMjUuMTY= when applying to show you read the job post completely (#RMjAuNjQuMjUuMTY=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "tags": [
     "writing",
     "ai",
@@ -631,8 +743,8 @@
     "research"
    ],
    "rep": "job",
-   "verifyNote": "posted 2 day(s) ago and still listed as active",
-   "checked": "2026-12-11T06:40:39.072Z",
+   "verifyNote": "posted 3 day(s) ago and still listed as active",
+   "checked": "2026-12-12T06:37:24.188Z",
    "repNote": "no posts calling “Healthy Gamer” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-11)",
    "firstSeen": "2026-12-11T07:11:58.059Z"
   },
@@ -671,8 +783,8 @@
     "privacy"
    ],
    "rep": "job",
-   "verifyNote": "posted 3 day(s) ago and still listed as active",
-   "checked": "2026-12-11T06:40:39.072Z",
+   "verifyNote": "posted 4 day(s) ago and still listed as active",
+   "checked": "2026-12-12T06:37:24.188Z",
    "repNote": "no posts calling “Jitterbit” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-11)",
    "firstSeen": "2026-12-11T07:11:58.059Z"
   },
@@ -697,7 +809,7 @@
    "deadline": null,
    "date": "2026-12-08T17:20:18+00:00",
    "blurb": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of…",
-   "fullText": "About ElevenLabs\nElevenLabs is an AI research and product company transforming how we interact with technology.\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always.\nWe have expanded from voice into three main platforms:\n• ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale.\n• ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages.\n• ElevenAPI gives developers access to our leading AI audio foundational models.\nEverything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you.\nHow we work\n• High-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy.\n• Impact not job titles: We donât have job titles. Instead, itâs about the impact you have. No task is above or beneath you.\n• AI first: We use AI to move faster with higher-quality results. We do this across the whole companyâfrom engineering to growth to operations.\n• Excellence everywhere: Everything we do should match the quality of our AI models.\n• Global team: We prioritize your talent, not your location.\nWhat we offer\n• Innovative culture: Youâll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of whatâs possible.\n• Growth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities.\n• Learning & development : ElevenLabs proactively supports professional development through an annual discretionary stipend.\n• Social travel : We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose.\n• Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and CancÃºn\n• Co-working : If youâre not located near one of our main hubs, we offer a monthly co-working stipend.\nAbout the roleÂ\nProductions is the 'done for you' managed services wing of ElevenLabs made for creators and media businesses. We bring together our AI audio tools and human experts to unlock human-edited dubs, audiobooks, and more in 15+ languages directly on the ElevenLabs platform.\nHere are a few recent projects Productions has helped bring to life:\n• Dubbing for some of the world's biggest creators (DudePerfect, Lex Fridman, Andrew Huberman), media businesses (Headspace) and broadcasters (Mediaset)\n• Audiobook production for leading publishers and digital storytelling platforms\n• Voice creation, sound design, and other audio engineering services for ElevenLabs' largest customers\n• You can learn more about Productions here: https://elevenlabs.io/productions\nAs a Production Manager, you drive the success of Productions for one or multiple language teams, including:\n• Onboarding and training linguists and other audio professionals (Producers) to use the ElevenLabs platform\n• Building quality control and monitoring systems for your language to ensure the dubs, audiobooks, and other content we deliver sound natural and professional-gradeÂ\n• Working with the Productions product and engineering team to optimize our tools and processes for high-quality content creation\n• Define our editorial line and set our creative direction, such as style guides, voice casting, translation and adaptation principles\nRequirements\nWhile we donât require any formal experience, certifications, or degrees, the following will set you apart as a candidate for a Production Manager role:\n• Native speaker of or native-level knowledge of English.\n• Experience building and/or running a production team inside a language service provider (LSP), localization agency, media company, or similar for one or multiple of the following:\n• Transcripts\n• Translations\n• Dubs\n• Audiobooks\n• Strong attention to detail : you should have keen eyes and ears in your native language and be capable of spotting even the smallest inconsistencies or mistakes that keep something from reading or sounding 100% natural.\n• Comfortable giving feedback: you will be responsible for the quality of content the team produces in your language and should feel comfortable setting and maintaining a high bar.\n• Bonus points for:\n• Familiarity with the ElevenLabs platform, including our transcript editor, Studio, and dubbing products\n• Native-level abilities in multiple non-English languages\nLocation\nThis role is remote and can be executed globally. If you prefer, you can work from our offices in London, New York, San Francisco, and Warsaw.\n#LI-Remote\nWe are an equal opportunity employer and do not discriminate on the basis of race, religion, national origin, gender, sexual orientation, age, veteran status, disability or other legally protected statuses.\nTo find out how we use and protect your personal data during the hiring process, please see our Candidate Privacy Notice .\nPlease mention the word **REVELATION** and tag RNC4xNTQuNTEuODI= when applying to show you read the job post completely (#RNC4xNTQuNTEuODI=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "fullText": "About ElevenLabs\nElevenLabs is an AI research and product company transforming how we interact with technology.\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always.\nWe have expanded from voice into three main platforms:\n• ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale.\n• ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages.\n• ElevenAPI gives developers access to our leading AI audio foundational models.\nEverything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you.\nHow we work\n• High-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy.\n• Impact not job titles: We donât have job titles. Instead, itâs about the impact you have. No task is above or beneath you.\n• AI first: We use AI to move faster with higher-quality results. We do this across the whole companyâfrom engineering to growth to operations.\n• Excellence everywhere: Everything we do should match the quality of our AI models.\n• Global team: We prioritize your talent, not your location.\nWhat we offer\n• Innovative culture: Youâll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of whatâs possible.\n• Growth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities.\n• Learning & development : ElevenLabs proactively supports professional development through an annual discretionary stipend.\n• Social travel : We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose.\n• Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and CancÃºn\n• Co-working : If youâre not located near one of our main hubs, we offer a monthly co-working stipend.\nAbout the roleÂ\nProductions is the 'done for you' managed services wing of ElevenLabs made for creators and media businesses. We bring together our AI audio tools and human experts to unlock human-edited dubs, audiobooks, and more in 15+ languages directly on the ElevenLabs platform.\nHere are a few recent projects Productions has helped bring to life:\n• Dubbing for some of the world's biggest creators (DudePerfect, Lex Fridman, Andrew Huberman), media businesses (Headspace) and broadcasters (Mediaset)\n• Audiobook production for leading publishers and digital storytelling platforms\n• Voice creation, sound design, and other audio engineering services for ElevenLabs' largest customers\n• You can learn more about Productions here: https://elevenlabs.io/productions\nAs a Production Manager, you drive the success of Productions for one or multiple language teams, including:\n• Onboarding and training linguists and other audio professionals (Producers) to use the ElevenLabs platform\n• Building quality control and monitoring systems for your language to ensure the dubs, audiobooks, and other content we deliver sound natural and professional-gradeÂ\n• Working with the Productions product and engineering team to optimize our tools and processes for high-quality content creation\n• Define our editorial line and set our creative direction, such as style guides, voice casting, translation and adaptation principles\nRequirements\nWhile we donât require any formal experience, certifications, or degrees, the following will set you apart as a candidate for a Production Manager role:\n• Native speaker of or native-level knowledge of English.\n• Experience building and/or running a production team inside a language service provider (LSP), localization agency, media company, or similar for one or multiple of the following:\n• Transcripts\n• Translations\n• Dubs\n• Audiobooks\n• Strong attention to detail : you should have keen eyes and ears in your native language and be capable of spotting even the smallest inconsistencies or mistakes that keep something from reading or sounding 100% natural.\n• Comfortable giving feedback: you will be responsible for the quality of content the team produces in your language and should feel comfortable setting and maintaining a high bar.\n• Bonus points for:\n• Familiarity with the ElevenLabs platform, including our transcript editor, Studio, and dubbing products\n• Native-level abilities in multiple non-English languages\nLocation\nThis role is remote and can be executed globally. If you prefer, you can work from our offices in London, New York, San Francisco, and Warsaw.\n#LI-Remote\nWe are an equal opportunity employer and do not discriminate on the basis of race, religion, national origin, gender, sexual orientation, age, veteran status, disability or other legally protected statuses.\nTo find out how we use and protect your personal data during the hiring process, please see our Candidate Privacy Notice .\nPlease mention the word **REVELATION** and tag RMjAuNjQuMjUuMTY= when applying to show you read the job post completely (#RMjAuNjQuMjUuMTY=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "tags": [
     "data",
     "ai",
@@ -710,8 +822,8 @@
     "research"
    ],
    "rep": "job",
-   "verifyNote": "posted 3 day(s) ago and still listed as active",
-   "checked": "2026-12-11T06:40:39.072Z",
+   "verifyNote": "posted 4 day(s) ago and still listed as active",
+   "checked": "2026-12-12T06:37:24.188Z",
    "repNote": "no posts calling “ElevenLabs” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-13)",
    "firstSeen": "2026-12-10T04:48:06.354Z"
   },
@@ -736,7 +848,7 @@
    "deadline": null,
    "date": "2026-12-08T14:20:13+00:00",
    "blurb": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of…",
-   "fullText": "About ElevenLabs\nElevenLabs is an AI research and product company transforming how we interact with technology.\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always.\nWe have expanded from voice into three main platforms:\n• ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale.\n• ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages.\n• ElevenAPI gives developers access to our leading AI audio foundational models.\nEverything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you.\nHow we work\n• High-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy.\n• Impact not job titles: We donât have job titles. Instead, itâs about the impact you have. No task is above or beneath you.\n• AI first: We use AI to move faster with higher-quality results. We do this across the whole companyâfrom engineering to growth to operations.\n• Excellence everywhere: Everything we do should match the quality of our AI models.\n• Global team: We prioritize your talent, not your location.\nWhat we offer\n• Innovative culture: Youâll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of whatâs possible.\n• Growth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities.\n• Learning & development : ElevenLabs proactively supports professional development through an annual discretionary stipend.\n• Social travel : We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose.\n• Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and CancÃºn\n• Co-working : If youâre not located near one of our main hubs, we offer a monthly co-working stipend.\nAbout the role\nProductions is the 'done for you' managed services wing of ElevenLabs made for creators and media businesses. We bring together our AI audio tools and human experts to unlock human-edited dubs, audiobooks, and more in 15+ languages directly on the ElevenLabs platform.\nÂ\nHere are a few recent projects Productions has helped bring to life:\n• Dubbing for some of the world's biggest creators (DudePerfect, Lex Fridman, Andrew Huberman) and media businesses\n• Audiobook production for leading publishers and digital storytelling platforms\n• Voice creation, sound design, and other audio engineering services for ElevenLabs' largest customers\n• You can learn more about Productions here: https://elevenlabs.io/productions\nÂ\nJoining us in Content Operations, you will:\n• Own end-to-end project delivery of our Productions, from content intake to team staffing to timely project delivery\n• Own your own book of accounts and be the face of Productions in front of customers, scoping projects before kick off, answering adhoc queries, and growing contracts beyond their original value\n• Collaborate with Engineering, Operations and Language teams to improve our documentation, process and automation capabilities\nÂ\nRequirements\n• Project management â youâre a ruthless operator and thrive when trusted with many conflicting priorities\n• Commercial exposure - you have experience in a customer-facing role (e.g. CSM, account manager, Sales)\n• Pace - you enjoy operating in an earlyâstage, highâgrowth environment, including implementing new ideas and iterating quickly\n• Team collaboration - youâre skilled at collaborating across various functions and driving the best possible team outcome\n• Bonus points for:\n• Experience in Ops-heavy roles\n• Experience in the localization or audio production industry\nÂ\nLocation\nThis role is remote and can be executed globally. If you prefer, you can work from our offices in Bangalore, Dublin, London, New York, San Francisco, Tokyo, and Warsaw.\n#LI-Remote\nWe are an equal opportunity employer and do not discriminate on the basis of race, religion, national origin, gender, sexual orientation, age, veteran status, disability or other legally protected statuses.\nTo find out how we use and protect your personal data during the hiring process, please see our Candidate Privacy Notice .\nPlease mention the word **GALORE** and tag RNC4xNTQuNTEuODI= when applying to show you read the job post completely (#RNC4xNTQuNTEuODI=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "fullText": "About ElevenLabs\nElevenLabs is an AI research and product company transforming how we interact with technology.\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always.\nWe have expanded from voice into three main platforms:\n• ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale.\n• ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages.\n• ElevenAPI gives developers access to our leading AI audio foundational models.\nEverything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you.\nHow we work\n• High-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy.\n• Impact not job titles: We donât have job titles. Instead, itâs about the impact you have. No task is above or beneath you.\n• AI first: We use AI to move faster with higher-quality results. We do this across the whole companyâfrom engineering to growth to operations.\n• Excellence everywhere: Everything we do should match the quality of our AI models.\n• Global team: We prioritize your talent, not your location.\nWhat we offer\n• Innovative culture: Youâll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of whatâs possible.\n• Growth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities.\n• Learning & development : ElevenLabs proactively supports professional development through an annual discretionary stipend.\n• Social travel : We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose.\n• Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and CancÃºn\n• Co-working : If youâre not located near one of our main hubs, we offer a monthly co-working stipend.\nAbout the role\nProductions is the 'done for you' managed services wing of ElevenLabs made for creators and media businesses. We bring together our AI audio tools and human experts to unlock human-edited dubs, audiobooks, and more in 15+ languages directly on the ElevenLabs platform.\nÂ\nHere are a few recent projects Productions has helped bring to life:\n• Dubbing for some of the world's biggest creators (DudePerfect, Lex Fridman, Andrew Huberman) and media businesses\n• Audiobook production for leading publishers and digital storytelling platforms\n• Voice creation, sound design, and other audio engineering services for ElevenLabs' largest customers\n• You can learn more about Productions here: https://elevenlabs.io/productions\nÂ\nJoining us in Content Operations, you will:\n• Own end-to-end project delivery of our Productions, from content intake to team staffing to timely project delivery\n• Own your own book of accounts and be the face of Productions in front of customers, scoping projects before kick off, answering adhoc queries, and growing contracts beyond their original value\n• Collaborate with Engineering, Operations and Language teams to improve our documentation, process and automation capabilities\nÂ\nRequirements\n• Project management â youâre a ruthless operator and thrive when trusted with many conflicting priorities\n• Commercial exposure - you have experience in a customer-facing role (e.g. CSM, account manager, Sales)\n• Pace - you enjoy operating in an earlyâstage, highâgrowth environment, including implementing new ideas and iterating quickly\n• Team collaboration - youâre skilled at collaborating across various functions and driving the best possible team outcome\n• Bonus points for:\n• Experience in Ops-heavy roles\n• Experience in the localization or audio production industry\nÂ\nLocation\nThis role is remote and can be executed globally. If you prefer, you can work from our offices in Bangalore, Dublin, London, New York, San Francisco, Tokyo, and Warsaw.\n#LI-Remote\nWe are an equal opportunity employer and do not discriminate on the basis of race, religion, national origin, gender, sexual orientation, age, veteran status, disability or other legally protected statuses.\nTo find out how we use and protect your personal data during the hiring process, please see our Candidate Privacy Notice .\nPlease mention the word **GALORE** and tag RMjAuNjQuMjUuMTY= when applying to show you read the job post completely (#RMjAuNjQuMjUuMTY=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "tags": [
     "data",
     "ai",
@@ -748,8 +860,8 @@
     "research"
    ],
    "rep": "job",
-   "verifyNote": "posted 3 day(s) ago and still listed as active",
-   "checked": "2026-12-11T06:40:39.072Z",
+   "verifyNote": "posted 4 day(s) ago and still listed as active",
+   "checked": "2026-12-12T06:37:24.188Z",
    "repNote": "no posts calling “ElevenLabs” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-13)",
    "firstSeen": "2026-12-10T04:48:06.354Z"
   },
@@ -780,7 +892,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-11T06:40:50.473Z",
+   "checked": "2026-12-12T06:37:32.992Z",
    "repNote": "no posts calling “Weekday AI” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
    "firstSeen": "2026-12-09T00:40:57.141Z"
   },
@@ -805,7 +917,7 @@
    "deadline": null,
    "date": "2026-12-07T19:20:08+00:00",
    "blurb": "Company Description Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's…",
-   "fullText": "Company Description\nMiratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's largest enterprises. By partnering with both large and small players, we stay at the leading edge of technology, remain nimble even as a global leader, and create technology that helps our clients further enhance their business. We are a values-drivenÂ organizationÂ and our culture of Relentless Performance has enabled over 99% ofÂ Miratech'sÂ engagements to succeed by meeting or exceeding our scope, schedule, and/or budgetÂ objectivesÂ since ourÂ inceptionÂ in 1989.Â\nMiratech has coverage across 5 continents andÂ operatesÂ in over 25 countries around the world. Miratech retainsÂ nearly 1000Â full-time professionals, and our annual growth rate exceeds 25%.\nJob Description\nWe are looking for a Full Stack Engineer to design, develop, and support scalable cloud-native applications that power Workforce Management (WFM), Customer Experience (CX), and operational business processes. You will use Java and Spring Boot to develop scalable backend services, React with TypeScript to create responsive user experiences, and Node.js where appropriate for supporting components. The role suits a hands-on engineer with strong software development fundamentals who can take features from technical design through implementation, testing, deployment, and production support. Experience with Workforce Management (WFM), Customer Experience (CX), or contact center solutions is an advantage\nResponsibilities:\n• Design, develop, test, and maintain scalable backend services using Java, Spring Boot, and established software engineering practices.\n• Build modern web applications using React, TypeScript, reusable components, responsive layouts, and accessible interaction patterns.\n• Develop and consume REST APIs using an API-first approach; maintain clear OpenAPI/Swagger contracts and error handling.\n• Design modular, maintainable solutions using microservices and appropriate object-oriented and event-driven design patterns.\n• Use Node.js where appropriate for lightweight services, backend-for-frontend components, integrations, or development tooling.\n• Design and optimize PostgreSQL data models and queries with attention to integrity, performance, and audit history.\n• Design and implement reliable integrations with internal and external systems using REST APIs, webhooks, messaging, and other appropriate integration patterns.\n• Containerize applications and contribute to cloud-based deployment patterns, configuration management, and environment consistency.\n• Build and maintain Jenkins-based CI/CD pipelines with automated testing, quality gates, and repeatable deployments.\n• Instrument applications with structured logging, metrics, tracing, and actionable error reporting.\n• Troubleshoot functional and production issues and improve application performance, resilience, scalability, and maintainability.\n• Collaborate with Product, UX, QA, DevOps, Architecture, and other engineers through design sessions, code reviews, planning, and continuous improvement.\nQualifications\n• 5+ years of full-stack software development experience, including ownership of production applications.\n• Strong hands-on experience with Java and Spring technologies, particularly Spring Boot, REST services, persistence, security, and automated testing.\n• Solid frontend development experience with Angular or React, TypeScript, HTML, CSS, component-based design, state management, and modern testing practices.\n• Familiarity with Node.js for lightweight services, integrations, build tooling, or supporting components.\n• Proven experience designing REST APIs, microservices, and maintainable applications in distributed environments.\n• Strong SQL skills and experience designing efficient data models in PostgreSQL or comparable relational databases.\n• Experience developing, deploying, or supporting cloud-based and containerized applications.\n• Excellent communication skills, including the ability to produce clear technical documentation and lead client-facing workshops.\n• Knowledge of OAuth2, OpenID Connect, JWT, and secure API design.\n• Experience with Kafka, RabbitMQ, or comparable messaging and event-streaming technologies.\n• Familiarity with Kubernetes, cloud platforms, observability tooling, and secure software delivery practices.\nNice to have:\n• Experience developing Workforce Management (WFM) applications or integrating with WFM platforms.\n• Experience with AWS services and Amazon Connect\n• Experience building applications for CX solutions, contact centers, or customer service environments, including voice infrastructure or integrations using FreeSWITCH, Kamailio, Twilio, or comparable communications platforms.\n• Knowledge of forecasting, scheduling, adherence, routing, agent desktop, digital channels, or related operational concepts.\n• Experience integrating applications with CRM, identity, HR, payroll, analytics, or other enterprise systems.\n• Practical experience with AI-assisted software development or AI-enabled solutions, including tools such as Claude or GitHub Copilot, is a plus.\nAdditional Information\nWe offer:\n• Culture of Relentless Performance: Â join an unstoppable technology development team with a 99% project success rate and more than 30% year-over-year revenue growth.\n• Competitive Pay and Benefits: Â enjoy a comprehensive compensation and benefits package, including health insurance, and a relocation program.\n• Work From Anywhere Culture: Â make the most of the flexibility that comes with remote work.\n• Growth Mindset : reap the benefits of a range of professional development opportunities, including certification programs, mentorship and talent investment programs, internal mobility and internship opportunities.\n• Global Impact: Â collaborate on impactful projects for top global clients and shape the future of industries.\n• Welcoming Multicultural Environment: Â be a part of a dynamic, global team and thrive in an inclusive and supportive work environment with open communication and regular team-building company social events.\n• Social Sustainability Values: Â join our sustainable business practices focused on five pillars, including IT education, community empowerment, fair operating practices, environmental sustainability, and gender equality.\n* Â Miratech is an equal opportunity employer and does not discriminate against any employee or applicant for employment on the basis of race, color, religion, sex, national origin, age, disability, veteran status, sexual orientation, gender identity, or any other protected status under applicable law.\nPlease mention the word **STIMULATING** and tag RNC4xNTQuNTEuODI= when applying to show you read the job post completely (#RNC4xNTQuNTEuODI=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "fullText": "Company Description\nMiratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's largest enterprises. By partnering with both large and small players, we stay at the leading edge of technology, remain nimble even as a global leader, and create technology that helps our clients further enhance their business. We are a values-drivenÂ organizationÂ and our culture of Relentless Performance has enabled over 99% ofÂ Miratech'sÂ engagements to succeed by meeting or exceeding our scope, schedule, and/or budgetÂ objectivesÂ since ourÂ inceptionÂ in 1989.Â\nMiratech has coverage across 5 continents andÂ operatesÂ in over 25 countries around the world. Miratech retainsÂ nearly 1000Â full-time professionals, and our annual growth rate exceeds 25%.\nJob Description\nWe are looking for a Full Stack Engineer to design, develop, and support scalable cloud-native applications that power Workforce Management (WFM), Customer Experience (CX), and operational business processes. You will use Java and Spring Boot to develop scalable backend services, React with TypeScript to create responsive user experiences, and Node.js where appropriate for supporting components. The role suits a hands-on engineer with strong software development fundamentals who can take features from technical design through implementation, testing, deployment, and production support. Experience with Workforce Management (WFM), Customer Experience (CX), or contact center solutions is an advantage\nResponsibilities:\n• Design, develop, test, and maintain scalable backend services using Java, Spring Boot, and established software engineering practices.\n• Build modern web applications using React, TypeScript, reusable components, responsive layouts, and accessible interaction patterns.\n• Develop and consume REST APIs using an API-first approach; maintain clear OpenAPI/Swagger contracts and error handling.\n• Design modular, maintainable solutions using microservices and appropriate object-oriented and event-driven design patterns.\n• Use Node.js where appropriate for lightweight services, backend-for-frontend components, integrations, or development tooling.\n• Design and optimize PostgreSQL data models and queries with attention to integrity, performance, and audit history.\n• Design and implement reliable integrations with internal and external systems using REST APIs, webhooks, messaging, and other appropriate integration patterns.\n• Containerize applications and contribute to cloud-based deployment patterns, configuration management, and environment consistency.\n• Build and maintain Jenkins-based CI/CD pipelines with automated testing, quality gates, and repeatable deployments.\n• Instrument applications with structured logging, metrics, tracing, and actionable error reporting.\n• Troubleshoot functional and production issues and improve application performance, resilience, scalability, and maintainability.\n• Collaborate with Product, UX, QA, DevOps, Architecture, and other engineers through design sessions, code reviews, planning, and continuous improvement.\nQualifications\n• 5+ years of full-stack software development experience, including ownership of production applications.\n• Strong hands-on experience with Java and Spring technologies, particularly Spring Boot, REST services, persistence, security, and automated testing.\n• Solid frontend development experience with Angular or React, TypeScript, HTML, CSS, component-based design, state management, and modern testing practices.\n• Familiarity with Node.js for lightweight services, integrations, build tooling, or supporting components.\n• Proven experience designing REST APIs, microservices, and maintainable applications in distributed environments.\n• Strong SQL skills and experience designing efficient data models in PostgreSQL or comparable relational databases.\n• Experience developing, deploying, or supporting cloud-based and containerized applications.\n• Excellent communication skills, including the ability to produce clear technical documentation and lead client-facing workshops.\n• Knowledge of OAuth2, OpenID Connect, JWT, and secure API design.\n• Experience with Kafka, RabbitMQ, or comparable messaging and event-streaming technologies.\n• Familiarity with Kubernetes, cloud platforms, observability tooling, and secure software delivery practices.\nNice to have:\n• Experience developing Workforce Management (WFM) applications or integrating with WFM platforms.\n• Experience with AWS services and Amazon Connect\n• Experience building applications for CX solutions, contact centers, or customer service environments, including voice infrastructure or integrations using FreeSWITCH, Kamailio, Twilio, or comparable communications platforms.\n• Knowledge of forecasting, scheduling, adherence, routing, agent desktop, digital channels, or related operational concepts.\n• Experience integrating applications with CRM, identity, HR, payroll, analytics, or other enterprise systems.\n• Practical experience with AI-assisted software development or AI-enabled solutions, including tools such as Claude or GitHub Copilot, is a plus.\nAdditional Information\nWe offer:\n• Culture of Relentless Performance: Â join an unstoppable technology development team with a 99% project success rate and more than 30% year-over-year revenue growth.\n• Competitive Pay and Benefits: Â enjoy a comprehensive compensation and benefits package, including health insurance, and a relocation program.\n• Work From Anywhere Culture: Â make the most of the flexibility that comes with remote work.\n• Growth Mindset : reap the benefits of a range of professional development opportunities, including certification programs, mentorship and talent investment programs, internal mobility and internship opportunities.\n• Global Impact: Â collaborate on impactful projects for top global clients and shape the future of industries.\n• Welcoming Multicultural Environment: Â be a part of a dynamic, global team and thrive in an inclusive and supportive work environment with open communication and regular team-building company social events.\n• Social Sustainability Values: Â join our sustainable business practices focused on five pillars, including IT education, community empowerment, fair operating practices, environmental sustainability, and gender equality.\n* Â Miratech is an equal opportunity employer and does not discriminate against any employee or applicant for employment on the basis of race, color, religion, sex, national origin, age, disability, veteran status, sexual orientation, gender identity, or any other protected status under applicable law.\nPlease mention the word **STIMULATING** and tag RMjAuNjQuMjUuMTY= when applying to show you read the job post completely (#RMjAuNjQuMjUuMTY=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "tags": [
     "web development",
     "javascript",
@@ -819,8 +931,8 @@
     "sql"
    ],
    "rep": "job",
-   "verifyNote": "posted 3 day(s) ago and still listed as active",
-   "checked": "2026-12-11T06:40:39.072Z",
+   "verifyNote": "posted 4 day(s) ago and still listed as active",
+   "checked": "2026-12-12T06:37:24.188Z",
    "repNote": "no posts calling “Miratech” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-06)",
    "firstSeen": "2026-12-09T00:40:57.141Z"
   },
@@ -849,7 +961,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-11T06:40:50.240Z",
+   "checked": "2026-12-12T06:37:32.747Z",
    "repNote": "no posts calling “Affirm” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-16)",
    "firstSeen": "2026-12-05T21:28:24.534Z"
   },
@@ -878,7 +990,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-11T06:40:49.401Z",
+   "checked": "2026-12-12T06:37:31.458Z",
    "repNote": "no posts calling “Grasshopper Bank” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-04)",
    "firstSeen": "2026-12-04T22:02:05.481Z"
   },
@@ -909,7 +1021,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-11T06:40:48.564Z",
+   "checked": "2026-12-12T06:37:30.668Z",
    "repNote": "no posts calling “neurohire.ai” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-12-04T22:02:05.481Z"
   },
@@ -940,7 +1052,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-11T06:40:45.476Z",
+   "checked": "2026-12-12T06:37:28.400Z",
    "repNote": "no posts calling “Weekday AI” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
    "firstSeen": "2026-12-01T04:28:13.504Z"
   },
@@ -973,8 +1085,8 @@
     "pattern making"
    ],
    "rep": "job",
-   "verifyNote": "posted 17 day(s) ago and still listed as active",
-   "checked": "2026-12-11T06:40:39.072Z",
+   "verifyNote": "posted 18 day(s) ago and still listed as active",
+   "checked": "2026-12-12T06:37:24.188Z",
    "repNote": "no posts calling “Steward Web Development” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
    "firstSeen": "2026-12-01T04:28:13.504Z"
   },
@@ -1005,7 +1117,7 @@
    ],
    "rep": "call",
    "verifyNote": "application page is live; open until 2027-01-24",
-   "checked": "2026-12-11T06:40:28.689Z",
+   "checked": "2026-12-12T06:37:14.194Z",
    "repNote": "no posts calling “lincolncenter” a scam on Reddit (r/Scams, r/artbusiness) or Hacker News (checked 2026-11-26)",
    "firstSeen": "2026-11-26T22:57:08.717Z"
   },
@@ -1032,7 +1144,7 @@
    "tags": [],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-11T06:40:41.484Z",
+   "checked": "2026-12-12T06:37:25.614Z",
    "repNote": "no posts calling “Utilidata” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-25)",
    "firstSeen": "2026-11-25T23:08:18.621Z"
   },
@@ -1061,7 +1173,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-11T06:40:45.348Z",
+   "checked": "2026-12-12T06:37:28.309Z",
    "repNote": "no posts calling “USAble Life” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-11-24T23:36:02.641Z"
   },
@@ -1091,7 +1203,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-11T06:40:44.462Z",
+   "checked": "2026-12-12T06:37:27.529Z",
    "repNote": "no posts calling “Milliman” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-11-24T01:31:04.009Z"
   },
@@ -1121,7 +1233,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-11T06:40:43.894Z",
+   "checked": "2026-12-12T06:37:26.813Z",
    "repNote": "no posts calling “neurohire.ai” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-11-24T01:31:04.009Z"
   },
@@ -1148,7 +1260,7 @@
    "tags": [],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-11T06:40:43.778Z",
+   "checked": "2026-12-12T06:37:26.714Z",
    "repNote": "no posts calling “neurohire.ai” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-11-24T01:31:04.009Z"
   },
@@ -1181,7 +1293,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-11T06:40:40.811Z",
+   "checked": "2026-12-12T06:37:24.739Z",
    "repNote": "no posts calling “Welo Global” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-21)",
    "firstSeen": "2026-11-21T20:40:28.498Z"
   },
@@ -1210,7 +1322,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-11T06:40:40.524Z",
+   "checked": "2026-12-12T06:37:24.370Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
@@ -1239,216 +1351,76 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-11T06:40:40.642Z",
+   "checked": "2026-12-12T06:37:24.464Z",
    "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
    "firstSeen": "2026-11-19T22:10:34.729Z"
   },
   {
-   "id": "f-1kec4u5",
-   "title": "Software Engineer",
-   "org": "Bask Health",
-   "url": "https://apply.workable.com/bask-health-1/j/3AC4353728/apply",
-   "source": "SimplifyJobs new-grad list",
-   "sourceUrl": "https://github.com/SimplifyJobs/New-Grad-Positions",
-   "kind": "job",
-   "jobType": "",
-   "fields": [
-    "tech"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Remote in USA",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-11-11T23:07:48.000Z",
-   "blurb": "Software role for new",
-   "fullText": "Software role for new grads.",
-   "tags": [
-    "software engineering"
-   ],
-   "rep": "job",
-   "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-11T06:40:39.856Z",
-   "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
-   "firstSeen": "2026-11-19T22:10:34.729Z"
-  },
-  {
-   "id": "f-68bzpx",
-   "title": "Junior Product Engineer - Interactive Experiences",
-   "org": "Bask Health",
-   "url": "https://apply.workable.com/bask-health-1/j/7B69E15EFA/apply",
-   "source": "SimplifyJobs new-grad list",
-   "sourceUrl": "https://github.com/SimplifyJobs/New-Grad-Positions",
-   "kind": "job",
-   "jobType": "",
-   "fields": [
-    "tech"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Remote in USA",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-11-11T23:07:48.000Z",
-   "blurb": "Software role for new",
-   "fullText": "Software role for new grads.",
-   "tags": [
-    "product"
-   ],
-   "rep": "job",
-   "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-11T06:40:40.139Z",
-   "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
-   "firstSeen": "2026-11-19T22:10:34.729Z"
-  },
-  {
-   "id": "f-xrsjp8",
-   "title": "Junior Full Stack Engineer",
-   "org": "Bask Health",
-   "url": "https://apply.workable.com/bask-health-1/j/DFC51193B4/apply",
-   "source": "SimplifyJobs new-grad list",
-   "sourceUrl": "https://github.com/SimplifyJobs/New-Grad-Positions",
-   "kind": "job",
-   "jobType": "",
-   "fields": [
-    "tech"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Remote in USA",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-11-11T23:07:48.000Z",
-   "blurb": "Software role for new",
-   "fullText": "Software role for new grads.",
-   "tags": [
-    "web development"
-   ],
-   "rep": "job",
-   "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-11T06:40:40.271Z",
-   "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
-   "firstSeen": "2026-11-19T22:10:34.729Z"
-  },
-  {
-   "id": "f-x45bqr",
-   "title": "Backend Engineer New Grad",
-   "org": "Bask Health",
-   "url": "https://apply.workable.com/bask-health-1/j/472CF47F60/apply",
-   "source": "SimplifyJobs new-grad list",
-   "sourceUrl": "https://github.com/SimplifyJobs/New-Grad-Positions",
-   "kind": "job",
-   "jobType": "",
-   "fields": [
-    "tech"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Remote in USA",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-11-11T23:07:47.000Z",
-   "blurb": "Software role for new",
-   "fullText": "Software role for new grads.",
-   "tags": [],
-   "rep": "job",
-   "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-11T06:40:39.971Z",
-   "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
-   "firstSeen": "2026-11-19T22:10:34.729Z"
-  },
-  {
-   "id": "f-1lyn4s",
-   "title": "Product Engineer New Grad",
-   "org": "Bask Health",
-   "url": "https://apply.workable.com/bask-health-1/j/E7E44CA0FC/apply",
-   "source": "SimplifyJobs new-grad list",
-   "sourceUrl": "https://github.com/SimplifyJobs/New-Grad-Positions",
-   "kind": "job",
-   "jobType": "",
-   "fields": [
-    "tech"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Remote in USA",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-11-11T23:07:47.000Z",
-   "blurb": "Software role for new",
-   "fullText": "Software role for new grads.",
-   "tags": [
-    "product"
-   ],
-   "rep": "job",
-   "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-11T06:40:40.384Z",
-   "repNote": "no posts calling “Bask Health” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-19)",
-   "firstSeen": "2026-11-19T22:10:34.729Z"
-  },
-  {
-   "id": "f-1z0rr2t",
-   "title": "Applied Scientist",
-   "org": "Upstart",
-   "url": "https://careers.upstart.com/jobs?gh_jid=8360595",
-   "source": "SimplifyJobs new-grad list",
-   "sourceUrl": "https://github.com/SimplifyJobs/New-Grad-Positions",
-   "kind": "job",
-   "jobType": "",
-   "fields": [
-    "tech"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Remote in USA",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-11-11T20:09:54.000Z",
-   "blurb": "AI/ML/Data role for new",
-   "fullText": "AI/ML/Data role for new grads.",
-   "tags": [
-    "data",
-    "ai",
-    "machine learning"
-   ],
-   "rep": "job",
-   "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-11T06:40:39.655Z",
-   "repNote": "no posts calling “Upstart” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-15)",
-   "firstSeen": "2026-11-15T19:56:14.709Z"
-  },
-  {
-   "id": "f-jbvzfw",
-   "title": "Customer Service Representative",
-   "org": "ShyftOff",
-   "url": "https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171",
-   "source": "Remotive",
-   "sourceUrl": "https://remotive.com",
-   "kind": "contract",
-   "jobType": "contract",
+   "id": "f-2v1lc1",
+   "title": "Community Intern (Reedsy Learning)",
+   "org": "Reedsy",
+   "url": "https://jobicy.com/jobs/161092-community-intern-reedsy-learning",
+   "source": "Jobicy",
+   "sourceUrl": "https://jobicy.com",
+   "kind": "internship",
+   "jobType": "Internship",
    "fields": [
     "tech",
-    "art"
+    "research"
    ],
    "pay": "paid",
    "where": "remote",
-   "whereNote": "USA",
-   "payNote": "$14 - $20/hour",
+   "whereNote": "Canada,  France,  Netherlands,  Spain,  UK,  USA",
+   "payNote": "",
    "deadline": null,
-   "date": "2026-11-11T09:11:58",
-   "blurb": "Work From Home. Pick Your Schedule. Get Paid Weekly. Welcome to ShyftOff! Tired of traditional jobs that expect you to build your life around a fixed schedule? At ShyftOff, we believe work should fit into your life, not the other way…",
-   "fullText": "Work From Home. Pick Your Schedule. Get Paid Weekly. Welcome to ShyftOff!\nTired of traditional jobs that expect you to build your life around a fixed schedule? At ShyftOff, we believe work should fit into your life, not the other way around!\nWe're changing the way customer service works by connecting independent professionals with exciting opportunities to support established businesses, all from the comfort of home.\nWhether you're looking to earn extra income, take greater control of your schedule, or explore a flexible remote opportunity, ShyftOff gives you the freedom to work differently.\nWhy Choose ShyftOff?\nNo commute. No traditional fixed schedule. More flexibility. More control.\n• 100% Remote: Forget the commute! Work from the comfort of your own home.\n• Weekly Pay: Get paid every week for eligible completed work.\n• You Make Your Schedule: Choose available shifts that fit your lifestyle. Work when opportunities align with your availability.\n• Earn $14-$20 Per Hour: Competitive campaign pay with opportunities to increase your earnings based on program and eligibility.\nImportant: Applications will only be considered if you apply on the ShyftOff website at https://www.shyftoff.com/agents\nThe Role\nAs an independent agent, you take inbound calls for ShyftOff client programs and help customers answer questions, resolve issues, and get what they need. After you join, you choose which programs to apply for based on your qualifications and availability.\nOne of our newest programs include:\nFinancial Services Program — $15–$20 per hour plus incentives + $300 certification bonus\nHelp cardholders manage their money with confidence. You'll take inbound calls from people who rely on their banking cards for everyday life: activating a new card, replacing a lost one, sorting out a disputed charge, or getting a time-sensitive payment through. This is credentialed financial services work on an established account, built for people who want to meet a real bar and stick around.\nWhat you'll do:\n• Handle inbound calls on card activation, replacements, lost or stolen cards, balances, and account questions\n• Help customers with payments, transfers, and disputes, accurately and securely\n• Verify customer identity and follow strict security and compliance protocols on every call\n• Spot and help resolve potential fraud with composure\n• Document every interaction accurately in the account's systems\nWho you'll talk to: cardholders and their benefits managers, often at a stressful moment like a lost card or a charge they don't recognize. Your job is to guide them, protect their account, and get them back on solid ground.\nHealthcare Program — $14–$20 per hour plus incentives + $200 certification bonus\nCompassionate, detail-oriented agents support a healthcare campaign, where your role is vital in providing clear information and support.\nWhat you'll do:\n• Engage with customers to understand their concerns and provide solutions\n• Clearly explain the breach details and the services offered to them\n• Maintain a high level of empathy and professionalism in all communications\n• Accurately submit CRM tickets to ensure effective issue resolution\nWhat Makes You a Fit (all programs)\n• Communication: you connect over the phone, listen well, and stay empathetic even when the caller isn't calm\n• Security and accuracy: you take protecting sensitive information seriously\n• Tech comfort: you can move between multiple systems and databases at once\n• Composure: you think clearly and solve problems in a fast-paced environment\n• Remote customer service or contact center experience is a strong plus; 3+ years of customer service experience preferred\nWhat You'll Need (all programs)\n• Modern computer, USB headset, and reliable hard-wired internet connection (25 Mbps minimum)\n• A quiet, professional home workspace suitable for customer calls\n• Ability to complete program-specific qualifications, certifications, and onboarding\nIndependent Contractor Disclosure: ShyftOff provides opportunities for independent contractors, not traditional employment. Agents choose whether to accept available opportunities and are responsible for their own taxes, equipment, and business expenses. Compensation, qualifications, and available hours vary by program and are not guaranteed.",
+   "date": "2026-12-11T03:24:20+00:00",
+   "blurb": "About Reedsy We’re here to give authors the tools and resources they need to create beautiful books. Our marketplace gathers the industry's best publishing professionals — the likes of Neil Gaiman's editor, Nora Roberts' book marketer, and…",
+   "fullText": "About Reedsy\nWe’re here to give authors the tools and resources they need to create beautiful books. Our marketplace gathers the industry's best publishing professionals — the likes of Neil Gaiman's editor, Nora Roberts' book marketer, and GRRM’s cover designer.\nWe’ve grown to a community of 5,000,000 authors, and transformed the way people write and publish their book. Want to hop on board and help us get to our next destination? Cool, keep reading!\nJob Description\nReedsy Learning is our online publishing school, with over 50 courses and over 200,000 students to date. More recently, we introduced How to Write a Novel, a masterclass to help authors complete their novel in just 3 months.\nWe’re looking for a Community Intern to assist the Reedsy Learning team with managing our community of writers, as well as promoting the course and events. You will learn about community building, email outreach, influencer campaigns, and growth marketing.\nIn your internship, you will:\n•\nIdentify and contact new leads for affiliate and influencer outreach;\n•\nManage communication with our influencers and affiliates;\n•\nEngage with students and moderate chat spaces on our custom community app (Circle);\n•\nHelp moderate live webinars; and\n•\nGenerate ideas for introducing our course and events to new audiences.\nRequirements\nWe’re looking for someone with:\n•\nAnalytical mind;\n•\nExperience identifying audiences and targeting them with marketing campaigns;\n•\nExperience with community management;\n•\nGood understanding of Google Suite;\n•\nStrong writing skills;\n•\nNative-level English speaker;\n•\nAvailability to work full-time (at least 35 hours per week) for 6 months.\nBonus Points\n•\nBackground in creative writing and/or growth marketing;\n•\nA desire to initiate and act on your own ideas;\n•\nProven experience in managing communities and scaling acquisition for a startup or a fast-growing company;\n•\nFluent in multiple languages. Reedsy welcomes applicants of all cultures and backgrounds;\n•\nA good dose of ambition, a willingness to learn, and a great sense of humor.\nBenefits\n•\nWork from home.\nSalary range:\n£14k – £26k",
    "tags": [
-    "web development",
-    "privacy",
-    "video",
-    "merchandising"
+    "startup",
+    "writing",
+    "social media"
    ],
    "rep": "job",
-   "verifyNote": "posted 30 day(s) ago and still listed as active",
-   "checked": "2026-12-11T06:40:39.072Z",
-   "repNote": "no posts calling “ShyftOff” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-13)",
-   "firstSeen": "2026-11-13T21:02:23.518Z"
+   "verifyNote": "posted 1 day(s) ago and still listed as active",
+   "checked": "2026-12-12T06:37:24.188Z",
+   "repNote": "no posts calling “Reedsy” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-12)",
+   "firstSeen": "2026-11-10T21:00:36.699Z"
+  },
+  {
+   "id": "f-4iooe9",
+   "title": "Community Growth Manager",
+   "org": "Reedsy",
+   "url": "https://jobicy.com/jobs/161086-community-growth-manager",
+   "source": "Jobicy",
+   "sourceUrl": "https://jobicy.com",
+   "kind": "job",
+   "jobType": "Full-Time",
+   "fields": [
+    "tech",
+    "art",
+    "research"
+   ],
+   "pay": "paid",
+   "where": "remote",
+   "whereNote": "Canada,  France,  Netherlands,  Portugal,  Spain,  UK,  USA",
+   "payNote": "",
+   "deadline": null,
+   "date": "2026-12-11T03:24:14+00:00",
+   "blurb": "About Reedsy We’re here to give authors the tools and resources they need to create beautiful books. Our marketplace gathers the industry's best publishing professionals — the likes of Neil Gaiman's editor, Nora Roberts' book marketer, and…",
+   "fullText": "About Reedsy\nWe’re here to give authors the tools and resources they need to create beautiful books. Our marketplace gathers the industry's best publishing professionals — the likes of Neil Gaiman's editor, Nora Roberts' book marketer, and GRRM’s cover designer.\nWe’ve grown to a community of 5,000,000 authors, and transformed the way people write and publish their book. Want to hop on board and help us get to our next destination? Cool, keep reading!\nJob Description\nYour role is to grow Reedsy's supply of creative publishing professionals (editors, designers, marketers, publicists, ghostwriters, translators, etc.), build relationships and optimize conversion.\nYou will:\n•\nContribute to designing and implementing scalable lead acquisition ideas;\n•\nReach out to top creative professionals and present Reedsy to them;\n•\nOptimize the balance between supply and demand by crunching data and following KPIs;\n•\nBuild customer funnels (design emails and in-app messages) to reactivate and educate users;\n•\nOrganize webinars and create content to engage with our community; and\n•\nLiaise with our Data Analyst to report on supply growth and create dashboards.\nRequirements\nThis role is for a technical marketer who wants to execute on their own ideas. Here's what we look for:\n•\nAt least 3 years of experience in scaling acquisition for a startup, across both paid and non-paid channels;\n•\nFamiliar with AB testing and conversion optimization;\n•\nAbility to analyze performance data (using tools such as Google Analytics, Sheets or Data Studio) and use it to inform your decisions;\n•\nExperience running webinars and online events;\n•\nEntrepreneurial mindset; and\n•\nStrong writing skills and native-level English speaker\nBonus Points\n•\nFluent in multiple languages. Reedsy welcomes applicants of all cultures and backgrounds;\n•\nProven experience in scaling acquisition for a startup or a fast-growing company;\n•\nA good dose of ambition, as well as a great sense of humor.\nBenefits\n•\nWork from home;\n•\nPaid paternal and maternal leave;\n•\nAnnual team retreat\nSalary range:\n€35k – €50k",
+   "tags": [
+    "data",
+    "startup",
+    "design",
+    "writing",
+    "social media"
+   ],
+   "rep": "job",
+   "verifyNote": "posted 1 day(s) ago and still listed as active",
+   "checked": "2026-12-12T06:37:24.188Z",
+   "repNote": "no posts calling “Reedsy” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-12)",
+   "firstSeen": "2026-11-10T21:00:36.699Z"
   }
  ],
  "seen": {
@@ -1694,6 +1666,10 @@
   "f-1xaxqs1": "2026-12-11T07:11:58.059Z",
   "f-1x9a0ex": "2026-12-11T07:11:58.059Z",
   "f-10iccxf": "2026-12-11T07:11:58.059Z",
-  "f-b9wgn8": "2026-12-11T07:11:58.059Z"
+  "f-b9wgn8": "2026-12-11T07:11:58.059Z",
+  "f-19g2fka": "2026-12-12T07:08:28.577Z",
+  "f-vq0p4u": "2026-12-12T07:08:28.577Z",
+  "f-12jgxq4": "2026-12-12T07:08:28.577Z",
+  "f-wprbzy": "2026-12-12T07:08:28.577Z"
  }
 }
