@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T04:58:41.850Z",
+ "updated": "2026-12-15T11:24:02.514Z",
  "sources": [
   {
    "name": "NYU ITP / IMA opportunities",
    "url": "https://itp.nyu.edu/opportunities/",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "name": "Hyperallergic opportunities",
@@ -47,7 +47,7 @@
    "name": "Remotive",
    "url": "https://remotive.com",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "name": "Jobicy",
@@ -59,13 +59,13 @@
    "name": "Remote OK",
    "url": "https://remoteok.com",
    "ok": true,
-   "count": 77
+   "count": 74
   },
   {
    "name": "SimplifyJobs new-grad list",
    "url": "https://github.com/SimplifyJobs/New-Grad-Positions",
    "ok": true,
-   "count": 89
+   "count": 87
   }
  ],
  "programs": {
@@ -89,17 +89,17 @@
      "location": "London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA"
     }
    ],
-   "checked": "2026-12-14T04:27:21.658Z"
+   "checked": "2026-12-15T10:53:16.808Z"
   },
   "outreachy": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-14T04:27:21.978Z"
+   "checked": "2026-12-15T10:53:17.338Z"
   },
   "gsoc": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-14T04:27:22.081Z"
+   "checked": "2026-12-15T10:53:17.440Z"
   },
   "mlh-fellowship": {
    "open": true,
@@ -111,7 +111,7 @@
      "url": "https://fellowship.mlh.com/"
     }
    ],
-   "checked": "2026-12-14T04:27:22.689Z"
+   "checked": "2026-12-15T10:53:17.821Z"
   },
   "codepath-instructor": {
    "open": true,
@@ -123,57 +123,57 @@
      "location": "Remote, United States"
     }
    ],
-   "checked": "2026-12-14T04:27:22.780Z"
+   "checked": "2026-12-15T10:53:17.856Z"
   },
   "venture-for-america": {
    "open": false,
    "reason": "page didn't load for our check (fetch failed)",
-   "checked": "2026-12-14T04:27:25.183Z"
+   "checked": "2026-12-15T10:53:20.266Z"
   },
   "techcongress": {
    "open": false,
    "reason": "page says it's closed",
-   "checked": "2026-12-14T04:27:25.506Z"
+   "checked": "2026-12-15T10:53:20.453Z"
   },
   "loc-junior-fellows": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-12-14T04:27:25.541Z"
+   "checked": "2026-12-15T10:53:20.506Z"
   },
   "smithsonian-internships": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-12-14T04:27:25.541Z"
+   "checked": "2026-12-15T10:53:20.507Z"
   },
   "fulbright": {
    "open": false,
    "reason": "page says it's closed",
-   "checked": "2026-12-14T04:27:25.780Z"
+   "checked": "2026-12-15T10:53:20.649Z"
   },
   "craft-research-fund": {
    "open": false,
    "reason": "page says it's closed",
-   "checked": "2026-12-14T04:27:25.868Z"
+   "checked": "2026-12-15T10:53:20.900Z"
   },
   "warhol-arts-writers": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-14T04:27:26.576Z"
+   "checked": "2026-12-15T10:53:21.527Z"
   },
   "pasold": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-12-14T04:27:26.576Z"
+   "checked": "2026-12-15T10:53:21.527Z"
   },
   "met-costume-institute": {
    "open": false,
    "reason": "page didn't load for our check (429)",
-   "checked": "2026-12-14T04:27:26.813Z"
+   "checked": "2026-12-15T10:53:21.599Z"
   },
   "arttable-fellowship": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-12-14T04:27:27.018Z"
+   "checked": "2026-12-15T10:53:21.658Z"
   },
   "processing-fellowship": {
    "open": true,
@@ -185,37 +185,37 @@
      "url": "https://processingfoundation.org/programs/open-calls/"
     }
    ],
-   "checked": "2026-12-14T04:27:27.202Z"
+   "checked": "2026-12-15T10:53:21.953Z"
   },
   "eyebeam-agency": {
    "open": false,
    "reason": "deadline has passed",
-   "checked": "2026-12-14T04:27:27.496Z"
+   "checked": "2026-12-15T10:53:22.180Z"
   },
   "solitude-web-residencies": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-12-14T04:27:27.496Z"
+   "checked": "2026-12-15T10:53:22.180Z"
   },
   "lacma-art-tech": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-14T04:27:27.560Z"
+   "checked": "2026-12-15T10:53:22.421Z"
   },
   "rhizome-microgrants": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-12-14T04:27:27.620Z"
+   "checked": "2026-12-15T10:53:22.496Z"
   },
   "creative-capital": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-14T04:27:27.695Z"
+   "checked": "2026-12-15T10:53:22.674Z"
   },
   "fashion-trust-us": {
    "open": false,
    "reason": "deadline has passed",
-   "checked": "2026-12-14T04:27:27.855Z"
+   "checked": "2026-12-15T10:53:23.072Z"
   },
   "outschool": {
    "open": true,
@@ -226,7 +226,7 @@
      "url": "https://teach.outschool.com/"
     }
    ],
-   "checked": "2026-12-14T04:27:28.074Z"
+   "checked": "2026-12-15T10:53:23.354Z"
   },
   "smithsonian-transcription": {
    "open": true,
@@ -237,7 +237,7 @@
      "url": "https://transcription.si.edu/"
     }
    ],
-   "checked": "2026-12-14T04:27:28.129Z"
+   "checked": "2026-12-15T10:53:23.454Z"
   },
   "loc-by-the-people": {
    "open": true,
@@ -248,7 +248,7 @@
      "url": "https://crowd.loc.gov/"
     }
    ],
-   "checked": "2026-12-14T04:27:28.168Z"
+   "checked": "2026-12-15T10:53:23.505Z"
   },
   "zooniverse": {
    "open": true,
@@ -259,22 +259,28 @@
      "url": "https://www.zooniverse.org/projects?discipline=arts"
     }
    ],
-   "checked": "2026-12-14T04:27:30.929Z"
+   "checked": "2026-12-15T10:53:23.850Z"
   }
  },
  "removed": {
   "counts": {
-   "no link to an actual application": 16,
-   "news round-up, not a listing": 13,
+   "no link to an actual application": 14,
+   "news round-up, not a listing": 14,
+   "scam red flags": 2,
    "charges an application / entry fee": 1,
-   "scam red flags": 1,
-   "application page is dead": 4,
-   "page blocks automated checks and has no future deadline we can confirm": 3,
    "no sign on the page that it's open": 5,
+   "application page says it's closed": 1,
+   "application page is dead": 3,
+   "page blocks automated checks and has no future deadline we can confirm": 2,
    "deadline passed": 13,
-   "scam cross-check not finished yet": 56
+   "scam cross-check not finished yet": 50
   },
   "flagged": [
+   {
+    "title": "Meta Product Design Intern, Human Interface",
+    "org": "",
+    "why": "scam red flags: interview or contact over a chat app"
+   },
    {
     "title": "ON::View Artist Residency",
     "org": "",
@@ -286,73 +292,43 @@
     "why": "scam red flags: interview or contact over a chat app"
    },
    {
-    "title": "Technical Program Manager - Embedded Software",
-    "org": "EnCharge AI",
+    "title": "AI Content and Creative Marketing Manager",
+    "org": "UpCodes",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Perception Engineer",
-    "org": "Motional",
+    "title": "Data Analyst",
+    "org": "Tillster",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Documentation Platform Engineer",
-    "org": "Tailscale",
+    "title": "Platform Engineer - FedD180/FedD181",
+    "org": "Defense Unicorns",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Applied Researcher - Ecosystem & Product",
-    "org": "Prime Intellect",
+    "title": "Sales Operations Analyst",
+    "org": "Clipboard",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Field Instructor",
-    "org": "Neros Technologies",
+    "title": "Support Engineer",
+    "org": "Spreedly",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Applications Engineering Manager (West Coast)",
-    "org": "Standard Bots",
+    "title": "Engineering Manager - Grafana Infrastructure | USA | Remote",
+    "org": "Grafana Labs",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Board Certified Behavior Analyst (BCBA) (On the Ground)",
-    "org": "Centria Autism",
+    "title": "Engineering Manager - Grafana Infrastructure | Canada | Remote",
+    "org": "Grafana Labs",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Security Engineer",
-    "org": "Latent",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Technical Oversight - Processing",
-    "org": "Pylon",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Regional Manager, Sales Engineering - Key Accounts (East)",
-    "org": "Datadog",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Procurement Advisory Services (contract)",
-    "org": "DuckDuckGo",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Fraud Intelligence Analyst, Healthcare",
-    "org": "SentiLink",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Fraud Intelligence Analyst, AML",
-    "org": "SentiLink",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Fraud Intelligence Analyst, Public Sector",
-    "org": "SentiLink",
+    "title": "Current Openings",
+    "org": "Remote Raven",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
@@ -421,6 +397,11 @@
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
+    "title": "Production Manager (English Speaking)",
+    "org": "ElevenLabs",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
     "title": "Assistant Professor of Emerging Media Arts at the Johnny Carson School of Theatre and Film",
     "org": "",
     "why": "scam cross-check not finished yet (retried tomorrow)"
@@ -456,8 +437,23 @@
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Technical Oversight - Post Closing",
-    "org": "Pylon",
+    "title": "Forward Deployed Engineer",
+    "org": "Smallstep",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Junior Java Web Developer with German",
+    "org": "EUROPEAN DYNAMICS",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Revenue Operations Automation Engineer",
+    "org": "Kafene",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Associate Data Scientist",
+    "org": "LabCorp",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
@@ -474,321 +470,44 @@
     "title": "Mid Revenue Cycle Reporting Associate",
     "org": "Moffitt Cancer Center",
     "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Quant Developer – Early Career",
+    "org": "Gauntlet Networks",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
    }
   ]
  },
  "items": [
   {
-   "id": "f-1h4zom8",
-   "title": "FinOps Data Engineer",
-   "org": "Supabase",
-   "url": "https://jobicy.com/jobs/161693-finops-data-engineer",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
+   "id": "f-17c1rmm",
+   "title": "Software Engineer - AI Expert",
+   "org": "Weekday AI",
+   "url": "https://apply.workable.com/weekday-1/j/06CE642BF0/apply",
+   "source": "SimplifyJobs new-grad list",
+   "sourceUrl": "https://github.com/SimplifyJobs/New-Grad-Positions",
    "kind": "job",
-   "jobType": "Full-Time",
+   "jobType": "",
    "fields": [
-    "tech",
-    "art",
-    "research"
+    "tech"
    ],
    "pay": "paid",
    "where": "remote",
-   "whereNote": "Anywhere",
+   "whereNote": "Remote in USA",
    "payNote": "",
    "deadline": null,
-   "date": "2026-12-13T03:32:35+00:00",
-   "blurb": "About the Role We're looking for a FinOps Data Engineer to help drive cost optimization and cloud financial governance across our AWS infrastructure and GCP footprint. You'll work cross-functionally with Engineering, Finance, and Product…",
-   "fullText": "About the Role\nWe're looking for a FinOps Data Engineer to help drive cost optimization and cloud financial governance across our AWS infrastructure and GCP footprint. You'll work cross-functionally with Engineering, Finance, and Product to find and ship savings, build the tooling necessary to maximize efficiency of every dollar spent in the cloud, and cultivate a culture of cost awareness across engineering teams. This role owns the data side of that mission: the models, pipelines, and analysis that make cost, usage, and margin numbers trustworthy across the company.\nThis is a hands-on engineering role, not an analyst seat. You'll do the schlep work other teams don't have time for, digging into a bucket's access pattern, writing the dbt model or Python pipeline that ships the fix, building the cost-vs-revenue mart that answers a margin question once instead of every time, and chasing a number until it reconciles. Strong communication matters as much as technical depth, you'll regularly explain a savings case or a data model's implications to an engineering team, a finance stakeholder, and a leadership audience in the same week.\nWhat You'll Be Responsible For\nIn this role, you'll:\n•\nFind and ship savings across AWS and GCP: Analyze billing, usage, and cost trends to identify opportunities, rightsizing, storage lifecycle policies, data transfer, and spot/auto-scaling. Take ideas from identification through to a realized dollar figure, not just a recommendation.\n•\nBuild and maintain the FinOps data pipeline: Design and run the BigQuery/dbt models that turn raw billing and usage data (CUR, Storage Lens) into reconciled, trustworthy mart tables, the foundation everything else in FinOps is built on.\n•\nBuild cost-vs-revenue and customer segmentation models: Model unit economics and margin by product line and customer segment, and extend coverage as new products and segments come online.\n•\nApply data science to cost and usage data: Build forecasting models, detect anomalies statistically rather than by threshold alone, and quantify savings opportunities (e.g. storage lifecycle, request-cost patterns) with rigor a spreadsheet can't match.\n•\nBuild and maintain cost attribution: Tagging policies, cost allocation, and chargeback/showback so engineering teams can see and own their own spend. This is foundational work other savings work depends on.\n•\nAutomate cost governance: Build automated cost reporting, anomaly detection, and alerting. Write the scripts and infrastructure-as-code (Python, Terraform, Lambda) that enforce cost policy rather than relying on manual review.\n•\nPartner with engineering on architecture decisions: Bring cost into the room early, cost-efficiencies are cheaper to get right at design than to retrofit.\n•\nWork with Finance on forecasting and reporting: Support budget tracking and financial KPIs; build dashboards and self-serve analytics engineering and finance can both read.\nYou Might Be a Good Fit If You\n•\nHave strong AWS expertise and working GCP knowledge, including pricing models, billing structures, and cost optimization mechanics.\n•\nHave data engineering depth: dbt, BigQuery (or an equivalent modern warehouse), SQL at scale, and data modeling for analytics (dimensional modeling, incremental models, testing).\n•\nHave data science fundamentals: statistical forecasting, anomaly detection, and experimentation, and know when a rigorous model beats a rule of thumb.\n•\nHave automation and scripting skills: Python, Terraform/ pulumi, Lambda, or Bash.\n•\nAre comfortable with cost/billing tooling: AWS Cost Explorer, Cost & Usage Reports, GCP Billing Reports, and BI/dashboarding (we use Hex).\n•\nHave experience with, or are comfortable picking up, Linear and Notion as the system of record for tracking and documenting FinOps work.\n•\nExperience with a dedicated cloud cost management platform (e.g. CloudZero, Vantage, or similar) is a plus, not required.\n•\nCan analyze cost data and present it clearly to both technical and non-technical audiences.\n•\nHave prior experience spanning data analytics, data engineering, or data science in a FinOps, cloud cost management, or cloud governance context.\n•\nAre energized by doing the unglamorous, high-leverage work (the schlep) that unblocks other teams, and by working cross-functionally without positional authority.\nWhat We Offer\n•\nFully Remote\nWe hire globally. We believe you can do your best work from anywhere. There are no Supabase offices, but we provide a WeWork membership or co-working allowance you can use anywhere in the world.\n•\nESOP\nEvery team member receives ESOP (equity ownership) in the company. We want everyone to share in the upside of what we’re building together.\n•\nTech Allowance\nUse this budget to set up your ideal work environment—laptop, monitor, headphones, or whatever helps you do your best work.\n•\nHealth Benefits\nSupabase covers 100% of health insurance for employees and 80% for dependents, wherever you are. Your wellbeing and your family’s health are important to us.\n•\nAnnual Off-Sites\nOnce a year, the entire company gathers in a new city for a week of connection, collaboration, and fun. It’s a highlight of our year.\n•\nFlexible Work\nWe operate asynchronously and trust you to manage your own time. You know what needs to be done and when.\n•\nProfessional Development\nEvery team member receives an annual education allowance to spend on learning—courses, books, conferences, or anything that supports your growth.\nAbout the Team\nSupabase was born-remote and open-source-first. We believe our globally distributed team is our secret weapon in building tools developers love.\n•\n~400 team members\n•\n60+ countries\n•\n20+ languages spoken\n•\nOver $1B raised (including our $500M Series F)\n•\n540,000+ community members\nWe move fast, build in public, and use what we ship. If it’s in your project, we probably use it in ours too. We believe deeply in the open-source ecosystem and strive to support—not replace—existing tools and communities.",
-   "tags": [
-    "data",
-    "python",
-    "coding",
-    "sql",
-    "open source",
-    "product",
-    "policy",
-    "design",
-    "writing",
-    "teaching"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-14T04:27:58.409Z",
-   "repNote": "no posts calling “Supabase” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-16)",
-   "firstSeen": "2026-12-14T04:58:41.850Z"
-  },
-  {
-   "id": "f-143k5p2",
-   "title": "Product Manager - Auth",
-   "org": "Supabase",
-   "url": "https://jobicy.com/jobs/161691-product-manager-auth",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "job",
-   "jobType": "Full-Time",
-   "fields": [
-    "tech",
-    "art",
-    "research"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Anywhere",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-13T03:32:32+00:00",
-   "blurb": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are…",
-   "fullText": "About Supabase\nSupabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth.\nAbout the Role\nWe're hiring a Product Manager for Supabase Auth . You'll own the surface area that developers use to authenticate and authorize their end users and manage identity in their apps: email, phone and social login, passkeys and MFA , enterprise SSO, the OAuth 2.1 server , auth hooks, and support for organizations and multi-tenant applications.\nYou'll work closely with the Auth engineering team and with partners across Product Management, Security, Design and GTM.\nThis role is ideal for someone who’s excited about building tools for millions of developers and who has a strong understanding of existing and emerging authentication practices and protocols.\nWhat You’ll Be Responsible For\n•\nYou'll collaborate with customers of all sizes and expertise levels. Indie developers shipping a side project, startups choosing their first auth stack, SaaS teams designing multi-tenant access, and enterprises in security review.\n•\nYou'll own the problem statements and solution rationale behind the Auth roadmap. This means working with Engineering and Design to shape how Supabase crafts the developer experience for the problems you’ve prioritized solving.\n•\nYou'll define how Auth works for AI agents on Supabase : agents that sign users up, act on their behalf, and call APIs.\n•\nYou'll use data to understand how Supabase developers are using Auth features : where they succeed, where they get stuck, and what to tackle first.\n•\nYou'll keep Engineering, Design and GTM aligned. You'll own the plan of record for what's coming, why, and in what order.\nYou Might Be a Good Fit If You\nMust have\n•\n5+ years of Product Management experience on developer tools, or are an ex-founder with equivalent depth. You're comfortable commenting on an architecture doc, following a design discussion, and advocating for the user when trade-offs are required.\n•\nHave shipped standards-based auth or identity products. You've owned OAuth/OIDC, SAML, SCIM, sessions or token design, and you know from experience where each one breaks for customers.\n•\nWork comfortably with corporate buyers and with developers. You can work through a CISO's security review and an indie developer's bug report in the same week. You have intuition on which enterprise asks are real value-adding requirements and which are checkbox items.\n•\nAre comfortable with Postgres and familiar with row-level security.\n•\nWork async by default. Supabase is fully remote. You make decisions in writing and move work forward without meetings.\nStrong signal\n•\nOwned auth or identity inside an integrated cloud platform.\n•\nRan an organizations, tenancy, or SSO+SCIM launch from start to finish.\n•\nDesigned auth for agents or other automated systems: OAuth for MCP clients, machine-to-machine credentials, scoped tokens.\n•\nShipped something using Supabase.\nWhat We Offer\n•\nFully Remote\nWe hire globally. We believe you can do your best work from anywhere. There are no Supabase offices, but we provide a WeWork membership or co-working allowance you can use anywhere in the world.\n•\nESOP\nEvery team member receives ESOP (equity ownership) in the company. We want everyone to share in the upside of what we’re building together.\n•\nTech Allowance\nUse this budget to set up your ideal work environment—laptop, monitor, headphones, or whatever helps you do your best work.\n•\nHealth Benefits\nSupabase covers 100% of health insurance for employees and 80% for dependents, wherever you are. Your wellbeing and your family’s health are important to us.\n•\nAnnual Off-Sites\nOnce a year, the entire company gathers in a new city for a week of connection, collaboration, and fun. It’s a highlight of our year.\n•\nFlexible Work\nWe operate asynchronously and trust you to manage your own time. You know what needs to be done and when.\n•\nProfessional Development\nEvery team member receives an annual education allowance to spend on learning—courses, books, conferences, or anything that supports your growth.\nAbout the Team\nSupabase was born-remote and open-source-first. We believe our globally distributed team is our secret weapon in building tools developers love.\n•\n~400 team members\n•\n60+ countries\n•\n20+ languages spoken\n•\nOver $1B raised (including our $500M Series F)\n•\n540,000+ community members\nWe move fast, build in public, and use what we ship. If it’s in your project, we probably use it in ours too. We believe deeply in the open-source ecosystem and strive to support—not replace—existing tools and communities.",
-   "tags": [
-    "product",
-    "sql",
-    "software engineering",
-    "data",
-    "ai",
-    "open source",
-    "privacy",
-    "startup",
-    "design",
-    "writing"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-14T04:27:58.409Z",
-   "repNote": "no posts calling “Supabase” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-16)",
-   "firstSeen": "2026-12-14T04:58:41.850Z"
-  },
-  {
-   "id": "f-1gfihvi",
-   "title": "Customer Success Engineer",
-   "org": "GitLab",
-   "url": "https://jobicy.com/jobs/161671-customer-success-engineer",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "job",
-   "jobType": "Full-Time",
-   "fields": [
-    "tech",
-    "art",
-    "research"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "USA",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-13T03:32:18+00:00",
-   "blurb": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation.…",
-   "fullText": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\nThe same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software.\n* Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.\nAn overview of this role\nAs a Customer Success Engineer, you'll help customers get real, measurable value from GitLab after the sale by providing technical product expertise and best practice guidance. You'll be part of the customer success engineer team that delivers GitLab's On-Demand Success Tier through webinars, hands-on labs, office hours, and on-demand engagements.\nThis is a pooled model, so you won't be dedicated to a specific set of accounts. You'll collaborate closely with Customer Success Managers, Account Executives, and Renewals Managers to support implementation, architecture, and use case adoption across GitLab's key workflows, including source code management, continuous integration and delivery, DevSecOps, and Agile Planning. You'll report to the Customer Success Engineer Team Manager, and your first-year outcomes will focus on building trusted advisor relationships, enabling successful customer implementations, and creating reusable workshops and technical content that helps customers adopt GitLab at scale.\nWhat you'll do\n• Engage with customers via Zoom calls and email as a technical consultant during the post-sales journey, providing product, solution, and best-practice guidance.\n• Partner with Customer Success Managers to go deep on GitLab use case implementation (for example: source code management, continuous integration, continuous delivery, DevSecOps, and Agile Planning).\n• Deliver practical, customer-specific enablement through webinars, hands-on labs, office hours, and on-demand engagements in a pooled support model (not dedicated to a single account)\n• Provide technical and architectural guidance that helps customers adopt GitLab capabilities and connect technical decisions to the outcomes they care about.\n• Align with Account Executives and Renewals Managers to share customer-facing subject matter expertise that supports customer business objectives\n• Develop and deliver workshops, demos, and other reusable enablement content in collaboration with cross-functional partners.\n• Build and maintain specialty competency in one or more technologies aligned to GitLab's market focus through training, certification, and creating working examples for internal and customer use.\n• Contribute to customer-facing learning resources, including GitLab documentation, YouTube content, and enablement programs such as the Digital Journey.\nWhat you'll bring\n• Experience supporting one or more GitLab use cases (source code management, continuous integration, continuous delivery, DevSecOps, or Agile Planning) and enabling customers with practical, in-depth guidance.\n• Proficiency with DevSecOps tools or adjacent highly technical tooling, with the ability to translate tool capabilities into customer outcomes.\n• Technical background in software development or systems engineering, including comfort discussing architecture, workflows, and implementation tradeoffs.\n• Ability to communicate complex technical and organizational topics clearly in writing and live settings (Zoom calls, workshops, and presentations).\n• Experience operating as a trusted technical advisor to customer and business stakeholders in a post-sales environment.\n• Strong time management and prioritization skills, including the ability to juggle multiple customer engagements and cross-functional requests in a pooled model.\n• Continuous learning mindset, including maintaining specialty competency through training, certification, documentation, or creation of reusable examples; we welcome transferable experience from related roles and backgrounds.\nAbout the team\nWe're a globally distributed customer success engineer (CSE) team supporting customers in GitLab's On-Demand Success Tier. We collaborate asynchronously and stay aligned through clear documentation and shared enablement assets. We continuously improve our content and delivery based on what we learn from customer engagements.\nThe base salary range for this role’s listed level is currently for residents of the United States only. This range is intended to reflect the role's base salary rate in locations throughout the US. Grade level and salary ranges are determined through interviews and a review of education, experience, knowledge, skills, abilities of the applicant, equity with other team members, alignment with market data, and geographic location. The base salary range does not include any bonuses, equity, or benefits. See more information on our benefits and equity . Sales roles are also eligible for incentive pay targeted at up to 100% of the offered base salary.\nUnited States Salary Range\n$93,600—$158,400 USD\nHow GitLab Supports Full-Time Employees\n• Benefits to support your health, finances, and well-being\n• Flexible Paid Time Off\n• Team Member Resource Groups\n• Equity Compensation & Employee Stock Purchase Plan\n• Growth and Development Fund\n• Parental Leave\nPlease note that we welcome interest from candidates with varying levels of experience; many successful candidates do not meet every single requirement. Additionally, studies have shown that people from underrepresented groups are less likely to apply to a job unless they meet every single qualification. If you're excited about this role, please apply and allow our recruiters to assess your application.\nCountry Hiring Guidelines: GitLab hires new team members in countries around the world. All of our roles are remote, however some roles may carry specific location-based eligibility requirements. Our Talent Acquisition team can help answer any questions about location after starting the recruiting process.\nPrivacy Policy: Please review our Recruitment Privacy Policy. Your privacy is important to us.\nGitLab is proud to be an equal opportunity workplace and is an affirmative action employer. GitLab’s policies and practices relating to recruitment, employment, career development and advancement, promotion, and retirement are based solely on merit, regardless of race, color, religion, ancestry, sex (including pregnancy, lactation, sexual orientation, gender identity, or gender expression), national origin, age, citizenship, marital status, mental or physical disability, genetic information (including family medical history), discharge status from the military, protected veteran status (which includes disabled veterans, recently separated veterans, active duty wartime or campaign badge veterans, and Armed Forces service medal veterans), or any other basis protected by law. GitLab will not tolerate discrimination or harassment based on any of these characteristics. See also GitLab’s EEO Policy and EEO is the Law . If you have a disability ",
-   "tags": [
-    "policy",
-    "privacy",
-    "writing",
-    "teaching",
-    "software engineering",
-    "coding",
-    "data",
-    "ai",
-    "product",
-    "research"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-14T04:27:58.409Z",
-   "repNote": "no posts calling “GitLab” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
-   "firstSeen": "2026-12-14T04:58:41.850Z"
-  },
-  {
-   "id": "f-1gx9fsi",
-   "title": "Engineering Manager - MLOps & Analytics",
-   "org": "Canonical",
-   "url": "https://jobicy.com/jobs/161669-engineering-manager-mlops-analytics-2",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "job",
-   "jobType": "Full-Time",
-   "fields": [
-    "tech",
-    "art"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Anywhere",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-13T03:32:16+00:00",
-   "blurb": "The role of an Engineering Manager at Canonical As an Engineering Manager at Canonical, you must be technically strong, but your main responsibility is to run an effective team and develop the colleagues you manage. You will develop and…",
-   "fullText": "The role of an Engineering Manager at Canonical\nAs an Engineering Manager at Canonical, you must be technically strong, but your main responsibility is to run an effective team and develop the colleagues you manage. You will develop and review code as a leader, while at the same time staying aware of that the best way to improve the product is to ensure that the whole team is focused, productive and unblocked.\nYou are expected to help them grow as engineers, do meaningful work, do it outstandingly well, find professional and personal satisfaction, and work well with colleagues and the community. You will also be expected to be a positive influence on culture, facilitate technical delivery, and regularly reflect with your team on strategy and execution.\nYou will collaborate closely with other Engineering Managers, product managers, and architects, producing an engineering roadmap with ambitious and achievable goals.\nWe expect Engineering Managers to be fluent in the programming language, architecture, and components that their team uses, in this case popular open-source machine learning tools like Kubeflow, MLFlow, and Feast.\nCode reviews and architectural leadership are part of the job. The commitment to healthy engineering practices, documentation, quality and performance optimisation is as important, as is the requirement for fair and clear management, and the obligation to ensure a high-performing team.\nLocation: This is a Globally remote role.\nWhat your day will look like\n• Manage a distributed team of engineers and its MLOps/Analytics portfolio\n• Organize and lead the team’s processes in order to help it achieve its objectives\n• Conduct one-on-one meetings with team members\n• Identify and measure team health indicators\n• Interact with a vibrant community\n• Review code produced by other engineers\n• Attend conferences to represent Canonical and its MLOps solutions\n• Mentor and grow your direct reports, helping them achieve their professional goals\n• Work from home with global travel for 2 to 4 weeks per year for internal and external events\nWhat we are looking for in you\n• A proven track record of professional experience of software delivery\n• Professional python development experience, preferably with a track record in open source\n• A proven understanding of the machine learning space, its challenges and opportunities to improve\n• Experience designing and implementing MLOps solutions\n• An exceptional academic track record from both high school and preferably university\n• Willingness to travel up to 4 times a year for internal events\nAdditional skills that you might also bring\nThe following skills may be helpful to you in the role, but we don't expect everyone to bring all of them.\n• Hands-on experience with machine learning libraries, or tools.\n• Proven track record of building highly automated machine learning solutions for the cloud.\n• Experience with building machine learning models\n• Experience with container technologies (Docker, LXD, Kubernetes, etc.)\n• Experience with public clouds (AWS, Azure, Google Cloud)\n• Experience in the Linux and open-source software world\n• Working knowledge of cloud computing\n• Passionate about software quality and testing\n• Experience working on a distributed team on an open source project -- even if that is community open source contributions.\n• Demonstrated track record of Open Source contributions\nWhat we offer you\nWe consider geographical location, experience, and performance in shaping compensation worldwide. We revisit compensation annually (and more often for graduates and associates) to ensure we recognise outstanding performance. In addition to base pay, we offer a performance-driven annual bonus. We provide all team members with additional benefits, which reflect our values and ideals. We balance our programs to meet local needs and ensure fairness globally.\n• Distributed work environment with twice-yearly team sprints in person - we’ve been working remotely since 2004!\n• Personal learning and development budget of USD 2,000 per year\n• Annual compensation review\n• Recognition rewards\n• Annual holiday leave\n• Maternity and paternity leave\n• Employee Assistance Programme\n• Opportunity to travel to new locations to meet colleagues from your team and others\n• Priority Pass for travel and travel upgrades for long haul company events\nAbout Canonical\nCanonical is a pioneering tech firm that is at the forefront of the global move to open source. As the company that publishes Ubuntu, one of the most important open source projects and the platform for AI, IoT and the cloud, we are changing the world on a daily basis. We recruit on a global basis and set a very high standard for people joining the company. We expect excellence - in order to succeed, we need to be the best at what we do.\nCanonical has been a remote-first company since its inception in 2004.​ Work at Canonical is a step into the future, and will challenge you to think differently, work smarter, learn new skills, and raise your game. Canonical provides a unique window into the world of 21st-century digital business.\nCanonical is an equal opportunity employer\nWe are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products. Whatever your identity, we will give your application fair consideration.\n#LI-remote",
+   "date": "2026-12-14T09:32:45.000Z",
+   "blurb": "Software role for new",
+   "fullText": "Software role for new grads.",
    "tags": [
     "software engineering",
-    "coding",
-    "open source",
-    "python",
-    "data",
-    "ai",
-    "machine learning",
-    "product",
-    "art criticism",
-    "mentoring"
+    "ai"
    ],
    "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-14T04:27:58.409Z",
-   "repNote": "no posts calling “Canonical” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-18)",
-   "firstSeen": "2026-12-14T04:58:41.850Z"
-  },
-  {
-   "id": "f-1b2iukd",
-   "title": "Engineering Manager - App Stores",
-   "org": "Canonical",
-   "url": "https://jobicy.com/jobs/161665-engineering-manager-app-stores",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "job",
-   "jobType": "Full-Time",
-   "fields": [
-    "tech",
-    "art"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "EMEA,  LATAM,  Canada,  USA",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-13T03:32:11+00:00",
-   "blurb": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data…",
-   "fullText": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution.\nThe company is founder-led, profitable, and growing.\nThis is a technical management role to lead a team that develops Python and Golang micro-services that power our global software distribution engine. The world sees it as the Snap Store and Charmhub.io marketplaces, behind the scenes it is a unified system that understands key concepts in software distribution - architectures, releases, betas, release candidates, stable releases, branches and more. We are on a journey to transform the experience that people all over the world have with their open source software by significantly expanding the range of software we can deliver through this system. If you have a passion for clean APIs, believe that great engineers ship software calmly and regularly against an agile plan, and know that tests are the key to higher velocity and reliability, you'll fit right in.\nThis is a great opportunity to take part in engineering a highly scalable SaaS product (think about the load on our systems when one of our largest Ubuntu Desktop snaps is updated by the publisher, for instance). In addition, you will have the opportunity to learn from Canonical's world-class security team as we work collectively to deliver this capability, safely, to our customers around the world.\nAs an Engineering Manager at Canonical, you must be technically strong, but your main responsibility is to run an effective team and develop the colleagues you manage. You will develop and review code as a leader, but know that the best way to improve the product is to ensure that the whole team is focused, productive and unblocked. You are expected to help them grow as engineers, do meaningful work, do it outstandingly well, find professional and personal satisfaction, and work well with colleagues and the community. You will also be expected to be a positive influence on culture, facilitate technical delivery, and regularly reflect with your team on strategy and execution. You will collaborate closely with other Engineering Managers, product managers, and architects, producing an engineering roadmap with ambitious and achievable goals.\nWe expect Engineering Managers to be fluent in the programming language, architecture, and components that their team uses. Code reviews and architectural leadership are part of the job. The commitment to healthy engineering practices, documentation, quality and performance optimisation is as important, as is the requirement for fair and clear management, and the obligation to ensure a high-performing team.\nThis is a great opportunity to really learn how to do engineering of a highly-scalable SaaS product (think about the load on our systems when one of our largest Ubuntu Desktop snaps is updated by the publisher, for instance). In addition, you will have the opportunity to learn from Canonical's world-class security team as we work collectively to deliver this capability, safely, to our customers around the world.\nLocation : This role may be based remotely in the Americas, Europe, Middle East or Africa time zones.\nWhat your day will look like\n• Lead a remote team of engineers in your time zone\n• Develop talent through coaching, mentoring, feedback, and hands-on career development\n• Set and manage expectations with other engineering teams, management, and external stakeholders\n• Be an active part of the leadership team and collaborate with other leaders in the organisation\n• With your team, build clean web service APIs to support both CLI and web frontend clients, using Python (and optionally Golang).\n• Engage with many other teams at Canonical, as well as the open-source community and commercial partners\nWhat we are looking for in you\n• Good experience in leading modern, agile software development practices\n• Experience in forming a healthy, collaborative engineering culture in line with the company values\n• Demonstrative experience of being a role model for sound engineering principles and directly contributing toward your team's goals\n• Willingness to travel up to 4 times a year for internal events\n• You love to mentor, develop and grow people, and have a track record of doing it\n• You are knowledgeable and passionate about software development\n• You are focused on success and the timely delivery of high-quality software\n• You value and nurture great team culture and spirit\n• You have experience and commitment to agile development methodologies\n• Software development experience in Python (experience in Golang in addition to that would be a big plus)\n• Effective written and verbal communication skills\n• Practical experience with Linux system administration\nWhat we offer you\nYour base pay will depend on various factors including your geographical location, level of experience, knowledge and skills. In addition to the benefits above, certain roles are also eligible for additional benefits and rewards including annual bonuses and sales incentives based on revenue or utilisation. Our compensation philosophy is to ensure equity right across our global workforce.\nIn addition to a competitive base pay, we provide all team members with additional benefits, which reflect our values and ideals. Please note that additional benefits may apply depending on the work location and, for more information on these, you can ask in the later stages of the recruitment process.\n• Fully remote working environment - we’ve been working remotely since 2004!\n• Personal learning and development budget of 2,000USD per annum\n• Annual compensation review\n• Recognition rewards\n• Annual holiday leave\n• Parental leave\n• Employee Assistance Programme\n• Opportunity to travel to new locations to meet colleagues at ‘sprints’\n• Priority Pass for travel and travel upgrades for long haul company events\nAbout Canonical\nCanonical is a pioneering tech firm at the forefront of the global move to open source. As the company that publishes Ubuntu, one of the most important open-source projects and the platform for AI, IoT, and the cloud, we are changing the world of software. We recruit on a global basis and set a very high standard for people joining the company. We expect excellence; in order to succeed, we need to be the best at what we do. Most colleagues at Canonical have worked from home since our inception in 2004.​ Working here is a step into the future and will challenge you to think differently, work smarter, learn new skills, and raise your game.\nCanonical is an equal opportunity employer\nWe are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products. Whatever your identity, we will give your application fair consideration.\n#LI-remote",
-   "tags": [
-    "mentoring",
-    "software engineering",
-    "coding",
-    "data",
-    "open source",
-    "python",
-    "web development",
-    "ai",
-    "product",
-    "privacy"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-14T04:27:58.409Z",
-   "repNote": "no posts calling “Canonical” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-18)",
-   "firstSeen": "2026-12-14T04:58:41.850Z"
-  },
-  {
-   "id": "f-1yto05f",
-   "title": "Embedded & Desktop Linux Systems Engineer - Optimisation",
-   "org": "Canonical",
-   "url": "https://jobicy.com/jobs/161660-embedded-desktop-linux-systems-engineer-optimisation-2",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "job",
-   "jobType": "Full-Time",
-   "fields": [
-    "tech",
-    "art"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "EMEA,  LATAM,  Canada,  USA",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-13T03:32:06+00:00",
-   "blurb": "Work across the full Linux stack from kernel through GUI to optimise Ubuntu, the world’s most widely used Linux desktop and server, for the latest silicon. The role is a fast-paced, problem-solving role that’s challenging yet very…",
-   "fullText": "Work across the full Linux stack from kernel through GUI to optimise Ubuntu, the world’s most widely used Linux desktop and server, for the latest silicon.\nThe role is a fast-paced, problem-solving role that’s challenging yet very exciting. The right candidate must be resourceful, articulate, and able to deliver on a wide variety of solutions across PC and IoT technologies. Our teams partner with specialist engineers from major silicon companies to integrate next-generation features and performance enhancements for upcoming hardware.\nLocation: This is a Globally remote role\nWhat your day will look like\n• Design and implement the best Ubuntu integration for the latest IoT and server-class hardware platforms and software stacks\n• Work with partners to deliver a delightful, optimised, first class Ubuntu experience on their platforms\n• Take a holistic approach to the Ubuntu experience on partner platforms with inputs on technical plans, testing strategy, quality metrics\n• Participate as technical lead on complex customer engagements involving complete system architectures from cloud to edge\n• Help our customers integrate their apps, SDKs, build device OS images, optimize applications with Ubuntu Core, Desktop and Server\n• Work with the most advanced operating systems and application technologies available in the enterprise world.\nJoining Canonical , you will partner with bright minds from all over the world, and work with an exciting set of new technologies in a fast growing company with a truly unique and ambitious vision to build a better platform with free software. You will work with customers on exciting IoT and server platforms and technologies, built to support different verticals: from robots to data centers, from telco to retail.\nWhat we are looking for in you\n• You love technology and working with brilliant people\n• You have a Bachelor’s degree in Computer Science, STEM or similar\n• You have experience with Linux packaging (Debian, RPM, Yocto)\n• You have experience working with open source communities and licences\n• You have experience working with C, C++\n• You can work in a globally distributed team through self-discipline and self-motivation.\nAdditional skills that you might also bring\n• Experience with graphics stacks\n• Good understanding of networking - TCP/IP, DHCP, HTTP/REST\n• Basic understanding of security best practices in IoT or server environments\n• Good communication skills, ideally public speaking experience\n• IoT / Embedded experience – from board and SoC, BMCs, bootloaders and firmware to OS, through apps and services\n• Some experience with Docker/OCI containers/K8s\nWhat we offer you\nYour base pay will depend on various factors including your geographical location, level of experience, knowledge and skills. In addition to the benefits above, certain roles are also eligible for additional benefits and rewards including annual bonuses and sales incentives based on revenue or utilisation. Our compensation philosophy is to ensure equity right across our global workforce.\nIn addition to a competitive base pay, we provide all team members with additional benefits, which reflect our values and ideals. Please note that additional benefits may apply depending on the work location and, for more information on these, you can ask in the later stages of the recruitment process.\n• Fully remote working environment - we’ve been working remotely since 2004!\n• Personal learning and development budget of 2,000USD per annum\n• Annual compensation review\n• Recognition rewards\n• Annual holiday leave\n• Parental Leave\n• Employee Assistance Programme\n• Opportunity to travel to new locations to meet colleagues at ‘sprints’\n• Priority Pass for travel and travel upgrades for long haul company events\nAbout Canonical\nCanonical is a pioneering tech firm that is at the forefront of the global move to open source. As the company that publishes Ubuntu, one of the most important open source projects and the platform for AI, IoT and the cloud, we are changing the world on a daily basis. We recruit on a global basis and set a very high standard for people joining the company. We expect excellence - in order to succeed, we need to be the best at what we do.\nCanonical has been a remote-first company since its inception in 2004.​ Work at Canonical is a step into the future, and will challenge you to think differently, work smarter, learn new skills, and raise your game. Canonical provides a unique window into the world of 21st-century digital business.\nCanonical is an equal opportunity employer\nWe are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products. Whatever your identity, we will give your application fair consideration.\n#LI-remote",
-   "tags": [
-    "software engineering",
-    "c++",
-    "data",
-    "ai",
-    "open source",
-    "privacy",
-    "design",
-    "merchandising"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-14T04:27:58.409Z",
-   "repNote": "no posts calling “Canonical” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-18)",
-   "firstSeen": "2026-12-14T04:58:41.850Z"
-  },
-  {
-   "id": "f-rqlkd7",
-   "title": "Linux Cryptography and Security Engineer",
-   "org": "Canonical",
-   "url": "https://jobicy.com/jobs/161678-linux-cryptography-and-security-engineer",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "job",
-   "jobType": "Full-Time",
-   "fields": [
-    "tech",
-    "research"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Anywhere",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-13T03:32:00+00:00",
-   "blurb": "This is a unique opportunity to use your software engineering and cryptography skills to build and maintain the security foundation that enables Ubuntu and its users to operate securely and remain compliant to international information…",
-   "fullText": "This is a unique opportunity to use your software engineering and cryptography skills to build and maintain the security foundation that enables Ubuntu and its users to operate securely and remain compliant to international information security standards such as FIPS 140-3 and Common Criteria. You will use your applied cryptography, Linux Security, and coding skills to enhance the Ubuntu distribution and work with organizations such as DISA and CIS to draft and implement security hardening benchmarks for Ubuntu.\nAs a member of the Security Hardening team you will work with and develop automation tooling to audit deployed systems for DISA-STIG and CIS benchmark compliance. You will interact with internal and external stakeholders to identify gaps in our frameworks, and develop new solutions to address these challenges. In this role you will have the opportunity to influence team and security culture, facilitate technical delivery, and help drive team direction and execution. You’ll collaborate closely with Canonical ’s kernel team as well as the wider engineering organization to drive features impacting all Ubuntu users.\nDay-to-day responsibilities\n• Collaborate with other engineers in the Security Hardening team to achieve and retain various Security certifications\n• Extend and enhance Linux cryptographic components (OpenSSL, Libgcrypt, GnuTLS, and others) with the features and functionality required for FIPS and CC certification\n• Collaborate with external security consultants to test and validate kernel and crypto module components\n• Work with external partners to develop security hardening benchmarks and audit + remediation automation for Ubuntu\n• Contribute to Ubuntu mainline and upstream projects to land solutions and benefit the community\n• Communication and collaboration within and outside Canonical to identify opportunities to improve our security posture, rapidly resolve issues, and deliver high-quality solutions on schedule\nWhat we are looking for in you\n• Hands-on experience with low-level Linux cryptography APIs and debugging\n• Excellent software engineering fundamentals, including prior experience with C development, and the ability to demonstrate such\n• Hands-on experience with Linux system administration and shell scripting\n• Demonstrated knowledge of security and cryptography fundamentals + direct experience writing secure code and implementing best practices\n• Significant development experience working with open source libraries\n• Excellent verbal and written communications to enable efficient collaboration with internal and external partners in a remote-first environment\nAdditional skills that you might also bring\n• Prior experience working on FIPS/Common Criteria certified products and in-depth knowledge of the underlying standards\n• Prior experience working directly with DISA-STIG or CIS benchmarks, including related audit + remediation tooling (e.g. Compliance as Code)\n• Experience working directly with Linux Kernel\n• Prior experience with Python, OVAL (Open Vulnerability Assessment Language), and Ansible\n• History of contributions to open source projects\nWhat we offer you\nWe consider geographical location, experience, and performance in shaping compensation worldwide. We revisit compensation annually (and more often for graduates and associates) to ensure we recognise outstanding performance. In addition to base pay, we offer a performance-driven annual bonus. We provide all team members with additional benefits, which reflect our values and ideals. We balance our programs to meet local needs and ensure fairness globally.\n• Distributed work environment with twice-yearly team sprints in person - we’ve been working remotely since 2004!\n• Personal learning and development budget of USD 2,000 per year\n• Annual compensation review\n• Recognition rewards\n• Annual holiday leave\n• Maternity and paternity leave\n• Employee Assistance Programme\n• Opportunity to travel to new locations to meet colleagues from your team and others\n• Priority Pass for travel and travel upgrades for long haul company events\nAbout Canonical\nCanonical is a pioneering tech firm that is at the forefront of the global move to open source. As the company that publishes Ubuntu, one of the most important open source projects and the platform for AI, IoT and the cloud, we are changing the world on a daily basis. We recruit on a global basis and set a very high standard for people joining the company. We expect excellence - in order to succeed, we need to be the best at what we do.\nCanonical has been a remote-first company since its inception in 2004.​ Work at Canonical is a step into the future, and will challenge you to think differently, work smarter, learn new skills, and raise your game. Canonical provides a unique window into the world of 21st-century digital business.\nCanonical is an equal opportunity employer\nWe are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products. Whatever your identity, we will give your application fair consideration.\n#LI-Remote",
-   "tags": [
-    "coding",
-    "privacy",
-    "python",
-    "software engineering",
-    "ai",
-    "open source",
-    "writing",
-    "history"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-14T04:27:58.409Z",
-   "repNote": "no posts calling “Canonical” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-18)",
-   "firstSeen": "2026-12-14T04:58:41.850Z"
-  },
-  {
-   "id": "f-c2j9rd",
-   "title": "Junior Ubuntu Software Engineer",
-   "org": "Canonical",
-   "url": "https://jobicy.com/jobs/161675-junior-ubuntu-software-engineer",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "job",
-   "jobType": "Full-Time",
-   "fields": [
-    "tech",
-    "art",
-    "research"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "EMEA,  LATAM,  Canada,  USA",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-13T03:31:58+00:00",
-   "blurb": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data…",
-   "fullText": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution.\nThe company is founder led, profitable and growing.\nWe are hiring junior engineers to work across the breadth of our Ubuntu Engineering organisation - engineers who care deeply for quality, performance and resilience in software, engineers who are just as comfortable designing and engineering new software as they are packaging, integrating, testing and shipping the incredible catalog of open source software provided by the Ubuntu repositories.\nOur engineers integrate the freshest open source software, provide robust upgrade paths and engineer the future of Ubuntu. Ubuntu is not just the world’s most deployed open source operating system, it's a platform that enables innovation for millions of users across the globe. Our community represents the full breadth of the developer experience; from students, hobbyists and freelancers to high performance engineering and creative teams in corporate and academic environments.\nThe four key teams that ship Ubuntu are\n• Foundations : maintaining foundational software: architectures, package managers, compilers, toolchains, bootloaders, filesystems and core utilities\n• Server: leading the design, evolution and future of our Ubuntu Server distribution\n• Desktop: driving Ubuntu Desktop, our future immutable desktop: Ubuntu Core Desktop, WSL, gaming technology, and a suite of modern applications for the desktop crafted with Flutter\n• Debcrafters: a new team responsible for the forward movement, maintenance and overall health of the Ubuntu archive: one of the most abundant repositories of open source software available today\nBring your existing expertise and learn new skills by working on one of the most prolific pieces of open source software. As an engineer working on Ubuntu you could work on any or all of the following categories:\n• Development : design, build and ship new foundational systems software and applications in Rust, Go, Flutter, and Python\n• Architecture : engineer the integration of open source from boot firmware to cloud applications deployment\n• Packaging : a combination of Debian and Snap packaging to ship software in the distribution\n• Automation : build and maintain the machinery responsible for building, testing and shipping Ubuntu\n• Distro Engineering : the maintenance and evolution of a Linux distribution and its repositories\nIf you have skills in those areas, or you have other skills you believe could contribute to Ubuntu, and you're keen to get started building your career in open source, then this is the role for you. Our junior career path caters for both new graduates and early careers engineers.\nAt Canonical, you will have the opportunity to engage with and contribute to the broader open source community. We're looking for individuals who can help build a thriving community and contribute with enthusiasm and precision to a broad range of technologies.\nLocation : We have remote roles open in every time zone.\nThe role entails\nBased on the first round of interviews, we identify specific teams where you might be an excellent fit and conduct second-round interviews with those teams. Our engineers are:\n• Designing, building and shipping software in Rust, Go, Python and C/C++\n• Packaging, integrating, testing and uploading open source software to the Ubuntu repositories\n• Debugging issues, then designing and delivering robust solutions\n• Authoring and improving technical and community documentation\n• Contributing to upstream and neighboring open source projects\n• Collaborating as part of a globally distributed team\n• Continuously learning and progressing their technical and professional skills\nWhat we are looking for in you\n• An exceptional academic track record from both high school and university\n• Undergraduate degree in Computer Science or STEM, or a compelling narrative about your alternative path\n• Drive and a track record of going above and beyond expectations\n• A passion for open source software\n• Experience with Rust, Go, Python, Flutter or C/C++\n• Professional written and spoken English\n• Excellent communication and interpersonal skills\n• Ability to travel twice a year, for company events up to two weeks each\nNice-to-have skills\n• Familiarity with Linux distributions\n• Familiarity with system debugging tools and techniques\n• Familiarity with automation tooling and CI/CD systems\n• Experience contributing to open source projects\nWhat we offer you\nWe consider geographical location, experience, and performance in shaping compensation worldwide. We revisit compensation annually (and more often for graduates and associates) to ensure we recognize outstanding performance. In addition to base pay, we offer a performance-driven annual bonus. We provide all team members with additional benefits, which reflect our values and ideals. We balance our programs to meet local needs and ensure fairness globally.\n• Distributed work environment with twice-yearly team sprints in person\n• Personal learning and development budget of USD 2,000 per year\n• Annual compensation review\n• Recognition rewards\n• Annual holiday leave\n• Maternity and paternity leave\n• Team Member Assistance Program & Wellness Platform\n• Opportunity to travel to new locations to meet colleagues\n• Priority Pass, and travel upgrades for long haul company events\nAbout Canonical\nCanonical is a pioneering tech firm at the forefront of the global move to open source. As the company that publishes Ubuntu, one of the most important open source projects and the platform for AI, IoT and the cloud, we are changing the world on a daily basis. We recruit on a global basis and set a very high standard for people joining the company. We expect excellence - in order to succeed, we need to be the best at what we do. Canonical has been a remote-first company since its inception in 2004.​ Working here is a step into the future, and will challenge you to think differently, work smarter, learn new skills, and raise your game.\nCanonical is an equal opportunity employer\nWe are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products. Whatever your identity, we will give your application fair consideration.",
-   "tags": [
-    "software engineering",
-    "data",
-    "python",
-    "c++",
-    "ai",
-    "open source",
-    "startup",
-    "design",
-    "archives",
-    "qualitative"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-14T04:27:58.409Z",
-   "repNote": "no posts calling “Canonical” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-18)",
-   "firstSeen": "2026-12-14T04:58:41.850Z"
+   "verifyNote": "listed as active and the posting page is live",
+   "checked": "2026-12-15T10:53:49.458Z",
+   "repNote": "no posts calling “Weekday AI” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
+   "firstSeen": "2026-12-15T11:24:02.514Z"
   },
   {
    "id": "f-ucogbz",
@@ -811,7 +530,7 @@
    "deadline": null,
    "date": "2026-12-09T00:00:21+00:00",
    "blurb": "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our…",
-   "fullText": "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our last fiscal year with extensive growth potential ahead.\nÂ\nAt the heart of Veeva are our values: Do the Right Thing, Customer Success, Employee Success, and Speed. We're not just any public company â we made history in 2021 by becoming aÂ public benefit corporation Â (PBC), legally bound to balancing the interests of customers, employees, society, and investors.\nÂ\nAs aÂ Work Anywhere Â company, we support your flexibility to work from home or in the office, so you can thrive in your ideal environment.\nÂ\nJoin us inÂ transforming the life sciences industry , committed to making a positive impact on its customers, employees, and communities.\nÂ\nPeople Science at Veeva is a new function launched to bring data and behavioral science to talent decisions across the company. We're focused on making Veeva more efficient and effective at hiring, developing, and placing the right people in the right roles.\nÂ\nWe expect significant growth in People Science as we look towards 2030 and are looking for great people to make it happen.\nPeople Science at Veeva is a new function launched to bring data and behavioral science to talent decisions across the company. We're focused on making Veeva more efficient and effective at hiring, developing, and placing the right people in the right roles.\nÂ\nWe expect significant growth in People Science as we look towards 2030 and are looking for great people to make it happen.\nThe Role\nWe've moved away from traditional resume-based hiring to a more data-driven and objective approach to identify, develop, and retain the best possible talent. Youâll own the science behind these programs, working across functions to research, validate, and improve the tools that the Veeva People Science team uses every day.\nÂ\nYouâll also design and implement new tools to bring objectivity and behavioral science to all aspects of Veevaâs people strategy, such as selection, promotions, internal transfers, engagement, talent development, and overall organizational design. If the opportunity to design programs from 0 to 1, drive meaningful change, and do so in a fast-growing, innovative environment is exciting to you â weâd love to speak with you.Â\nWhat Youâll Do\nPerform qualitative and quantitative research on performance, career progression, manager effectiveness, and retention using our people data and other sources\nCollaborate with leaders to turn the results of your research into clear stories and actionable solutions\nDesign, implement, and validate new tools to advance People Scienceâs goal of bringing objectivity and behavioral science to Veevaâs talent decisions\nStrengthen and lead validation studies of our assessment process to improve how we attract, develop, and retain top talent\nRequirements\nA PhD in industrial-organizational psychology, organizational behavior, or a related field\nFive to ten years of professional experience with a proven track record of turning research into action within large organizations\nExpertise in research methods including interview and survey design, qualitative data analysis, and statistical analysisÂ\nSignificant experience in psychometric assessment science, including assessment design and validation\nStrong written and verbal communication skills with both technical and non-technical audiences, including executive leadership\nHigh work ethic. Veeva is a hard-working company\nHigh integrity and honesty. Veeva is a PBC and a âdo the right thingâ company. We expect that from all employees\nNice to Have\nDemonstrated use of AI to help scale the validation and design of behavioral assessments\nExperience working in people science roles in the SaaS and high-tech industries\nLocated in Eastern or Central time zones\nInterviewing with Veeva\nWe value your time and believe in a transparent hiring process. Here is the process you can expect.\nFollow the application process and submit your resume.\nWithin 3 days, you will receive a link to a personality assessment administered by a third party , unless you have already completed it with Veeva previously.\nOnce you complete the assessment, our team will review your full application package and follow up via email with our decision.\nIf moving to the interview stage, the process is as follows:\n• A conversation with the hiring manager\n• A practical case exercise\n• A final conversation with our group's Senior Leader.\nOnce all interviews are complete, the manager will be in touch with a final decision.\nPerks & Benefits\nMedical, dental, vision, and basic life insurance\nFlexible PTO and company paid holidays\nRetirement programs\n1% charitable giving program\nCompensation\nBase pay: $120,000 - $180,000\nThe salary range listed here has been provided to comply with local regulations and represents a potential base salary range for this role. Please note that actual salaries may vary within the range above or below, depending on experience and location. We look at compensation for each individual and base our offer on your unique qualifications, experience, and expected contributions. This position may also be eligible for other types of compensation in addition to base salary, such as variable bonus and/or stock bonus.\n#LI-RemoteUS\n#LI-MidSenior\nVeevaâs headquarters is located in the San Francisco Bay Area with offices in more than 15 countries around the world.\nÂ\nVeeva is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, sex, sexual orientation, gender identity or expression, religion, national origin or ancestry, age, disability, marital status, pregnancy, protected veteran status, protected genetic information, political affiliation, or any other characteristics protected by local laws, regulations, or ordinances. If you need assistance or accommodation due to a disability or special need when applying for a role or in our recruitment process, please contact us atÂ talent_accommodations@veeva.com .\nPlease mention the word **INESTIMABLE** and tag RNTIuMjUyLjI0Ny4yOQ== when applying to show you read the job post completely (#RNTIuMjUyLjI0Ny4yOQ==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "fullText": "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our last fiscal year with extensive growth potential ahead.\nÂ\nAt the heart of Veeva are our values: Do the Right Thing, Customer Success, Employee Success, and Speed. We're not just any public company â we made history in 2021 by becoming aÂ public benefit corporation Â (PBC), legally bound to balancing the interests of customers, employees, society, and investors.\nÂ\nAs aÂ Work Anywhere Â company, we support your flexibility to work from home or in the office, so you can thrive in your ideal environment.\nÂ\nJoin us inÂ transforming the life sciences industry , committed to making a positive impact on its customers, employees, and communities.\nÂ\nPeople Science at Veeva is a new function launched to bring data and behavioral science to talent decisions across the company. We're focused on making Veeva more efficient and effective at hiring, developing, and placing the right people in the right roles.\nÂ\nWe expect significant growth in People Science as we look towards 2030 and are looking for great people to make it happen.\nPeople Science at Veeva is a new function launched to bring data and behavioral science to talent decisions across the company. We're focused on making Veeva more efficient and effective at hiring, developing, and placing the right people in the right roles.\nÂ\nWe expect significant growth in People Science as we look towards 2030 and are looking for great people to make it happen.\nThe Role\nWe've moved away from traditional resume-based hiring to a more data-driven and objective approach to identify, develop, and retain the best possible talent. Youâll own the science behind these programs, working across functions to research, validate, and improve the tools that the Veeva People Science team uses every day.\nÂ\nYouâll also design and implement new tools to bring objectivity and behavioral science to all aspects of Veevaâs people strategy, such as selection, promotions, internal transfers, engagement, talent development, and overall organizational design. If the opportunity to design programs from 0 to 1, drive meaningful change, and do so in a fast-growing, innovative environment is exciting to you â weâd love to speak with you.Â\nWhat Youâll Do\nPerform qualitative and quantitative research on performance, career progression, manager effectiveness, and retention using our people data and other sources\nCollaborate with leaders to turn the results of your research into clear stories and actionable solutions\nDesign, implement, and validate new tools to advance People Scienceâs goal of bringing objectivity and behavioral science to Veevaâs talent decisions\nStrengthen and lead validation studies of our assessment process to improve how we attract, develop, and retain top talent\nRequirements\nA PhD in industrial-organizational psychology, organizational behavior, or a related field\nFive to ten years of professional experience with a proven track record of turning research into action within large organizations\nExpertise in research methods including interview and survey design, qualitative data analysis, and statistical analysisÂ\nSignificant experience in psychometric assessment science, including assessment design and validation\nStrong written and verbal communication skills with both technical and non-technical audiences, including executive leadership\nHigh work ethic. Veeva is a hard-working company\nHigh integrity and honesty. Veeva is a PBC and a âdo the right thingâ company. We expect that from all employees\nNice to Have\nDemonstrated use of AI to help scale the validation and design of behavioral assessments\nExperience working in people science roles in the SaaS and high-tech industries\nLocated in Eastern or Central time zones\nInterviewing with Veeva\nWe value your time and believe in a transparent hiring process. Here is the process you can expect.\nFollow the application process and submit your resume.\nWithin 3 days, you will receive a link to a personality assessment administered by a third party , unless you have already completed it with Veeva previously.\nOnce you complete the assessment, our team will review your full application package and follow up via email with our decision.\nIf moving to the interview stage, the process is as follows:\n• A conversation with the hiring manager\n• A practical case exercise\n• A final conversation with our group's Senior Leader.\nOnce all interviews are complete, the manager will be in touch with a final decision.\nPerks & Benefits\nMedical, dental, vision, and basic life insurance\nFlexible PTO and company paid holidays\nRetirement programs\n1% charitable giving program\nCompensation\nBase pay: $120,000 - $180,000\nThe salary range listed here has been provided to comply with local regulations and represents a potential base salary range for this role. Please note that actual salaries may vary within the range above or below, depending on experience and location. We look at compensation for each individual and base our offer on your unique qualifications, experience, and expected contributions. This position may also be eligible for other types of compensation in addition to base salary, such as variable bonus and/or stock bonus.\n#LI-RemoteUS\n#LI-MidSenior\nVeevaâs headquarters is located in the San Francisco Bay Area with offices in more than 15 countries around the world.\nÂ\nVeeva is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, sex, sexual orientation, gender identity or expression, religion, national origin or ancestry, age, disability, marital status, pregnancy, protected veteran status, protected genetic information, political affiliation, or any other characteristics protected by local laws, regulations, or ordinances. If you need assistance or accommodation due to a disability or special need when applying for a role or in our recruitment process, please contact us atÂ talent_accommodations@veeva.com .\nPlease mention the word **INESTIMABLE** and tag RMjAuMjQ2LjU1LjE2Mg== when applying to show you read the job post completely (#RMjAuMjQ2LjU1LjE2Mg==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "tags": [
     "data analysis",
     "research",
@@ -824,8 +543,8 @@
     "history"
    ],
    "rep": "job",
-   "verifyNote": "posted 5 day(s) ago and still listed as active",
-   "checked": "2026-12-14T04:27:58.409Z",
+   "verifyNote": "posted 6 day(s) ago and still listed as active",
+   "checked": "2026-12-15T10:53:41.851Z",
    "repNote": "no posts calling “Veeva Systems” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-14)",
    "firstSeen": "2026-12-14T04:58:41.850Z"
   },
@@ -850,7 +569,7 @@
    "deadline": null,
    "date": "2026-12-09T17:20:17+00:00",
    "blurb": "About Healthy Gamer If you grew up on the Internet like us, you know mental health is more important than ever. But many people face obstacles when seeking traditional mental health care, like finding the right support or having the right…",
-   "fullText": "About Healthy Gamer\nIf you grew up on the Internet like us, you know mental health is more important than ever. But many people face obstacles when seeking traditional mental health care, like finding the right support or having the right insurance.\nAt Healthy Gamer, we think modern mental health care should be inclusive and affordable. Our coaching service has helped over 13,000 people across 77 countries since it launched in November 2019. Our movement is gaining traction, putting us in the top 0.1% of Twitch streamers and the top 1% of YouTube channels. And weâre working on even more resources to help people find a way forward when they need it.\nWeâve made an impact in the gaming community, but thatâs not where our mission ends. We want to change how people think about and deal with mental health, and weâre looking for passionate people to help us get there. We are building teams of the best and the brightest in mental wellness, and we are having fun doing it.\nWhat You'll Do\nDr. K has spent years making videos that explain mental health in plain, honest language. Most of that work lives on YouTube, where search engines and AI assistants canât find it as easily as they should. We want to change that.\nAs our AI Content Manager, youâll run the engine that turns those video transcripts into articles people can find. That means articles that rank on Google (SEO), answer questions directly in search results (AEO), and get cited by AI assistants like ChatGPT and Perplexity (GEO). Youâll build and refine the AI workflows, edit every draft until it sounds like a person wrote it, and publish about 15 articles a month to our site. The goal is steady growth in search and AI-driven traffic, without giving up clinical accuracy or the voice our audience trusts.\nResponsibilities:\n• Run the content engine week to week, turning YouTube transcripts into blog articles, plus supporting email drafts, LinkedIn drafts, and short-clip suggestions.\n• Build, test, and improve the AI workflows behind the engine (prompts, checklists, and review steps), and document them so others on the team can run them.\n• Plan each article before drafting: choose the primary keyword, map it to a content cluster, and write short framing notes for the audience.\n• Edit every draft for voice, flow, and accuracy. Cut anything that reads like a template or sounds like a machine wrote it.\n• Optimize each article for SEO, AEO, and GEO: keywords in the right places, clear answers to the questions people ask, well-structured headings, meta titles and descriptions, alt text, and internal links.\n• Check clinical language against our accuracy checklist, use person-first and non-stigmatizing language, and send articles to clinical review when needed.\n• Make sure every research claim links to a source from the video or our approved citation list.\n• Publish to our Framer CMS: upload articles and metadata, choose featured images and graphics, tag content, and schedule about 15 articles a month.\n• Refresh existing blog posts so older content keeps earning traffic.\n• Track keyword rankings, organic traffic, and AI-driven traffic in Semrush and Amplitude, and report weekly and monthly on whatâs working.\n• Work with our marketing, design, development, and performance teams, plus our technical SEO agency, to keep the site easy for search engines and AI tools to read.\nWho You Are:\n• A strong editor who can take an AI draft and make it sound like a person with something to say.\n• A systems thinker who likes building repeatable workflows and improving them over time.\n• Curious about AI tools and clear-eyed about where they fall short.\n• Careful with facts, especially when the topic is mental health.\n• Organized and self-directed. You can keep a steady publishing schedule without daily check-ins.\nThis role is not responsible for:\n• Designing or building website templates and site architecture. Our design and development team owns those.\n• Technical SEO audits and site fixes. Our technical SEO agency handles those.\n• Final clinical sign-off. Articles that need it go to clinical review.\n• Final approval or posting of LinkedIn content. You write the drafts, and the team approves and posts them.\n• Making videos or cutting short clips. You suggest timestamps, and the content team decides what to cut.\n• Paid advertising or performance campaigns.\nQualifications\nMust have:\n• 5+ years writing or editing content for SEO, with published articles that rank.\n• Hands-on experience building content workflows with AI tools such as Claude, ChatGPT, or similar, including writing and testing prompts.\n• A working knowledge of AEO and GEO: how answer engines and AI assistants decide which content to show and cite.\n• Experience writing about mental health, healthcare, or another field where accuracy matters.\n• Experience publishing in a CMS such as Framer, Webflow, or WordPress.\n• Comfort with SEO and analytics tools such as Semrush, Ahrefs, or Google Search Console.\nNice to have:\n• Experience with Framer specifically.\n• Experience turning video or podcast content into written articles.\n• You know gaming and internet culture, or you already watch Dr. K.\nWhy you'll love this work\n• Remote from day one. Work from anywhere in the US, with a team that knows how to collaborate online.\n• Real impact. Your articles help people find mental health support, often for the first time.\n• A team that listens. Your recommendations shape how the content engine grows.\n• Room to grow. You'll help shape a new content program as it expands into new topics and formats.\nPlease mention the word **FLEXIBLE** and tag RNTIuMjUyLjI0Ny4yOQ== when applying to show you read the job post completely (#RNTIuMjUyLjI0Ny4yOQ==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "fullText": "About Healthy Gamer\nIf you grew up on the Internet like us, you know mental health is more important than ever. But many people face obstacles when seeking traditional mental health care, like finding the right support or having the right insurance.\nAt Healthy Gamer, we think modern mental health care should be inclusive and affordable. Our coaching service has helped over 13,000 people across 77 countries since it launched in November 2019. Our movement is gaining traction, putting us in the top 0.1% of Twitch streamers and the top 1% of YouTube channels. And weâre working on even more resources to help people find a way forward when they need it.\nWeâve made an impact in the gaming community, but thatâs not where our mission ends. We want to change how people think about and deal with mental health, and weâre looking for passionate people to help us get there. We are building teams of the best and the brightest in mental wellness, and we are having fun doing it.\nWhat You'll Do\nDr. K has spent years making videos that explain mental health in plain, honest language. Most of that work lives on YouTube, where search engines and AI assistants canât find it as easily as they should. We want to change that.\nAs our AI Content Manager, youâll run the engine that turns those video transcripts into articles people can find. That means articles that rank on Google (SEO), answer questions directly in search results (AEO), and get cited by AI assistants like ChatGPT and Perplexity (GEO). Youâll build and refine the AI workflows, edit every draft until it sounds like a person wrote it, and publish about 15 articles a month to our site. The goal is steady growth in search and AI-driven traffic, without giving up clinical accuracy or the voice our audience trusts.\nResponsibilities:\n• Run the content engine week to week, turning YouTube transcripts into blog articles, plus supporting email drafts, LinkedIn drafts, and short-clip suggestions.\n• Build, test, and improve the AI workflows behind the engine (prompts, checklists, and review steps), and document them so others on the team can run them.\n• Plan each article before drafting: choose the primary keyword, map it to a content cluster, and write short framing notes for the audience.\n• Edit every draft for voice, flow, and accuracy. Cut anything that reads like a template or sounds like a machine wrote it.\n• Optimize each article for SEO, AEO, and GEO: keywords in the right places, clear answers to the questions people ask, well-structured headings, meta titles and descriptions, alt text, and internal links.\n• Check clinical language against our accuracy checklist, use person-first and non-stigmatizing language, and send articles to clinical review when needed.\n• Make sure every research claim links to a source from the video or our approved citation list.\n• Publish to our Framer CMS: upload articles and metadata, choose featured images and graphics, tag content, and schedule about 15 articles a month.\n• Refresh existing blog posts so older content keeps earning traffic.\n• Track keyword rankings, organic traffic, and AI-driven traffic in Semrush and Amplitude, and report weekly and monthly on whatâs working.\n• Work with our marketing, design, development, and performance teams, plus our technical SEO agency, to keep the site easy for search engines and AI tools to read.\nWho You Are:\n• A strong editor who can take an AI draft and make it sound like a person with something to say.\n• A systems thinker who likes building repeatable workflows and improving them over time.\n• Curious about AI tools and clear-eyed about where they fall short.\n• Careful with facts, especially when the topic is mental health.\n• Organized and self-directed. You can keep a steady publishing schedule without daily check-ins.\nThis role is not responsible for:\n• Designing or building website templates and site architecture. Our design and development team owns those.\n• Technical SEO audits and site fixes. Our technical SEO agency handles those.\n• Final clinical sign-off. Articles that need it go to clinical review.\n• Final approval or posting of LinkedIn content. You write the drafts, and the team approves and posts them.\n• Making videos or cutting short clips. You suggest timestamps, and the content team decides what to cut.\n• Paid advertising or performance campaigns.\nQualifications\nMust have:\n• 5+ years writing or editing content for SEO, with published articles that rank.\n• Hands-on experience building content workflows with AI tools such as Claude, ChatGPT, or similar, including writing and testing prompts.\n• A working knowledge of AEO and GEO: how answer engines and AI assistants decide which content to show and cite.\n• Experience writing about mental health, healthcare, or another field where accuracy matters.\n• Experience publishing in a CMS such as Framer, Webflow, or WordPress.\n• Comfort with SEO and analytics tools such as Semrush, Ahrefs, or Google Search Console.\nNice to have:\n• Experience with Framer specifically.\n• Experience turning video or podcast content into written articles.\n• You know gaming and internet culture, or you already watch Dr. K.\nWhy you'll love this work\n• Remote from day one. Work from anywhere in the US, with a team that knows how to collaborate online.\n• Real impact. Your articles help people find mental health support, often for the first time.\n• A team that listens. Your recommendations shape how the content engine grows.\n• Room to grow. You'll help shape a new content program as it expands into new topics and formats.\nPlease mention the word **FLEXIBLE** and tag RMjAuMjQ2LjU1LjE2Mg== when applying to show you read the job post completely (#RMjAuMjQ2LjU1LjE2Mg==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "tags": [
     "writing",
     "ai",
@@ -864,8 +583,8 @@
     "research"
    ],
    "rep": "job",
-   "verifyNote": "posted 4 day(s) ago and still listed as active",
-   "checked": "2026-12-14T04:27:58.409Z",
+   "verifyNote": "posted 6 day(s) ago and still listed as active",
+   "checked": "2026-12-15T10:53:41.851Z",
    "repNote": "no posts calling “Healthy Gamer” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-11)",
    "firstSeen": "2026-12-11T07:11:58.059Z"
   },
@@ -896,7 +615,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-14T04:28:05.922Z",
+   "checked": "2026-12-15T10:53:48.345Z",
    "repNote": "no posts calling “Weekday AI” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
    "firstSeen": "2026-12-09T00:40:57.141Z"
   },
@@ -925,7 +644,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-14T04:28:05.718Z",
+   "checked": "2026-12-15T10:53:48.185Z",
    "repNote": "no posts calling “Affirm” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-16)",
    "firstSeen": "2026-12-05T21:28:24.534Z"
   },
@@ -954,7 +673,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-14T04:28:04.738Z",
+   "checked": "2026-12-15T10:53:47.923Z",
    "repNote": "no posts calling “Grasshopper Bank” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-04)",
    "firstSeen": "2026-12-04T22:02:05.481Z"
   },
@@ -985,7 +704,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-14T04:28:04.064Z",
+   "checked": "2026-12-15T10:53:47.299Z",
    "repNote": "no posts calling “neurohire.ai” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-12-04T22:02:05.481Z"
   },
@@ -1016,7 +735,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-14T04:28:01.813Z",
+   "checked": "2026-12-15T10:53:45.085Z",
    "repNote": "no posts calling “Weekday AI” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
    "firstSeen": "2026-12-01T04:28:13.504Z"
   },
@@ -1049,8 +768,8 @@
     "pattern making"
    ],
    "rep": "job",
-   "verifyNote": "posted 20 day(s) ago and still listed as active",
-   "checked": "2026-12-14T04:27:58.409Z",
+   "verifyNote": "posted 21 day(s) ago and still listed as active",
+   "checked": "2026-12-15T10:53:41.851Z",
    "repNote": "no posts calling “Steward Web Development” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
    "firstSeen": "2026-12-01T04:28:13.504Z"
   },
@@ -1080,10 +799,10 @@
     "curatorial"
    ],
    "rep": "call",
-   "verifyNote": "application page is live; open until 2027-01-24",
-   "checked": "2026-12-14T04:27:39.089Z",
+   "checked": "2026-12-15T10:53:41.851Z",
    "repNote": "no posts calling “lincolncenter” a scam on Reddit (r/Scams, r/artbusiness) or Hacker News (checked 2026-11-26)",
-   "firstSeen": "2026-11-26T22:57:08.717Z"
+   "firstSeen": "2026-11-26T22:57:08.717Z",
+   "verifyNote": "application page is live; open until 2027-01-24"
   },
   {
    "id": "f-1kfav6k",
@@ -1108,7 +827,7 @@
    "tags": [],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-14T04:27:59.046Z",
+   "checked": "2026-12-15T10:53:42.810Z",
    "repNote": "no posts calling “Utilidata” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-25)",
    "firstSeen": "2026-11-25T23:08:18.621Z"
   },
@@ -1137,7 +856,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-14T04:28:01.698Z",
+   "checked": "2026-12-15T10:53:44.741Z",
    "repNote": "no posts calling “USAble Life” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-11-24T23:36:02.641Z"
   },
@@ -1167,7 +886,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-14T04:28:01.034Z",
+   "checked": "2026-12-15T10:53:44.099Z",
    "repNote": "no posts calling “Milliman” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-11-24T01:31:04.009Z"
   },
@@ -1197,7 +916,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-14T04:28:00.044Z",
+   "checked": "2026-12-15T10:53:43.156Z",
    "repNote": "no posts calling “neurohire.ai” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-11-24T01:31:04.009Z"
   },
@@ -1224,7 +943,7 @@
    "tags": [],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-14T04:27:59.969Z",
+   "checked": "2026-12-15T10:53:43.096Z",
    "repNote": "no posts calling “neurohire.ai” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-11-24T01:31:04.009Z"
   },
@@ -1257,7 +976,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-14T04:27:58.569Z",
+   "checked": "2026-12-15T10:53:42.459Z",
    "repNote": "no posts calling “Welo Global” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-21)",
    "firstSeen": "2026-11-21T20:40:28.498Z"
   }
@@ -1523,6 +1242,7 @@
   "f-1yto05f": "2026-12-14T04:58:41.850Z",
   "f-rqlkd7": "2026-12-14T04:58:41.850Z",
   "f-c2j9rd": "2026-12-14T04:58:41.850Z",
-  "f-ucogbz": "2026-12-14T04:58:41.850Z"
+  "f-ucogbz": "2026-12-14T04:58:41.850Z",
+  "f-17c1rmm": "2026-12-15T11:24:02.514Z"
  }
 }
