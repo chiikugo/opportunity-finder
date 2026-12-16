@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T07:10:10.627Z",
+ "updated": "2026-12-16T22:20:44.450Z",
  "sources": [
   {
    "name": "NYU ITP / IMA opportunities",
@@ -35,7 +35,7 @@
    "name": "Fashionista",
    "url": "https://fashionista.com/",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "name": "ProFellow",
@@ -47,7 +47,7 @@
    "name": "Remotive",
    "url": "https://remotive.com",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "name": "Jobicy",
@@ -59,13 +59,13 @@
    "name": "Remote OK",
    "url": "https://remoteok.com",
    "ok": true,
-   "count": 71
+   "count": 68
   },
   {
    "name": "SimplifyJobs new-grad list",
    "url": "https://github.com/SimplifyJobs/New-Grad-Positions",
    "ok": true,
-   "count": 87
+   "count": 89
   }
  ],
  "programs": {
@@ -89,17 +89,17 @@
      "location": "London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA"
     }
    ],
-   "checked": "2026-12-16T06:38:55.771Z"
+   "checked": "2026-12-16T21:49:32.142Z"
   },
   "outreachy": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-16T06:38:56.326Z"
+   "checked": "2026-12-16T21:49:32.497Z"
   },
   "gsoc": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-16T06:38:56.459Z"
+   "checked": "2026-12-16T21:49:32.611Z"
   },
   "mlh-fellowship": {
    "open": true,
@@ -111,7 +111,7 @@
      "url": "https://fellowship.mlh.com/"
     }
    ],
-   "checked": "2026-12-16T06:38:56.773Z"
+   "checked": "2026-12-16T21:49:33.043Z"
   },
   "codepath-instructor": {
    "open": true,
@@ -123,57 +123,57 @@
      "location": "Remote, United States"
     }
    ],
-   "checked": "2026-12-16T06:38:56.825Z"
+   "checked": "2026-12-16T21:49:33.099Z"
   },
   "venture-for-america": {
    "open": false,
    "reason": "page didn't load for our check (fetch failed)",
-   "checked": "2026-12-16T06:38:58.869Z"
+   "checked": "2026-12-16T21:49:35.288Z"
   },
   "techcongress": {
    "open": false,
    "reason": "page says it's closed",
-   "checked": "2026-12-16T06:38:59.078Z"
+   "checked": "2026-12-16T21:49:35.483Z"
   },
   "loc-junior-fellows": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-12-16T06:38:59.106Z"
+   "checked": "2026-12-16T21:49:35.552Z"
   },
   "smithsonian-internships": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-12-16T06:38:59.106Z"
+   "checked": "2026-12-16T21:49:35.552Z"
   },
   "fulbright": {
    "open": false,
    "reason": "page says it's closed",
-   "checked": "2026-12-16T06:38:59.505Z"
+   "checked": "2026-12-16T21:49:35.878Z"
   },
   "craft-research-fund": {
    "open": false,
    "reason": "page says it's closed",
-   "checked": "2026-12-16T06:38:59.575Z"
+   "checked": "2026-12-16T21:49:36.040Z"
   },
   "warhol-arts-writers": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-16T06:39:01.022Z"
+   "checked": "2026-12-16T21:49:36.622Z"
   },
   "pasold": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-12-16T06:39:01.022Z"
+   "checked": "2026-12-16T21:49:36.622Z"
   },
   "met-costume-institute": {
    "open": false,
    "reason": "page didn't load for our check (429)",
-   "checked": "2026-12-16T06:39:01.056Z"
+   "checked": "2026-12-16T21:49:36.864Z"
   },
   "arttable-fellowship": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-12-16T06:39:01.134Z"
+   "checked": "2026-12-16T21:49:36.982Z"
   },
   "processing-fellowship": {
    "open": true,
@@ -185,37 +185,37 @@
      "url": "https://processingfoundation.org/programs/open-calls/"
     }
    ],
-   "checked": "2026-12-16T06:39:01.315Z"
+   "checked": "2026-12-16T21:49:37.437Z"
   },
   "eyebeam-agency": {
    "open": false,
    "reason": "deadline has passed",
-   "checked": "2026-12-16T06:39:01.791Z"
+   "checked": "2026-12-16T21:49:39.463Z"
   },
   "solitude-web-residencies": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-12-16T06:39:01.791Z"
+   "checked": "2026-12-16T21:49:39.463Z"
   },
   "lacma-art-tech": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-16T06:39:02.926Z"
+   "checked": "2026-12-16T21:49:40.755Z"
   },
   "rhizome-microgrants": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-12-16T06:39:03.025Z"
+   "checked": "2026-12-16T21:49:41.031Z"
   },
   "creative-capital": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-16T06:39:03.100Z"
+   "checked": "2026-12-16T21:49:41.188Z"
   },
   "fashion-trust-us": {
    "open": false,
    "reason": "deadline has passed",
-   "checked": "2026-12-16T06:39:03.364Z"
+   "checked": "2026-12-16T21:49:41.331Z"
   },
   "outschool": {
    "open": true,
@@ -226,7 +226,7 @@
      "url": "https://teach.outschool.com/"
     }
    ],
-   "checked": "2026-12-16T06:39:04.116Z"
+   "checked": "2026-12-16T21:49:41.722Z"
   },
   "smithsonian-transcription": {
    "open": true,
@@ -237,7 +237,7 @@
      "url": "https://transcription.si.edu/"
     }
    ],
-   "checked": "2026-12-16T06:39:04.237Z"
+   "checked": "2026-12-16T21:49:41.866Z"
   },
   "loc-by-the-people": {
    "open": true,
@@ -248,7 +248,7 @@
      "url": "https://crowd.loc.gov/"
     }
    ],
-   "checked": "2026-12-16T06:39:04.286Z"
+   "checked": "2026-12-16T21:49:41.933Z"
   },
   "zooniverse": {
    "open": true,
@@ -259,7 +259,7 @@
      "url": "https://www.zooniverse.org/projects?discipline=arts"
     }
    ],
-   "checked": "2026-12-16T06:39:04.731Z"
+   "checked": "2026-12-16T21:49:42.633Z"
   }
  },
  "removed": {
@@ -268,7 +268,7 @@
    "news round-up, not a listing": 14,
    "scam red flags": 1,
    "charges an application / entry fee": 1,
-   "no sign on the page that it's open": 5,
+   "no sign on the page that it's open": 4,
    "application page says it's closed": 1,
    "application page is dead": 3,
    "page blocks automated checks and has no future deadline we can confirm": 2,
@@ -288,6 +288,71 @@
     "why": "charges an application / entry fee"
    },
    {
+    "title": "Case Resolution Analyst",
+    "org": "Attain Talent",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Security Engineer (Product)",
+    "org": "Headway.co",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Creative Strategist",
+    "org": "Outside",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Systems Engineer - Mission Performance",
+    "org": "Reliable Robotics Corporation",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Build Software Engineer",
+    "org": "Reliable Robotics Corporation",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Software Engineer, Mission Systems",
+    "org": "Reliable Robotics Corporation",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Radar Algorithms Engineer",
+    "org": "Reliable Robotics Corporation",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Flight Control Law Engineer",
+    "org": "Reliable Robotics Corporation",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Systems Engineer - Mission Definition",
+    "org": "Reliable Robotics Corporation",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Commercial Operations Manager",
+    "org": "Skillsoft",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Product Manager",
+    "org": "Oddball",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Engineering Manager, Customer Support",
+    "org": "Sapio Sciences",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Integration Engineer",
+    "org": "Oddball",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
     "title": "Product Manager, Care Delivery",
     "org": "Maven Clinic",
     "why": "scam cross-check not finished yet (retried tomorrow)"
@@ -295,66 +360,6 @@
    {
     "title": "Virtual Lab Manager",
     "org": "Quartzy",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Engineering Manager, Dashboards",
-    "org": "Smartsheet",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Software Engineering Manager, Mobile Products",
-    "org": "NerdWallet",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Board Certified Assistant Behavior Analyst (BCABA) Sign on Bonus!",
-    "org": "Above and Beyond Therapy",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Legal Counsel, FDA Advertising & Promotion",
-    "org": "Ro",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Mechanical / BIM Designer",
-    "org": "Armada",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Research Scientist Intern",
-    "org": "Whiterabbit.ai",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "1-on-1 Math Tutor for Grades 5-8 (Remote in US, Part-time)",
-    "org": "Think Academy US",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Founder's Associate, Strategy Team",
-    "org": "Flex",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "1 on 1 Elementary Math Tutor (Remote in US, Part-Time)",
-    "org": "Think Academy US",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Finance Analyst",
-    "org": "Flex",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "1 on 1 AMC Tutor (Remote in US, Part-time)",
-    "org": "Think Academy US",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Engineering Manager - Government Cloud",
-    "org": "Tines",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
@@ -471,208 +476,78 @@
     "title": "Content Reviewer - United States",
     "org": "TELUS Digital",
     "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Software Engineer",
-    "org": "Impiricus",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
    }
   ]
  },
  "items": [
   {
-   "id": "f-1ilkqlh",
-   "title": "Site Reliability Engineer",
-   "org": "Supabase",
-   "url": "https://jobicy.com/jobs/155391-site-reliability-engineer-4",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
+   "id": "f-16ovvti",
+   "title": "AI & ML Engineer",
+   "org": "neurohire.ai",
+   "url": "https://apply.workable.com/neurohire-dot-a-i/j/05C3F4EF3F/apply",
+   "source": "SimplifyJobs new-grad list",
+   "sourceUrl": "https://github.com/SimplifyJobs/New-Grad-Positions",
    "kind": "job",
-   "jobType": "Full-Time",
+   "jobType": "",
    "fields": [
-    "tech",
-    "art"
+    "tech"
    ],
    "pay": "paid",
    "where": "remote",
-   "whereNote": "Anywhere",
+   "whereNote": "Remote in USA",
    "payNote": "",
    "deadline": null,
-   "date": "2026-12-16T02:56:14+00:00",
-   "blurb": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are…",
-   "fullText": "About Supabase\nSupabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth.\nAbout the Role\nSupabase manages millions of Postgres instances and is growing. We have strong teams across observability, release engineering, and incident management — and we're concentrating our reliability efforts into a dedicated SRE practice that ties the discipline together across the platform.\nYou'll be embedded within Service Operations, and your primary job is to make every engineering team more reliable — not by owning their infrastructure, but by establishing the practices, frameworks, and feedback loops that let them own reliability themselves. You'll work across the org: sometimes setting the standard, sometimes pair-programming a fix, sometimes helping a team define their error budget, sometimes telling them it's exhausted.\nThis role is ideal for someone who has a strong vision for how SRE should work and thrives in async, fast-paced environments where influence matters more than authority.\nWhat You'll Own\n•\nPartner with service teams to define meaningful SLIs and SLOs grounded in customer experience, and build the error budget policies that turn them into engineering decisions\n•\nOwn and evolve the Operational Readiness Review (ORR) process — conducting reviews for new services and major changes across observability, alerting, runbooks, capacity, and graceful degradation\n•\nStrengthen the incident-to-improvement pipeline: connecting postmortem findings to operational readiness gaps, identifying repeat failure patterns, and driving systemic fixes\n•\nAct as the reliability expert teams pull in for architecture reviews, failure mode analysis, dependency mapping, and resilience design\n•\nIdentify and quantify operational toil across the org, and build or advocate for automation that eliminates it\n•\nHelp teams design sustainable on-call practices: alert quality, escalation paths, runbook coverage, and noise reduction\n•\nTrack and report on org-wide operational maturity, surfacing systemic gaps and driving remediation\nYou Might Be a Good Fit If You\n•\nHave 7+ years of experience in SRE, production engineering, or reliability-focused roles, including experience shaping SRE practices and driving adoption across engineering teams\n•\nHave a software engineering mindset — you write code and build tools, not just configure them\n•\nHave hands-on experience defining and operationalizing SLOs/SLIs at scale, including error budget policies that actually influenced engineering decisions\n•\nHave deep experience with incident response, postmortem facilitation, and turning incident learnings into systemic improvements\n•\nHave worked with large-scale multi-tenant systems (bonus: managed database platforms or Postgres)\n•\nAre proficient with cloud infrastructure (AWS preferred) and infrastructure-as-code (Pulumi preferred, Terraform/CDK also acceptable)\n•\nCommunicate clearly and persuasively — this role requires influencing without authority across a distributed org\n•\nHave experience in async or globally distributed teams\n•\nAre energized by making other teams more effective rather than being the one who fixes everything\nNice to Have\n•\nExperience with Kubernetes-based platform operations\n•\nFamiliarity with OpenTelemetry, VictoriaMetrics, Grafana, or similar observability tooling\n•\nExperience building developer-facing reliability tooling (SLO dashboards, ORR frameworks, toil tracking, DORA metrics)\nWhat We Offer\n•\nFully Remote\nWe hire globally. We believe you can do your best work from anywhere. There are no Supabase offices, but we provide a WeWork membership or co-working allowance you can use anywhere in the world.\n•\nESOP\nEvery team member receives ESOP (equity ownership) in the company. We want everyone to share in the upside of what we’re building together.\n•\nTech Allowance\nUse this budget to set up your ideal work environment—laptop, monitor, headphones, or whatever helps you do your best work.\n•\nHealth Benefits\nSupabase covers 100% of health insurance for employees and 80% for dependents, wherever you are. Your wellbeing and your family’s health are important to us.\n•\nAnnual Off-Sites\nOnce a year, the entire company gathers in a new city for a week of connection, collaboration, and fun. It’s a highlight of our year.\n•\nFlexible Work\nWe operate asynchronously and trust you to manage your own time. You know what needs to be done and when.\n•\nProfessional Development\nEvery team member receives an annual education allowance to spend on learning—courses, books, conferences, or anything that supports your growth.\nAbout the Team\nSupabase was born-remote and open-source-first. We believe our globally distributed team is our secret weapon in building tools developers love.\n•\n~400 team members\n•\n60+ countries\n•\n20+ languages spoken\n•\nOver $1B raised (including our $500M Series F)\n•\n540,000+ community members\nWe move fast, build in public, and use what we ship. If it’s in your project, we probably use it in ours too. We believe deeply in the open-source ecosystem and strive to support—not replace—existing tools and communities.",
+   "date": "2026-12-16T19:14:11.000Z",
+   "blurb": "AI/ML/Data role for new",
+   "fullText": "AI/ML/Data role for new grads.",
    "tags": [
-    "software engineering",
-    "coding",
-    "sql",
-    "open source",
-    "design",
-    "craft",
-    "art criticism",
-    "teaching",
-    "pattern making",
-    "sustainability"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 0 day(s) ago and still listed as active",
-   "checked": "2026-12-16T06:39:24.673Z",
-   "repNote": "no posts calling “Supabase” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-16)",
-   "firstSeen": "2026-12-16T07:10:10.627Z"
-  },
-  {
-   "id": "f-xxu7zm",
-   "title": "Platform Engineer, Managed Postgres",
-   "org": "Supabase",
-   "url": "https://jobicy.com/jobs/155389-platform-engineer-managed-postgres",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "job",
-   "jobType": "Full-Time",
-   "fields": [
-    "tech",
-    "art"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Anywhere",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-16T02:56:13+00:00",
-   "blurb": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are…",
-   "fullText": "About Supabase\nSupabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth.\nAbout the Role\nWe are seeking a Platform Software Engineer with deep experience in distributed systems to help design, build, and maintain core platform services. You will work primarily in TypeScript and Go to deliver reliable, scalable, and secure systems that power Supabase at massive scale.\nWhat you'll be doing:\n•\nDesign and implement distributed services and APIs that power the Supabase Platform.\n•\nLead projects that improve scalability, reliability, and cost efficiency across existing systems.\n•\nBuild data-intensive workflows, background jobs, and event-driven pipelines.\n•\nOwn service SLIs/SLOs and collaborate on incident response and post-incident reviews.\n•\nImprove system observability with metrics, logging, tracing, and profiling.\n•\nContribute to our CI/CD and release processes to ship safely and quickly.\n•\nPartner with product teams to deliver features end-to-end, from design docs to production.\n•\nWrite clear design documents, RFCs, and high-quality tests.\nWhat we're looking for:\n•\nExperienced in designing and operating distributed systems, with strong foundations in consistency, fault tolerance, partitioning, consensus, and back pressure.\n•\nProficient in TypeScript and/or Go, ideally with 5+ years building production services in one or both languages (other languages also considered).\n•\nComfortable with cloud infrastructure (AWS preferred) and container orchestration.\n•\nFamiliar with multi-tenant architectures, API design, and data modelling.\n•\nKnowledgeable about networking fundamentals and security best practices.\n•\nExperienced with Infrastructure as Code (Pulumi preferred; Terraform/CDK also fine).\n•\nComfortable participating in on-call rotations for large-scale production systems.\nNice to have:\n•\nExperience with Postgres internals, logical replication, or CDC pipelines.\n•\nExperience with service meshes, workload identity, or zero-trust networking.\n•\nBackground in performance engineering and capacity planning.\n•\nOpen source contributions in systems, databases, or runtime tooling.\nWhat We Offer\n•\nFully Remote\nWe hire globally. We believe you can do your best work from anywhere. There are no Supabase offices, but we provide a WeWork membership or co-working allowance you can use anywhere in the world.\n•\nESOP\nEvery team member receives ESOP (equity ownership) in the company. We want everyone to share in the upside of what we’re building together.\n•\nTech Allowance\nUse this budget to set up your ideal work environment—laptop, monitor, headphones, or whatever helps you do your best work.\n•\nHealth Benefits\nSupabase covers 100% of health insurance for employees and 80% for dependents, wherever you are. Your wellbeing and your family’s health are important to us.\n•\nAnnual Off-Sites\nOnce a year, the entire company gathers in a new city for a week of connection, collaboration, and fun. It’s a highlight of our year.\n•\nFlexible Work\nWe operate asynchronously and trust you to manage your own time. You know what needs to be done and when.\n•\nProfessional Development\nEvery team member receives an annual education allowance to spend on learning—courses, books, conferences, or anything that supports your growth.\nAbout the Team\nSupabase was born-remote and open-source-first. We believe our globally distributed team is our secret weapon in building tools developers love.\n•\n~400 team members\n•\n60+ countries\n•\n20+ languages spoken\n•\nOver $1B raised (including our $500M Series F)\n•\n540,000+ community members\nWe move fast, build in public, and use what we ship. If it’s in your project, we probably use it in ours too. We believe deeply in the open-source ecosystem and strive to support—not replace—existing tools and communities.",
-   "tags": [
-    "sql",
-    "open source",
-    "javascript",
-    "software engineering",
-    "coding",
     "data",
-    "product",
-    "privacy",
-    "design",
-    "art criticism"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 0 day(s) ago and still listed as active",
-   "checked": "2026-12-16T06:39:24.673Z",
-   "repNote": "no posts calling “Supabase” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-16)",
-   "firstSeen": "2026-12-16T07:10:10.627Z"
-  },
-  {
-   "id": "f-k39olj",
-   "title": "AI Platform Engineer",
-   "org": "Supabase",
-   "url": "https://jobicy.com/jobs/155385-ai-platform-engineer",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "job",
-   "jobType": "Full-Time",
-   "fields": [
-    "tech",
-    "art",
-    "research"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Anywhere",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-16T02:56:11+00:00",
-   "blurb": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are…",
-   "fullText": "About Supabase\nSupabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth.\nAbout the Role\nWe are hiring a AI Platform Engineer to build the execution layer for Supabase's internal AI systems.\nSupabase is building an AI-native internal operating system: a common way of working across the company where AI carries a meaningful share of the operational load rather than sitting alongside it as an assistant. We are standing up a new central team to build those systems, enable the teams, and embed AI operations throughout the organization. You are the engineer on that team.\nThe execution layer is yours. You will build the platform that actually runs agents: an event-triggered queue, a headless model-agnostic runtime, durable state so work survives a restart, a human review gate, atomic rollback, and full logging of every prompt, tool call and decision so any run can be reconstructed. You will build the evaluation layer that makes any of it trustworthy, because an agent that cannot be measured cannot be trusted with anything beyond reading. And you will build the agents themselves, across everything from executive reporting down to a layer of agents that watch the platform and improve it.\nThis is a governance-heavy environment by design, and that is the interesting part of the problem. Agents are risk-tiered from read-only internal data through to external-facing output, with review depth, evaluation requirements and human approval scaling by tier. Some capabilities are permanently off limits: an agent may read and report, it may carry a human-authored update into a system of record once a human consents, and it may initiate contact within a strict budget, but it may never autonomously write a commitment (an owner, a due date, a status) into a shared work system. Your job is to make that structurally impossible rather than merely forbidden.\nYou will be the only engineer on this platform. You will close open architecture decisions yourself, own the infrastructure end to end, and instrument the system so it reports its own return.\nWhat You'll Be Responsible For\nIn this role, you'll:\n•\nShip the agent platform to production. An event-triggered queue, a headless model-agnostic runtime (choosing the runtime is an open decision you will close), durable state that survives a failed run, a human review gate, atomic rollback, and complete run logging in the warehouse.\n•\nOwn the evaluation layer, and switch on the gate that depends on it. Golden suites with behavioral assertions rather than intuition, judge criteria with a written rubric, safety cases that must pass on every run, and a CI gate that blocks a regression from merging. This is the precondition for every agent that does anything beyond read internal data.\n•\nBuild and register the agent portfolio. Reporting, drafting, linting, triage and question-answering agents across the executive, team-lead and individual-contributor layers, plus a meta layer that observes the platform and improves it.\n•\nEnforce governance in code. Risk tiers the pipeline actually enforces, least-privilege credentials per agent, tool-permission gates, a decision audit log, and autonomy classes where the dangerous class has no code path rather than a warning label. Nothing runs without a registered owner, tier, tool grant and human gate.\n•\nDesign how the system contacts people. A hard interruption budget per person, message bundling instead of a stream of pings, and a structure that gives something useful before it asks for anything. Adoption depends on this more than on any other single design choice.\n•\nOwn the platform tooling. The compiler and validator, inventory integrity, and the paths that distribute context and capabilities into the repositories and chat surfaces where work happens.\n•\nCompute the operating measures from production data. A pipeline from raw system activity through to a computed maturity grade per team, defensible enough that a team can dispute the result and be answered with the query rather than an opinion.\n•\nInstrument the platform's own return. A ledger that logs the work each agent absorbs and computes the monthly figure, so the value of the system is a measurement rather than a claim.\nHow You'll Think\nRecursive Thinking\nYou build the generator, not the artifact. When you need thirty agents, you do not write thirty agents; you build the inventory, the compiler and the distribution path that makes the thirty-first cost an afternoon, then a meta layer whose job is to watch the platform, find its drift and file the fix.\nThe evaluation layer is the same move applied to trust. You are not checking whether one agent is correct today. You are building the machine that decides whether every future agent is allowed to ship, which means the suite has to be right in a way the agent does not, and the thing that grades has to be graded too.\nInversion Thinking\nYou start from the failure and work backward to the design. The rule is that an agent may never autonomously write a commitment into a shared work system. The weak implementation is an instruction in a prompt. The strong one is that the credential in the agent's tool grant physically cannot set an owner, a due date or a status, so no amount of clever input, prompt injection or model error produces the forbidden write. You reach for the second one first.\nSame for evaluation. Before writing a suite you enumerate how the agent can be wrong: an update that invents progress that did not happen, one that quotes a private channel into a public digest, one that is accurate and reads as an accusation, one that credits the wrong person. Then the suite is that list, each case caught before the agent ships rather than after it embarrasses someone.\nAI-Native Execution\nYou use agentic tools on real work, in files and repositories, with the same rigor you apply to anything else you ship. You have a setup of your own and can describe it mechanically: what triggers it, what it is allowed to touch, where the human approves, what it logs, and how you found out the one time it went wrong.\nThat experience is this job, generalized. You are building for async engineers across 40+ countries who will judge the platform by whether it saves them an hour or costs them one, so you are your own first user and your own harshest reviewer.\nYou Might Be a Good Fit If You\nMust Have\n•\nHave shipped production LLM agent systems that other people depended on. Not demos, not internal showcases. Systems with operational history, real users and at least one incident you can talk through. Prompt engineering on its own does not clear this bar.\n•\nDesign evaluations, not spot checks. You build golden sets, write behavioral assertions, define judge rubrics, set pass thresholds and gate CI on the result. You can explain why \"we reviewed a bunch of outputs and they looked good\" is not evaluation.\n•\nHave done deep API work against the systems work actually lives in , and have authored MCP servers. You know the specific failure modes of those APIs, not just that they exist.\n•\nOwn infrastructure end to end in Python on GCP, with a cloud warehouse and infrastructure as code. You provision, deploy, monitor and roll back your own systems, and you close architecture decisions rather than routing them onward.\n•\nHave taste about how software contacts humans. You treat every notification as spending a limited amount of trust.\nStrong Signal\n•\nPublic work in this space. An open-source agent framework, an MCP server, an evaluation harness, or writing on agent reliability that other practitioners cite.\n•\nLLM observability and cost instrumentation. Tracing agent runs, attributing spend per run, and building the queries that turn raw logs into a report someone acts on.\n•\nYou have built an internal platform that non-engineers adopted",
-   "tags": [
-    "sql",
     "ai",
-    "writing",
-    "python",
-    "software engineering",
+    "machine learning"
+   ],
+   "rep": "job",
+   "verifyNote": "listed as active and the posting page is live",
+   "checked": "2026-12-16T21:50:17.831Z",
+   "repNote": "no posts calling “neurohire.ai” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
+   "firstSeen": "2026-12-16T22:20:44.450Z"
+  },
+  {
+   "id": "f-1jn4ma5",
+   "title": "Site Reliability Engineer",
+   "org": "Elevenlabs",
+   "url": "https://jobicy.com/jobs/169480-site-reliability-engineer-8",
+   "source": "Jobicy",
+   "sourceUrl": "https://jobicy.com",
+   "kind": "job",
+   "jobType": "Full-Time",
+   "fields": [
+    "tech",
+    "art",
+    "research"
+   ],
+   "pay": "paid",
+   "where": "remote",
+   "whereNote": "Bulgaria,  Hungary,  Ireland,  Italy,  Poland,  Spain,  Switzerland,  UK,  USA",
+   "payNote": "",
+   "deadline": null,
+   "date": "2026-12-16T10:48:02+00:00",
+   "blurb": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of…",
+   "fullText": "About ElevenLabs\nElevenLabs is an AI research and product company transforming how we interact with technology.\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always.\nWe have expanded from voice into three main platforms:\n•\nElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale.\n•\nElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages.\n•\nElevenAPI gives developers access to our leading AI audio foundational models.\nEverything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you.\nHow we work\n•\nHigh-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy.\n•\nImpact not job titles: We don’t have job titles. Instead, it’s about the impact you have. No task is above or beneath you.\n•\nAI first: We use AI to move faster with higher-quality results. We do this across the whole company—from engineering to growth to operations.\n•\nExcellence everywhere: Everything we do should match the quality of our AI models.\n•\nGlobal team: We prioritize your talent, not your location.\nWhat we offer\n•\nInnovative culture: You’ll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of what’s possible.\n•\nGrowth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities.\n•\nLearning & development : ElevenLabs proactively supports professional development through an annual discretionary stipend.\n•\nSocial travel : We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose.\n•\nAnnual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and Cancún\n•\nCo-working : If you’re not located near one of our main hubs, we offer a monthly co-working stipend.\nAbout the role\nWe’re hiring Site Reliability Engineers to set the reliability standard across everything we build. Businesses and developers build their own products and customer experiences on our platforms, from live customer conversations to content production, much of it real time and latency-sensitive. Our reliability is part of theirs, so there is very little room for downtime. You’ll join our dedicated Reliability team and own how we design for resilience, respond to incidents and keep improving.\nYou’ll work directly with product and engineering teams to define reliability targets, build the tooling to measure them, and shape the architecture and practices behind them.\n•\nDesign and run disaster recovery programmes, setting ambitious recovery targets and testing against them regularly.\n•\nDefine SLAs and SLOs with each product team, and build the tooling to track them by product and customer.\n•\nOwn how we detect, respond to and learn from incidents, including alerting design, the incident process and post-mortems, and our on-call process.\n•\nBuild AI-assisted investigation and auto-resolution, from agent-led diagnosis to automated remediation.\n•\nEmbed with product teams to shape architecture and engineering practices for resilience at scale.\nRequirements\n•\nHands-on experience running production systems at scale as an SRE, infrastructure engineer or similar, with a track record of measurably improving reliability.\n•\nA strong background in backend development, and a habit of solving reliability problems with code and automation.\n•\nExperience owning incident response, on-call and post-mortems, and driving fixes through to completion.\n•\nExperience with observability and alerting, and with defining and tracking SLOs or SLAs.\n•\nSolid grounding in Kubernetes and cloud infrastructure (GCP and AWS preferred)\nLocation\nThis role is remote and can be executed globally. If you prefer, you can work from our offices in London, New York, San Francisco, and Warsaw.\n#LI-DNI\nWe are an equal opportunity employer and do not discriminate on the basis of race, religion, national origin, gender, sexual orientation, age, veteran status, disability or other legally protected statuses.\nTo find out how we use and protect your personal data during the hiring process, please see our Candidate Privacy Notice .",
+   "tags": [
     "coding",
     "data",
-    "llm",
-    "open source",
-    "design"
+    "ai",
+    "product",
+    "privacy",
+    "video",
+    "design",
+    "research"
    ],
    "rep": "job",
    "verifyNote": "posted 0 day(s) ago and still listed as active",
-   "checked": "2026-12-16T06:39:24.673Z",
-   "repNote": "no posts calling “Supabase” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-16)",
-   "firstSeen": "2026-12-16T07:10:10.627Z"
-  },
-  {
-   "id": "f-1sv323z",
-   "title": "Operations Planner, Demand Planning",
-   "org": "hims &#038; hers",
-   "url": "https://jobicy.com/jobs/169185-operations-planner-demand-planning",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "job",
-   "jobType": "Full-Time",
-   "fields": [
-    "tech",
-    "art",
-    "research"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "USA",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-15T13:23:13+00:00",
-   "blurb": "Hims & Hers is the leading health and wellness platform, on a mission to help the world feel great through the power of better health. We are redefining healthcare by putting the customer first and delivering access to care that is…",
-   "fullText": "Hims & Hers is the leading health and wellness platform, on a mission to help the world feel great through the power of better health. We are redefining healthcare by putting the customer first and delivering access to care that is affordable, accessible, and personal, from diagnosis to treatment to delivery. No two people are the same, so we provide access to personalized care designed for results. By normalizing health & wellness challenges and innovating on their solutions, we’re making better health outcomes easier to achieve.\nHims & Hers is a public company, traded on the NYSE under the ticker symbol “HIMS.” To learn more about the brand and offerings, you can visit hims.com/about and hims.com/how-it-works . For information on the company’s outstanding benefits, culture, and its talent-first flexible/remote work approach, see below and visit www.hims.com/careers-professionals .\nAbout the Role:\nWe are seeking a highly motivated, detail-oriented Operations Planner to help support operations planning for our growing business. You will leverage your problem-solving abilities, motivation, and experience to generate sku level forecasts by facility, determine target inventory levels, generate PO proposals that support sales and inventory goals while optimizing cost. We are looking for a self-starter that will drive process improvement by building out and improving processes and tools as the business scales up.\nYou Will:\n•\nWork cross functionally with Category Growth and Finance teams to align on the appropriate demand plan for assigned categories, creating a demand plan based on historical trends, planned marketing spend and projected mix\n•\nDemonstrated knowledge of forecasting methodologies and statistical analysis to determine the most accurate forecast fit\n•\nCreate buying recommendations for generic finished goods based based on key metrics such as reorder points and safety stock minimums\n•\nDrive accountability through the implementation of key metrics such as forecast accuracy and WOC\n•\nProficient in demand planning concepts (Market Trends, Seasonality, Inventory Optimization and risks)\nYou Have:\n•\nBachelor’s Degree in Supply Chain, Merchandising, or other related field\n•\n3+ years experience in at least 1 of the following: Production planning, Supply planning, Material planning, Demand planning\n•\nProficient in inventory management concepts with an understanding of the financial and operational implications of planning decisions\n•\nExcel proficiency including experience with data manipulations – Lookups, PivotTables, External Data Connections\n•\nBasic SQL and/or Python experience is a plus\n•\nStrong written and verbal communication skills; ability to effectively communicate in a clear and concise manner\n•\nAbility to think through complex problems and resolve conflicts that arise from balancing multiple priorities\n•\nDetail-oriented and exceptionally organized\n•\nDemonstrated ability to organize resources and analyze alternatives to make effective decisions\nOur Benefits (there are more but here are some highlights):\n•\nCompetitive salary & equity compensation for full-time roles\n•\nUnlimited PTO, company holidays, and quarterly mental health days\n•\nComprehensive health benefits including medical, dental & vision, and parental leave\n•\nEmployee Stock Purchase Program (ESPP)\n•\n401k benefits with employer matching contribution\n•\nOffsite team retreats\nWe are committed to building a workforce that reflects diverse perspectives and prioritizes ethics, wellness, and a strong sense of belonging. If you're excited about this role, we encourage you to apply—even if you're not sure if your background or experience is a perfect match.\nHims considers all qualified applicants for employment, including applicants with arrest or conviction records, in accordance with the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance, the California Fair Chance Act, and any similar state or local fair chance laws.\nIt is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability.\nHims & Hers is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If you need assistance or an accommodation due to a disability, please contact us at accommodations@forhims.com and describe the needed accommodation. Your privacy is important to us, and any information you share will only be used for the legitimate purpose of considering your request for accommodation. Hims & Hers gives consideration to all qualified applicants without regard to any protected status, including disability. Please do not send resumes to this email address.\nTo learn more about how we collect, use, retain, and disclose Personal Information, please visit our Global Candidate Privacy Statement .",
-   "tags": [
-    "data",
-    "merchandising",
-    "python",
-    "sql",
-    "data analysis",
-    "product",
-    "policy",
-    "privacy",
-    "craft",
-    "social media"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-16T06:39:24.673Z",
-   "repNote": "no posts calling “hims &#038; hers” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-05)",
-   "firstSeen": "2026-12-16T07:10:10.627Z"
-  },
-  {
-   "id": "f-8yegkh",
-   "title": "SOX IT Analyst",
-   "org": "hims &#038; hers",
-   "url": "https://jobicy.com/jobs/169176-sox-it-analyst",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "job",
-   "jobType": "Full-Time",
-   "fields": [
-    "tech",
-    "art",
-    "research"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "USA",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-15T13:21:56+00:00",
-   "blurb": "Hims & Hers is the leading health and wellness platform, on a mission to help the world feel great through the power of better health. We are redefining healthcare by putting the customer first and delivering access to care that is…",
-   "fullText": "Hims & Hers is the leading health and wellness platform, on a mission to help the world feel great through the power of better health. We are redefining healthcare by putting the customer first and delivering access to care that is affordable, accessible, and personal, from diagnosis to treatment to delivery. No two people are the same, so we provide access to personalized care designed for results. By normalizing health & wellness challenges and innovating on their solutions, we’re making better health outcomes easier to achieve.\nHims & Hers is a public company, traded on the NYSE under the ticker symbol “HIMS.” To learn more about the brand and offerings, you can visit hims.com/about and hims.com/how-it-works . For information on the company’s outstanding benefits, culture, and its talent-first flexible/remote work approach, see below and visit www.hims.com/careers-professionals .\nAbout the Role:\nOur SOX team manages all aspects of Sarbanes-Oxley (SOX) Act compliance, including overseeing effectiveness, efficiency, and scalability of the company's processes, systems, and underlying internal control environment, whether through the SOX compliance efforts or by conducting special projects. To support business growth, we have created a new SOX IT Analyst role. This role will be reporting to the Head of SOX and is remote based. As an IT Analyst, you will assist in facilitating the SOX Annual Cycle including supporting the documentation refresh process, assisting in executing annual risk assessments, and preparing IT partners for control walkthroughs. Other responsibilities include performing SOX IT process testing, with the expectation of appropriately communicating testing results to management. This position acts as an advisor to our IT partners to drive continuous process improvement.\nYou Will:\n•\nWork with IT partners to gain an understanding of the process, risks, and key controls and assist in updating applicable process documentation, including updating control descriptions, testing attributes and flowcharts.\n•\nPlan and execute IT process SOX testing and documentation activities with consistent quality, including testing of non-routine SOX controls.\n•\nMaintain SOX status trackers with internal stakeholders, SOX team and external auditors, and assist in resolving the open items in a timely manner.\n•\nAssist with scheduling walkthroughs and calendaring meetings for SOX Annual Cycle.\n•\nParticipate in key SOX special projects (System Implementations, Segregation of Duty Assessments, Fraud Risk Assessments).\n•\nAdvise IT partners in designing new processes and controls.\n•\nMake recommendations regarding the efficiency and effectiveness of processes, controls, and procedures to ensure data integrity and security.\n•\nAssist with deficiency remediation tracking and validate closure of issues.\n•\nAssist with managing SOX compliance software, AuditBoard.\n•\nAssist with providing routine training and support to process owners to ensure a thorough understanding of the SOX program, risk and control requirements; help prepare the process owners for walkthroughs and ensure timely delivery of all requested information for SOX testing.\n•\nFacilitate key SOX special projects (system implementations, significant business and process changes).\n•\nBuild strong working relationships with business partners and external auditors.\n•\nChampion risks and controls considerations across the organization.\nYou Have:\n•\nB.S. in Finance or Accounting or IT/Computer Information Systems, or equivalent.\n•\n2+ years of experience in public accounting and / or industry preferred\n•\nHold or be on track to obtain one or more industry related certifications such as Certified Public Accountant, Certified Information Systems Auditor (CISA), Certified Information Systems Security Professional (CISSP), Certified Information Security Manager (CISM)\n•\nStrong understanding of financial audit and financial & operational internal control methodologies and terminology (e.g. COSO), as well as the Sarbanes Oxley Act of 2002, including documentation and testing\n•\nFundamental understanding of IT security and infrastructure\n•\nProven technical understanding of financial accounting and Generally Accepted Accounting Principles (U.S. GAAP), and understanding of and ability to research and apply guidance to changing control environment\n•\nExperience with scoping and testing IT systems and IT controls preferred\n•\nExperience administering and using a GRC tool (preferred)\n•\nDetail-oriented and exceptionally organized\n•\nExcellent written and verbal communication skills to “engage in the conversation”\n•\nConfidence / willingness to ask questions and raise issues / concerns in a timely manner\n•\nMust be able to multi-task, work efficiently under tight deadlines and proactively track and report progress\n•\nSound professional judgment and business acumen\n•\nSelf-motivated to apply learned experiences and leverage best practices\nOur Benefits (there are more but here are some highlights):\n•\nCompetitive salary & equity compensation for full-time roles\n•\nUnlimited PTO, company holidays, and quarterly mental health days\n•\nComprehensive health benefits including medical, dental & vision, and parental leave\n•\nEmployee Stock Purchase Program (ESPP)\n•\n401k benefits with employer matching contribution\n•\nOffsite team retreats\nWe are committed to building a workforce that reflects diverse perspectives and prioritizes ethics, wellness, and a strong sense of belonging. If you're excited about this role, we encourage you to apply—even if you're not sure if your background or experience is a perfect match.\nHims considers all qualified applicants for employment, including applicants with arrest or conviction records, in accordance with the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance, the California Fair Chance Act, and any similar state or local fair chance laws.\nIt is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability.\nHims & Hers is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If you need assistance or an accommodation due to a disability, please contact us at accommodations@forhims.com and describe the needed accommodation. Your privacy is important to us, and any information you share will only be used for the legitimate purpose of considering your request for accommodation. Hims & Hers gives consideration to all qualified applicants without regard to any protected status, including disability. Please do not send resumes to this email address.\nTo learn more about how we collect, use, retain, and disclose Personal Information, please visit our Global Candidate Privacy Statement .",
-   "tags": [
-    "privacy",
-    "data",
-    "policy",
-    "craft",
-    "brand",
-    "research"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-16T06:39:24.673Z",
-   "repNote": "no posts calling “hims &#038; hers” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-05)",
-   "firstSeen": "2026-12-16T07:10:10.627Z"
+   "checked": "2026-12-16T21:50:03.751Z",
+   "repNote": "no posts calling “Elevenlabs” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-16)",
+   "firstSeen": "2026-12-16T22:20:44.450Z"
   },
   {
    "id": "f-2y6iez",
@@ -695,7 +570,7 @@
    "deadline": null,
    "date": "2026-12-14T22:20:21+00:00",
    "blurb": "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our…",
-   "fullText": "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our last fiscal year with extensive growth potential ahead.\nÂ\nAt the heart of Veeva are our values: Do the Right Thing, Customer Success, Employee Success, and Speed. We're not just any public company â we made history in 2021 by becoming aÂ public benefit corporation Â (PBC), legally bound to balancing the interests of customers, employees, society, and investors.\nÂ\nAs aÂ Work Anywhere Â company, we support your flexibility to work from home or in the office, so you can thrive in your ideal environment.\nÂ\nJoin us inÂ transforming the life sciences industry , committed to making a positive impact on its customers, employees, and communities.\nThe Role\nWe are seeking an experienced and dedicated Manager to lead a high-performing team within our Research Site Support organization in the Americas. In this role, you will play a critical part in shaping the customer support experience for Veeva's innovative SaaS solutions, specifically within the Clinical Research Site space.\nYou will be responsible for fostering a collaborative team environment, driving operational excellence, and ensuring our customers receive world-class support.Â\nThis position requires strong leadership, technical understanding, and a commitment to continuous improvement and team development.\nBuild and lead the Americas team that supports clinical research sites: the hospitals and clinics that run clinical trials. They use Veeva SiteVault to manage their trial documents, and it's expanding into trial management (CTMS) and paperless study data capture (eSource). You'll grow the team, shape how sites experience Veeva's support, setting up the processes behind these new products, and working across teams to help sites get started on them.\nYour team helps the study coordinators and research staff who run their studies on SiteVault, which is free for more than 90% of research sites.\nYou'll enjoy this role if you're a hands-on support leader with solid technical understanding who moves quickly and gets energy from working with people.\nWhat Youâll Do\nLead, mentor, and manage a team of Technical Support professionals (end user support), ensuring they meet performance goals and adhere to best practices.\nGrow the team, hiring and onboarding the people who will support SiteVault CTMS and eSource.\nLead a team while maintaining an active contribution to case resolution.Â\nOversee daily support operations, workload allocation, and team scheduling to ensure adequate coverage and high-quality service delivery.\nUtilize a hands-on approach by dedicating approximately 30% of your time to direct customer support and case resolution.\nManage and resolve complex customer escalations, collaborating with cross-functional teams to achieve optimal outcomes.\nIdentify opportunities for process and tools improvement, implementing solutions that enhance team efficiency and customer satisfaction.\nFoster a collaborative and engaging team culture that promotes knowledge sharing and continuous learning.\nAct as a subject matter expert for assigned products, guiding your team and contributing to complex case resolution when necessary.\nCollaborate with global leadership and other regional teams to ensure consistency and alignment in support processes.\nPartner with Implementation, Sales, Consulting, Product, and Marketing to help sites get started on SiteVault CTMS and eSource, smoothing handoffs so new customers feel confident from their first interaction.\nRequirements\nMinimum of 4 years of experience in an Application Support or 1st line support role.\nMinimum of 1 years of proven people management experience, specifically with teams supporting cross-functional or multi-product environments.\n3+ years of experience with enterprise ticketing systems (e.g., Zendesk, ServiceNow, Jira Service Management).\nDemonstrated expertise in effectively handling and resolving high-priority customer escalations.\nFluent in English (both written and verbal communication).\nAn excellent communicator with a creative and solution-oriented mindset.\nNice to Have\nKnowledge of Zendesk, Jira, and Confluence\nLife Sciences experienceÂ\nClinical Trial Management System (CTMS) experience\nBusiness operations experience\nInterviewing with Veeva\nWe value your time and believe in a transparent hiring process. Here is the process you can expect.\nFollow the application process and submit your resume.\nWithin 3 days, you will receive a link to a personality assessment administered by a third party , unless you have already completed it with Veeva previously.\nOnce you complete the assessment, our team will review your full application package and follow up via email with our decision.\nIf moving to the interview stage, the process is as follows:\n• A conversation with the hiring manager\n• A practical case exercise\n• A final conversation with our group's Senior Leader.\nOnce all interviews are complete, the manager will be in touch with a final decision.\nPerks & Benefits\nMedical, dental, vision, and basic life insurance\nFlexible PTO and company paid holidays\nRetirement programs\n1% charitable giving program\nCompensation\nBase pay:Â $ 75,000 - $100,000\nThe salary range listed here has been provided to comply with local regulations and represents a potential base salary range for this role. Please note that actual salaries may vary within the range above or below, depending on experience and location. We look at compensation for each individual and base our offer on your unique qualifications, experience, and expected contributions. This position may also be eligible for other types of compensation in addition to base salary, such as variable bonus and/or stock bonus.\n#LI-Remote\n#LI-Associate\nVeevaâs headquarters is located in the San Francisco Bay Area with offices in more than 15 countries around the world.\nÂ\nVeeva is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, sex, sexual orientation, gender identity or expression, religion, national origin or ancestry, age, disability, marital status, pregnancy, protected veteran status, protected genetic information, political affiliation, or any other characteristics protected by local laws, regulations, or ordinances. If you need assistance or accommodation due to a disability or special need when applying for a role or in our recruitment process, please contact us atÂ talent_accommodations@veeva.com .\nPlease mention the word **VIBRANT** and tag RNTIuMTU1LjQ4LjE3 when applying to show you read the job post completely (#RNTIuMTU1LjQ4LjE3). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "fullText": "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our last fiscal year with extensive growth potential ahead.\nÂ\nAt the heart of Veeva are our values: Do the Right Thing, Customer Success, Employee Success, and Speed. We're not just any public company â we made history in 2021 by becoming aÂ public benefit corporation Â (PBC), legally bound to balancing the interests of customers, employees, society, and investors.\nÂ\nAs aÂ Work Anywhere Â company, we support your flexibility to work from home or in the office, so you can thrive in your ideal environment.\nÂ\nJoin us inÂ transforming the life sciences industry , committed to making a positive impact on its customers, employees, and communities.\nThe Role\nWe are seeking an experienced and dedicated Manager to lead a high-performing team within our Research Site Support organization in the Americas. In this role, you will play a critical part in shaping the customer support experience for Veeva's innovative SaaS solutions, specifically within the Clinical Research Site space.\nYou will be responsible for fostering a collaborative team environment, driving operational excellence, and ensuring our customers receive world-class support.Â\nThis position requires strong leadership, technical understanding, and a commitment to continuous improvement and team development.\nBuild and lead the Americas team that supports clinical research sites: the hospitals and clinics that run clinical trials. They use Veeva SiteVault to manage their trial documents, and it's expanding into trial management (CTMS) and paperless study data capture (eSource). You'll grow the team, shape how sites experience Veeva's support, setting up the processes behind these new products, and working across teams to help sites get started on them.\nYour team helps the study coordinators and research staff who run their studies on SiteVault, which is free for more than 90% of research sites.\nYou'll enjoy this role if you're a hands-on support leader with solid technical understanding who moves quickly and gets energy from working with people.\nWhat Youâll Do\nLead, mentor, and manage a team of Technical Support professionals (end user support), ensuring they meet performance goals and adhere to best practices.\nGrow the team, hiring and onboarding the people who will support SiteVault CTMS and eSource.\nLead a team while maintaining an active contribution to case resolution.Â\nOversee daily support operations, workload allocation, and team scheduling to ensure adequate coverage and high-quality service delivery.\nUtilize a hands-on approach by dedicating approximately 30% of your time to direct customer support and case resolution.\nManage and resolve complex customer escalations, collaborating with cross-functional teams to achieve optimal outcomes.\nIdentify opportunities for process and tools improvement, implementing solutions that enhance team efficiency and customer satisfaction.\nFoster a collaborative and engaging team culture that promotes knowledge sharing and continuous learning.\nAct as a subject matter expert for assigned products, guiding your team and contributing to complex case resolution when necessary.\nCollaborate with global leadership and other regional teams to ensure consistency and alignment in support processes.\nPartner with Implementation, Sales, Consulting, Product, and Marketing to help sites get started on SiteVault CTMS and eSource, smoothing handoffs so new customers feel confident from their first interaction.\nRequirements\nMinimum of 4 years of experience in an Application Support or 1st line support role.\nMinimum of 1 years of proven people management experience, specifically with teams supporting cross-functional or multi-product environments.\n3+ years of experience with enterprise ticketing systems (e.g., Zendesk, ServiceNow, Jira Service Management).\nDemonstrated expertise in effectively handling and resolving high-priority customer escalations.\nFluent in English (both written and verbal communication).\nAn excellent communicator with a creative and solution-oriented mindset.\nNice to Have\nKnowledge of Zendesk, Jira, and Confluence\nLife Sciences experienceÂ\nClinical Trial Management System (CTMS) experience\nBusiness operations experience\nInterviewing with Veeva\nWe value your time and believe in a transparent hiring process. Here is the process you can expect.\nFollow the application process and submit your resume.\nWithin 3 days, you will receive a link to a personality assessment administered by a third party , unless you have already completed it with Veeva previously.\nOnce you complete the assessment, our team will review your full application package and follow up via email with our decision.\nIf moving to the interview stage, the process is as follows:\n• A conversation with the hiring manager\n• A practical case exercise\n• A final conversation with our group's Senior Leader.\nOnce all interviews are complete, the manager will be in touch with a final decision.\nPerks & Benefits\nMedical, dental, vision, and basic life insurance\nFlexible PTO and company paid holidays\nRetirement programs\n1% charitable giving program\nCompensation\nBase pay:Â $ 75,000 - $100,000\nThe salary range listed here has been provided to comply with local regulations and represents a potential base salary range for this role. Please note that actual salaries may vary within the range above or below, depending on experience and location. We look at compensation for each individual and base our offer on your unique qualifications, experience, and expected contributions. This position may also be eligible for other types of compensation in addition to base salary, such as variable bonus and/or stock bonus.\n#LI-Remote\n#LI-Associate\nVeevaâs headquarters is located in the San Francisco Bay Area with offices in more than 15 countries around the world.\nÂ\nVeeva is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, sex, sexual orientation, gender identity or expression, religion, national origin or ancestry, age, disability, marital status, pregnancy, protected veteran status, protected genetic information, political affiliation, or any other characteristics protected by local laws, regulations, or ordinances. If you need assistance or accommodation due to a disability or special need when applying for a role or in our recruitment process, please contact us atÂ talent_accommodations@veeva.com .\nPlease mention the word **VIBRANT** and tag RMTMwLjEzMS4yMDQuOTU= when applying to show you read the job post completely (#RMTMwLjEzMS4yMDQuOTU=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "tags": [
     "research",
     "data",
@@ -707,8 +582,8 @@
     "history"
    ],
    "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-16T06:39:24.673Z",
+   "verifyNote": "posted 2 day(s) ago and still listed as active",
+   "checked": "2026-12-16T21:50:03.751Z",
    "repNote": "no posts calling “Veeva Systems” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-14)",
    "firstSeen": "2026-12-16T07:10:10.627Z"
   },
@@ -738,49 +613,9 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-16T06:39:41.745Z",
+   "checked": "2026-12-16T21:50:17.163Z",
    "repNote": "no posts calling “Weekday AI” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
    "firstSeen": "2026-12-15T11:24:02.514Z"
-  },
-  {
-   "id": "f-10iccxf",
-   "title": "SEO Content Manager (Contract)",
-   "org": "Healthy Gamer",
-   "url": "https://remoteOK.com/remote-jobs/remote-seo-content-manager-contract-healthy-gamer-1138818",
-   "source": "Remote OK",
-   "sourceUrl": "https://remoteok.com",
-   "kind": "job",
-   "jobType": "",
-   "fields": [
-    "tech",
-    "art",
-    "research"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "US Only",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-09T17:20:17+00:00",
-   "blurb": "About Healthy Gamer If you grew up on the Internet like us, you know mental health is more important than ever. But many people face obstacles when seeking traditional mental health care, like finding the right support or having the right…",
-   "fullText": "About Healthy Gamer\nIf you grew up on the Internet like us, you know mental health is more important than ever. But many people face obstacles when seeking traditional mental health care, like finding the right support or having the right insurance.\nAt Healthy Gamer, we think modern mental health care should be inclusive and affordable. Our coaching service has helped over 13,000 people across 77 countries since it launched in November 2019. Our movement is gaining traction, putting us in the top 0.1% of Twitch streamers and the top 1% of YouTube channels. And weâre working on even more resources to help people find a way forward when they need it.\nWeâve made an impact in the gaming community, but thatâs not where our mission ends. We want to change how people think about and deal with mental health, and weâre looking for passionate people to help us get there. We are building teams of the best and the brightest in mental wellness, and we are having fun doing it.\nWhat You'll Do\nDr. K has spent years making videos that explain mental health in plain, honest language. Most of that work lives on YouTube, where search engines and AI assistants canât find it as easily as they should. We want to change that.\nAs our AI Content Manager, youâll run the engine that turns those video transcripts into articles people can find. That means articles that rank on Google (SEO), answer questions directly in search results (AEO), and get cited by AI assistants like ChatGPT and Perplexity (GEO). Youâll build and refine the AI workflows, edit every draft until it sounds like a person wrote it, and publish about 15 articles a month to our site. The goal is steady growth in search and AI-driven traffic, without giving up clinical accuracy or the voice our audience trusts.\nResponsibilities:\n• Run the content engine week to week, turning YouTube transcripts into blog articles, plus supporting email drafts, LinkedIn drafts, and short-clip suggestions.\n• Build, test, and improve the AI workflows behind the engine (prompts, checklists, and review steps), and document them so others on the team can run them.\n• Plan each article before drafting: choose the primary keyword, map it to a content cluster, and write short framing notes for the audience.\n• Edit every draft for voice, flow, and accuracy. Cut anything that reads like a template or sounds like a machine wrote it.\n• Optimize each article for SEO, AEO, and GEO: keywords in the right places, clear answers to the questions people ask, well-structured headings, meta titles and descriptions, alt text, and internal links.\n• Check clinical language against our accuracy checklist, use person-first and non-stigmatizing language, and send articles to clinical review when needed.\n• Make sure every research claim links to a source from the video or our approved citation list.\n• Publish to our Framer CMS: upload articles and metadata, choose featured images and graphics, tag content, and schedule about 15 articles a month.\n• Refresh existing blog posts so older content keeps earning traffic.\n• Track keyword rankings, organic traffic, and AI-driven traffic in Semrush and Amplitude, and report weekly and monthly on whatâs working.\n• Work with our marketing, design, development, and performance teams, plus our technical SEO agency, to keep the site easy for search engines and AI tools to read.\nWho You Are:\n• A strong editor who can take an AI draft and make it sound like a person with something to say.\n• A systems thinker who likes building repeatable workflows and improving them over time.\n• Curious about AI tools and clear-eyed about where they fall short.\n• Careful with facts, especially when the topic is mental health.\n• Organized and self-directed. You can keep a steady publishing schedule without daily check-ins.\nThis role is not responsible for:\n• Designing or building website templates and site architecture. Our design and development team owns those.\n• Technical SEO audits and site fixes. Our technical SEO agency handles those.\n• Final clinical sign-off. Articles that need it go to clinical review.\n• Final approval or posting of LinkedIn content. You write the drafts, and the team approves and posts them.\n• Making videos or cutting short clips. You suggest timestamps, and the content team decides what to cut.\n• Paid advertising or performance campaigns.\nQualifications\nMust have:\n• 5+ years writing or editing content for SEO, with published articles that rank.\n• Hands-on experience building content workflows with AI tools such as Claude, ChatGPT, or similar, including writing and testing prompts.\n• A working knowledge of AEO and GEO: how answer engines and AI assistants decide which content to show and cite.\n• Experience writing about mental health, healthcare, or another field where accuracy matters.\n• Experience publishing in a CMS such as Framer, Webflow, or WordPress.\n• Comfort with SEO and analytics tools such as Semrush, Ahrefs, or Google Search Console.\nNice to have:\n• Experience with Framer specifically.\n• Experience turning video or podcast content into written articles.\n• You know gaming and internet culture, or you already watch Dr. K.\nWhy you'll love this work\n• Remote from day one. Work from anywhere in the US, with a team that knows how to collaborate online.\n• Real impact. Your articles help people find mental health support, often for the first time.\n• A team that listens. Your recommendations shape how the content engine grows.\n• Room to grow. You'll help shape a new content program as it expands into new topics and formats.\nPlease mention the word **FLEXIBLE** and tag RNTIuMTU1LjQ4LjE3 when applying to show you read the job post completely (#RNTIuMTU1LjQ4LjE3). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
-   "tags": [
-    "writing",
-    "ai",
-    "video",
-    "web development",
-    "data",
-    "design",
-    "craft",
-    "mentoring",
-    "social media",
-    "research"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 7 day(s) ago and still listed as active",
-   "checked": "2026-12-16T06:39:24.673Z",
-   "repNote": "no posts calling “Healthy Gamer” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-11)",
-   "firstSeen": "2026-12-11T07:11:58.059Z"
   },
   {
    "id": "f-pv2vm0",
@@ -809,7 +644,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-16T06:39:39.875Z",
+   "checked": "2026-12-16T21:50:12.580Z",
    "repNote": "no posts calling “Weekday AI” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
    "firstSeen": "2026-12-09T00:40:57.141Z"
   },
@@ -838,7 +673,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-16T06:39:39.568Z",
+   "checked": "2026-12-16T21:50:12.258Z",
    "repNote": "no posts calling “Affirm” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-16)",
    "firstSeen": "2026-12-05T21:28:24.534Z"
   },
@@ -867,7 +702,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-16T06:39:39.251Z",
+   "checked": "2026-12-16T21:50:11.468Z",
    "repNote": "no posts calling “Grasshopper Bank” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-04)",
    "firstSeen": "2026-12-04T22:02:05.481Z"
   },
@@ -898,7 +733,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-16T06:39:38.480Z",
+   "checked": "2026-12-16T21:50:10.734Z",
    "repNote": "no posts calling “neurohire.ai” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-12-04T22:02:05.481Z"
   },
@@ -929,7 +764,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-16T06:39:28.679Z",
+   "checked": "2026-12-16T21:50:07.194Z",
    "repNote": "no posts calling “Weekday AI” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
    "firstSeen": "2026-12-01T04:28:13.504Z"
   },
@@ -963,7 +798,7 @@
    ],
    "rep": "job",
    "verifyNote": "posted 22 day(s) ago and still listed as active",
-   "checked": "2026-12-16T06:39:24.673Z",
+   "checked": "2026-12-16T21:50:03.751Z",
    "repNote": "no posts calling “Steward Web Development” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
    "firstSeen": "2026-12-01T04:28:13.504Z"
   },
@@ -1000,8 +835,8 @@
     "research"
    ],
    "rep": "job",
-   "verifyNote": "posted 0 day(s) ago and still listed as active",
-   "checked": "2026-12-16T06:39:24.673Z",
+   "verifyNote": "posted 1 day(s) ago and still listed as active",
+   "checked": "2026-12-16T21:50:03.751Z",
    "repNote": "no posts calling “Elevenlabs” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-16)",
    "firstSeen": "2026-11-28T21:32:07.353Z"
   },
@@ -1031,7 +866,7 @@
     "curatorial"
    ],
    "rep": "call",
-   "checked": "2026-12-16T06:39:24.673Z",
+   "checked": "2026-12-16T21:50:03.751Z",
    "repNote": "no posts calling “lincolncenter” a scam on Reddit (r/Scams, r/artbusiness) or Hacker News (checked 2026-11-26)",
    "firstSeen": "2026-11-26T22:57:08.717Z",
    "verifyNote": "application page is live; open until 2027-01-24"
@@ -1059,7 +894,7 @@
    "tags": [],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-16T06:39:25.891Z",
+   "checked": "2026-12-16T21:50:04.603Z",
    "repNote": "no posts calling “Utilidata” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-25)",
    "firstSeen": "2026-11-25T23:08:18.621Z"
   },
@@ -1088,7 +923,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-16T06:39:28.281Z",
+   "checked": "2026-12-16T21:50:07.029Z",
    "repNote": "no posts calling “USAble Life” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-11-24T23:36:02.641Z"
   },
@@ -1118,7 +953,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-16T06:39:27.464Z",
+   "checked": "2026-12-16T21:50:06.264Z",
    "repNote": "no posts calling “Milliman” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-11-24T01:31:04.009Z"
   },
@@ -1148,7 +983,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-16T06:39:26.777Z",
+   "checked": "2026-12-16T21:50:05.359Z",
    "repNote": "no posts calling “neurohire.ai” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-11-24T01:31:04.009Z"
   },
@@ -1175,7 +1010,7 @@
    "tags": [],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-16T06:39:26.640Z",
+   "checked": "2026-12-16T21:50:05.256Z",
    "repNote": "no posts calling “neurohire.ai” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-11-24T01:31:04.009Z"
   },
@@ -1208,7 +1043,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-16T06:39:25.041Z",
+   "checked": "2026-12-16T21:50:03.971Z",
    "repNote": "no posts calling “Welo Global” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-21)",
    "firstSeen": "2026-11-21T20:40:28.498Z"
   },
@@ -1245,48 +1080,10 @@
     "qualitative"
    ],
    "rep": "job",
-   "verifyNote": "posted 0 day(s) ago and still listed as active",
-   "checked": "2026-12-16T06:39:24.673Z",
+   "verifyNote": "posted 1 day(s) ago and still listed as active",
+   "checked": "2026-12-16T21:50:03.751Z",
    "repNote": "no posts calling “Carrot” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-16)",
    "firstSeen": "2026-11-16T23:27:04.692Z"
-  },
-  {
-   "id": "f-1q6muuy",
-   "title": "Social Media Manager",
-   "org": "Reedsy",
-   "url": "https://jobicy.com/jobs/162308-social-media-manager-3",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "job",
-   "jobType": "Full-Time",
-   "fields": [
-    "tech",
-    "art",
-    "research"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Canada,  UK,  USA",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-16T02:57:10+00:00",
-   "blurb": "About Reedsy We’re here to give authors the tools and resources they need to create beautiful books. Our marketplace gathers the industry's best publishing professionals — the likes of Neil Gaiman's editor, Nora Roberts' book marketer, and…",
-   "fullText": "About Reedsy\nWe’re here to give authors the tools and resources they need to create beautiful books. Our marketplace gathers the industry's best publishing professionals — the likes of Neil Gaiman's editor, Nora Roberts' book marketer, and GRRM’s cover designer.\nWe’ve grown to a community of 5,000,000 authors and transformed the way people write and publish their books. Want to hop on board and help us get to our next destination? Cool, keep reading!\nJob Description\nWe’re looking for a social media expert to turn our ideas, expertise, products, and community into sharp, useful content that writers actually want to engage with. That means finding the right balance between education, inspiration, and entertainment. You will:\n•\nOwn and grow Reedsy’s presence across our key social channels.\n•\nTurn Reedsy’s expertise, products, and community into clear, engaging content for writers and publishing professionals.\n•\nDevelop recurring formats, campaigns, and creative concepts that feel recognizably Reedsy, working alongside our writers and design team to further define and evolve the brand.\n•\nDesign a creator and influencer program to bring Reedsy to new audiences\n•\nTrack performance, identify what resonates, and use those insights to continuously refine our content and social strategy.\nRequirements\n•\nBoth a very analytical and highly creative individual, able to use performance data to inform great content.\n•\nProven experience growing a brand to a large audience, ideally in a fast-growing startup environment.\n•\nA track record of social campaigns that created measurable impact — and examples to prove it.\n•\nExcellent editorial instincts and a strong command of written English.\n•\nA deep understanding of what makes social content useful, engaging, and shareable.\n•\nThe ability to explain complex ideas simply without dumbing them down.\n•\nA genuine interest in writing, publishing, books, or the creator economy.\nBonus Points\n•\nExperience creating short-form video content.\n•\nFamiliarity with the publishing industry or the challenges independent authors face.\n•\nFluent in multiple languages.\n•\nA good dose of ambition, a willingness to learn, and a great sense of humor.\nBenefits\n•\nWork from home;\n•\nPaid paternal and maternal leave;\n•\nAnnual team retreat\nSalary range:\n€40K – €55K",
-   "tags": [
-    "writing",
-    "social media",
-    "data",
-    "startup",
-    "video",
-    "design",
-    "teaching",
-    "brand"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 0 day(s) ago and still listed as active",
-   "checked": "2026-12-16T06:39:24.673Z",
-   "repNote": "no posts calling “Reedsy” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-12)",
-   "firstSeen": "2026-11-15T19:56:14.709Z"
   }
  ],
  "seen": {
@@ -1557,6 +1354,8 @@
   "f-k39olj": "2026-12-16T07:10:10.627Z",
   "f-1sv323z": "2026-12-16T07:10:10.627Z",
   "f-8yegkh": "2026-12-16T07:10:10.627Z",
-  "f-2y6iez": "2026-12-16T07:10:10.627Z"
+  "f-2y6iez": "2026-12-16T07:10:10.627Z",
+  "f-1jn4ma5": "2026-12-16T22:20:44.450Z",
+  "f-16ovvti": "2026-12-16T22:20:44.450Z"
  }
 }
