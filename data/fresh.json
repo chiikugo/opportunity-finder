@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:01:35.060Z",
+ "updated": "2026-12-18T18:43:25.628Z",
  "sources": [
   {
    "name": "NYU ITP / IMA opportunities",
@@ -22,8 +22,9 @@
   {
    "name": "Opportunity Desk",
    "url": "https://opportunitydesk.org/",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "count": 0,
+   "error": "The operation was aborted due to timeout"
   },
   {
    "name": "Surface Design Association",
@@ -47,7 +48,7 @@
    "name": "Remotive",
    "url": "https://remotive.com",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "name": "Jobicy",
@@ -59,13 +60,13 @@
    "name": "Remote OK",
    "url": "https://remoteok.com",
    "ok": true,
-   "count": 68
+   "count": 62
   },
   {
    "name": "SimplifyJobs new-grad list",
    "url": "https://github.com/SimplifyJobs/New-Grad-Positions",
    "ok": true,
-   "count": 91
+   "count": 94
   }
  ],
  "programs": {
@@ -89,17 +90,17 @@
      "location": "London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA"
     }
    ],
-   "checked": "2026-12-17T18:29:37.882Z"
+   "checked": "2026-12-18T18:11:18.756Z"
   },
   "outreachy": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-17T18:29:38.247Z"
+   "checked": "2026-12-18T18:11:19.108Z"
   },
   "gsoc": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-17T18:29:38.351Z"
+   "checked": "2026-12-18T18:11:19.215Z"
   },
   "mlh-fellowship": {
    "open": true,
@@ -111,7 +112,7 @@
      "url": "https://fellowship.mlh.com/"
     }
    ],
-   "checked": "2026-12-17T18:29:38.868Z"
+   "checked": "2026-12-18T18:11:19.712Z"
   },
   "codepath-instructor": {
    "open": true,
@@ -123,57 +124,57 @@
      "location": "Remote, United States"
     }
    ],
-   "checked": "2026-12-17T18:29:38.936Z"
+   "checked": "2026-12-18T18:11:19.745Z"
   },
   "venture-for-america": {
    "open": false,
    "reason": "page didn't load for our check (fetch failed)",
-   "checked": "2026-12-17T18:29:41.059Z"
+   "checked": "2026-12-18T18:11:21.855Z"
   },
   "techcongress": {
    "open": false,
    "reason": "page says it's closed",
-   "checked": "2026-12-17T18:29:41.286Z"
+   "checked": "2026-12-18T18:11:22.064Z"
   },
   "loc-junior-fellows": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-12-17T18:29:41.370Z"
+   "checked": "2026-12-18T18:11:22.105Z"
   },
   "smithsonian-internships": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-12-17T18:29:41.370Z"
+   "checked": "2026-12-18T18:11:22.105Z"
   },
   "fulbright": {
    "open": false,
    "reason": "page says it's closed",
-   "checked": "2026-12-17T18:29:41.751Z"
+   "checked": "2026-12-18T18:11:22.231Z"
   },
   "craft-research-fund": {
    "open": false,
-   "reason": "page says it's closed",
-   "checked": "2026-12-17T18:29:41.885Z"
+   "reason": "page doesn't say it's open",
+   "checked": "2026-12-18T18:11:22.378Z"
   },
   "warhol-arts-writers": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-17T18:29:42.586Z"
+   "checked": "2026-12-18T18:11:22.958Z"
   },
   "pasold": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-12-17T18:29:42.586Z"
+   "checked": "2026-12-18T18:11:22.958Z"
   },
   "met-costume-institute": {
    "open": false,
    "reason": "page didn't load for our check (429)",
-   "checked": "2026-12-17T18:29:42.759Z"
+   "checked": "2026-12-18T18:11:23.030Z"
   },
   "arttable-fellowship": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-12-17T18:29:42.860Z"
+   "checked": "2026-12-18T18:11:23.181Z"
   },
   "processing-fellowship": {
    "open": true,
@@ -185,37 +186,37 @@
      "url": "https://processingfoundation.org/programs/open-calls/"
     }
    ],
-   "checked": "2026-12-17T18:29:43.151Z"
+   "checked": "2026-12-18T18:11:23.467Z"
   },
   "eyebeam-agency": {
    "open": false,
    "reason": "deadline has passed",
-   "checked": "2026-12-17T18:29:43.481Z"
+   "checked": "2026-12-18T18:11:23.515Z"
   },
   "solitude-web-residencies": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-12-17T18:29:43.481Z"
+   "checked": "2026-12-18T18:11:23.515Z"
   },
   "lacma-art-tech": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-17T18:29:43.677Z"
+   "checked": "2026-12-18T18:11:23.612Z"
   },
   "rhizome-microgrants": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-12-17T18:29:43.768Z"
+   "checked": "2026-12-18T18:11:23.849Z"
   },
   "creative-capital": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-17T18:29:43.880Z"
+   "checked": "2026-12-18T18:11:23.921Z"
   },
   "fashion-trust-us": {
    "open": false,
    "reason": "deadline has passed",
-   "checked": "2026-12-17T18:29:44.072Z"
+   "checked": "2026-12-18T18:11:24.027Z"
   },
   "outschool": {
    "open": true,
@@ -226,7 +227,7 @@
      "url": "https://teach.outschool.com/"
     }
    ],
-   "checked": "2026-12-17T18:29:44.433Z"
+   "checked": "2026-12-18T18:11:24.282Z"
   },
   "smithsonian-transcription": {
    "open": true,
@@ -237,7 +238,7 @@
      "url": "https://transcription.si.edu/"
     }
    ],
-   "checked": "2026-12-17T18:29:44.561Z"
+   "checked": "2026-12-18T18:11:24.360Z"
   },
   "loc-by-the-people": {
    "open": true,
@@ -248,7 +249,7 @@
      "url": "https://crowd.loc.gov/"
     }
    ],
-   "checked": "2026-12-17T18:29:44.637Z"
+   "checked": "2026-12-18T18:11:24.408Z"
   },
   "zooniverse": {
    "open": true,
@@ -259,12 +260,12 @@
      "url": "https://www.zooniverse.org/projects?discipline=arts"
     }
    ],
-   "checked": "2026-12-17T18:29:45.009Z"
+   "checked": "2026-12-18T18:11:24.568Z"
   }
  },
  "removed": {
   "counts": {
-   "no link to an actual application": 15,
+   "no link to an actual application": 13,
    "news round-up, not a listing": 14,
    "scam red flags": 2,
    "charges an application / entry fee": 1,
@@ -273,8 +274,8 @@
    "application page is dead": 3,
    "page blocks automated checks and has no future deadline we can confirm": 2,
    "deadline passed": 13,
-   "scam cross-check not finished yet": 56,
-   "called a scam on Reddit / Hacker News": 1
+   "scam cross-check not finished yet": 58,
+   "called a scam on Reddit / Hacker News": 2
   },
   "flagged": [
    {
@@ -288,78 +289,108 @@
     "why": "charges an application / entry fee"
    },
    {
-    "title": "Korean to Spanish (Mexico) Lyrics Evaluator/Annotator",
-    "org": "Welo Global",
-    "why": "scam red flags: interview or contact over a chat app"
+    "title": "Data Science Extern",
+    "org": "BetterHelp",
+    "why": "scam red flags: asks you to buy things"
    },
    {
-    "title": "Creator and Community Manager",
-    "org": "Grove Collaborative",
+    "title": "Product Designer, Scheduling",
+    "org": "TeamSnap",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Freelance Architectural Designer",
-    "org": "HUSH",
+    "title": "Engineering Manager, SupportX",
+    "org": "SeatGeek",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Product Marketing Manager - Banking & Payments",
-    "org": "Mercury",
+    "title": "Engineering Manager, Core Engineering",
+    "org": "SeatGeek",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Engineering Manager - Payroll",
-    "org": "Mercury",
+    "title": "Software Engineer (Contract)",
+    "org": "Civis Analytics",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Data Science Manager - GTM",
-    "org": "Mercury",
+    "title": "Full Stack Data Analyst - GTM (USA Only, 100% Remote)",
+    "org": "Close",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "GTM AI & Technology Adoption Manager",
-    "org": "Quantum Metric",
+    "title": "Forward Deployed Product Designer",
+    "org": "Banyan Software",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Automation Engineer",
-    "org": "RFA",
+    "title": "Client Service Operations Manager, Creditors Rights",
+    "org": "Proof",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Enterprise Sales Engineer - Bay Area",
-    "org": "Chainguard",
+    "title": "Design Manager (EV Infrastructure)",
+    "org": "Voltera Power",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "NetSuite Developer",
-    "org": "Cologix, Inc.",
+    "title": "Forward Deployed Engineer (US)",
+    "org": "ArmorCode Inc.",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Product Manager, Casino",
-    "org": "Rush Street Interactive",
+    "title": "Business Operations Associate",
+    "org": "Manifest Cyber",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Supply Chain Coordinator Coach",
-    "org": "CourseCareers",
+    "title": "Renewal Operations Manager",
+    "org": "Skillsoft",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Security Research Internship",
-    "org": "CertiK",
+    "title": "Platform Engineer - Compute",
+    "org": "Supabase",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Monetization Growth Product Manager",
-    "org": "ClassDojo",
+    "title": "Engineering Manager, Ranking Platform",
+    "org": "Reddit",
+    "why": "called a scam on Reddit / Hacker News (5 posts)"
+   },
+   {
+    "title": "Strategic Finance Analyst - 15 Month Contract",
+    "org": "1Password",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "0→1 Product Leader",
-    "org": "ClassDojo",
+    "title": "Data Scientist II, Marketing",
+    "org": "Thumbtack",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "GTM Systems Administrator",
+    "org": "dscout",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "AI Technical Mentor - Independent Contractor (US Canada, Europe, MENA, APAC)",
+    "org": "Udacity",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Compiler Engineer - Algorithmic Workloads Compilation",
+    "org": "Mythic",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Applications Support Analyst",
+    "org": "Thomson Reuters",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Relentlessly Curious Payments Operations Specialist",
+    "org": "YNAB",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
@@ -380,11 +411,6 @@
    {
     "title": "Content Marketing Manager",
     "org": "Salesloft",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Splunk SOAR Engineer II",
-    "org": "UV Cyber",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
@@ -413,23 +439,8 @@
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Advertising Content Intern",
-    "org": "Benzinga",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
     "title": "Remote Office Assistant",
     "org": "Coalition Technologies ",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Client Success Engineer",
-    "org": "Lucidworks",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Shipping Receiving and Inventory Clerks",
-    "org": "Turing Enterprise Inc.",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
@@ -463,23 +474,85 @@
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Full-Stack Developer",
-    "org": "Fluence International, Inc.",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Content Reviewer - United States",
-    "org": "TELUS Digital",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Software Engineer – Early Career",
-    "org": "Gauntlet Networks",
+    "title": "AI Tutor – Maltese",
+    "org": "SpaceX",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    }
   ]
  },
  "items": [
+  {
+   "id": "f-1lidbwz",
+   "title": "German to English Linguists for Patent",
+   "org": "Welo Global",
+   "url": "https://jobicy.com/jobs/169826-german-to-english-linguists-for-patent",
+   "source": "Jobicy",
+   "sourceUrl": "https://jobicy.com",
+   "kind": "contract",
+   "jobType": "Contract",
+   "fields": [
+    "tech",
+    "research"
+   ],
+   "pay": "paid",
+   "where": "remote",
+   "whereNote": "Canada,  France,  Germany,  Netherlands,  UK,  USA",
+   "payNote": "",
+   "deadline": null,
+   "date": "2026-12-18T12:45:06+00:00",
+   "blurb": "As a trusted global transformation partner, Welocalize accelerates the global business journey by enabling brands and companies to reach, engage, and grow international audiences. Welocalize delivers multilingual content transformation…",
+   "fullText": "As a trusted global transformation partner, Welocalize accelerates the global business journey by enabling brands and companies to reach, engage, and grow international audiences. Welocalize delivers multilingual content transformation services in translation, localization, and adaptation for over 250 languages with a growing network of over 400,000 in-country linguistic resources. Driving innovation in language services, Welocalize delivers high-quality training data transformation solutions for NLP-enabled machine learning by blending technology and human intelligence to collect, annotate, and evaluate all content types. Our team works across locations in North America, Europe, and Asia serving our global clients in the markets that matter to them. www.welocalize.com\nTo perform this job successfully, an individual must be able to perform each essential duty satisfactorily. The requirements listed below are representative of the knowledge, skill, and/or ability required. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions.\nMain Purpose of the Role\nWe are looking for translators with experience in translating patents from German into English (native-level fluency of English) with immediate availability for a patent translation project.\nThe ideal candidate will have strong experience in translating and proofreading patents, specifically in the field of Electricity, Mechanics and Computer Science.\nProject Details\nLocation: Remote\nStart date: ASAP\nEmployment Type: Freelance\nTask type: Translation, Copy Edit\nContent types: Electricity, Computer Science, Mechanics\nCAT Tool: XTM\nRequirements\n• Translate patent-related content from German into English, with original meaning conveyed in a manner that is readable and understandable to target audience. The Style adequacy is a key aspect for our client;\n• Minimum two years' experience translating and reviewing content in the patent fields;\n• Effective, proficient communicator in English;\n• Native fluency in target language;\n• Degree in linguistics, translation or equivalent experience;\nCompensation\nAdditional Information\nIf you are interested and meet the requirements, please apply!",
+   "tags": [
+    "software engineering",
+    "data",
+    "machine learning",
+    "llm",
+    "writing"
+   ],
+   "rep": "job",
+   "verifyNote": "posted 0 day(s) ago and still listed as active",
+   "checked": "2026-12-18T18:12:29.907Z",
+   "repNote": "no posts calling “Welo Global” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-21)",
+   "firstSeen": "2026-12-18T18:43:25.628Z"
+  },
+  {
+   "id": "f-1cgfm29",
+   "title": "Splunk SOAR Engineer II",
+   "org": "UV Cyber",
+   "url": "https://remoteOK.com/remote-jobs/remote-splunk-soar-engineer-ii-uv-cyber-1138965",
+   "source": "Remote OK",
+   "sourceUrl": "https://remoteok.com",
+   "kind": "job",
+   "jobType": "",
+   "fields": [
+    "tech",
+    "art",
+    "research"
+   ],
+   "pay": "paid",
+   "where": "remote",
+   "whereNote": "US Only",
+   "payNote": "$110,000–$120,000 / yr",
+   "deadline": null,
+   "date": "2026-12-15T00:20:23+00:00",
+   "blurb": "Make a difference here. UltraViolet Cyber is a leading platform-enabled unified security operations company providing a comprehensive suite of security operations solutions. Founded and operated by security practitioners with decades of…",
+   "fullText": "Make a difference here.\nUltraViolet Cyber is a leading platform-enabled unified security operations company providing a comprehensive suite of security operations solutions. Founded and operated by security practitioners with decades of experience, the UltraViolet Cyber security-as-code platform combines technology innovation and human expertise to make advanced real-time cybersecurity accessible for all organizations by eliminating risks of separate red and blue teams.\nBy creating continuously optimized identification, detection, and resilience from todayâs dynamic threat landscape, UltraViolet Cyber provides both managed and custom-tailored unified security operations solutions to the Fortune 500, Federal Government, and Commercial clients. UltraViolet Cyber is headquartered in McLean, Virginia, with global offices across the U.S. and in India.Â\nWe are seeking an experienced Splunk SOAR Engineer to support the operations, maintenance, development, and optimization of our Splunk Security Orchestration, Automation, and Response (SOAR) environment.\nThe ideal candidate will have hands-on experience administering Splunk SOAR, developing and maintaining automated security playbooks, integrating security tools, and improving security operations through automation.\nThis position will work closely with Security Operations Center (SOC) analysts, incident responders, cybersecurity engineers, and other stakeholders to gather automation requirements, develop solutions, and continuously improve security response capabilities.\nWhat You'll Do:\n1. Splunk SOAR Platform Operations & Maintenance (O&M)\nAdminister, maintain, monitor, and troubleshoot the Splunk SOAR platform.\nEnsure platform availability, reliability, performance, and security.\nPerform routine system maintenance, upgrades, patching, and configuration management.\nTroubleshoot platform issues, integration failures, and automation execution errors.\nManage SOAR users, roles, permissions, and access controls.\nMonitor platform health, system logs, and automation performance.\nSupport integration and connectivity between Splunk SOAR and enterprise security technologies.\n2. Playbook Operations, Maintenance & Optimization\nMaintain, troubleshoot, and enhance existing Splunk SOAR playbooks.\nAnalyze playbook execution results to identify failures, inefficiencies, and opportunities for improvement.\nOptimize automated workflows to improve security incident response times.\nDebug Python scripts, API integrations, and playbook execution errors.\nEnsure playbooks remain functional as connected security tools and APIs change.\nConduct routine testing and validation of automated security workflows.\nImplement improvements to reduce manual SOC analyst workload and increase automation effectiveness.\n3. Playbook Requirements Gathering & Documentation\nCollaborate with SOC analysts, incident responders, and cybersecurity stakeholders to identify automation opportunities.\nGather and document functional and technical requirements for new and existing playbooks.\nTranslate security incident response procedures into automated workflows.\nDevelop and maintain technical documentation, including:\nPlaybook design specifications\nWorkflow diagrams\nIntegration requirements\nStandard Operating Procedures (SOPs)\nTesting and validation procedures\nTroubleshooting guides\nMaintain version control and change documentation for SOAR playbooks.\n4. New Playbook Development\nDesign, develop, test, and deploy new security automation playbooks within Splunk SOAR.\nDevelop custom Python scripts, functions, and automation components.\nIntegrate Splunk SOAR with security tools through REST APIs, webhooks, and supported connectors.\nAutomate security use cases such as:\nPhishing email investigation and response\nMalware detection and containment\nThreat intelligence enrichment\nIndicator of Compromise (IOC) analysis\nEndpoint detection and response (EDR)\nSecurity alert triage and prioritization\nIncident ticket creation and management\nImplement error handling, logging, and automated workflow validation.\nTest playbooks in development environments before production deployment.\nFollow secure coding practices and established change management procedures.\n5. Weekly Reporting & Performance Metrics\nDevelop and deliver weekly reports on Splunk SOAR platform operations and automation performance.\nTrack and report key performance indicators (KPIs), including:\nPlaybook execution volume\nSuccessful versus failed playbook executions\nAutomation success rates\nIncident response time improvements\nNew playbooks developed and deployed\nExisting playbooks optimized or updated\nPlatform incidents and operational issues\nAutomation development backlog and priorities\nCommunicate platform status, accomplishments, risks, and upcoming activities to technical leads and management.\nProvide recommendations for continuous improvement based on automation performance data.\nWhat You Have:\nUS Citizenship and ability pass a Federal Background Investigation\n4+ years of experience in Cyber Security Engineering with Bachelor's degree, or Master's\nSplunk SOAR\nHands-on experience administering and maintaining Splunk SOAR (formerly Phantom).\nExperience designing, developing, and troubleshooting SOAR playbooks.\nKnowledge of Splunk SOAR architecture, assets, apps, actions, containers, and automation workflows.\nExperience integrating Splunk SOAR with external security platforms.\nUnderstanding of Splunk SOAR APIs and custom function development.\nProgramming & Scripting\nPython: Strong proficiency in Python scripting and automation development.\nREST APIs: Experience developing and troubleshooting REST API integrations.\nJSON: Ability to parse, manipulate, and troubleshoot JSON data.\nGit: Experience with source control and version management.\nLinux: Working knowledge of Linux administration and troubleshooting.\nBash/Shell Scripting: Experience automating administrative tasks. What We Offer:\n401(k), including an employer match of 100% of the first 3% contributed and 50% of the next 2% contributedÂ Â\nMedical, Dental, and Vision Insurance (available on the 1st day of the month following your first day of employment)Â Â\nGroup Term Life, Short-Term Disability, Long-Term DisabilityÂ Â\nVoluntary Life, Hospital Indemnity, Accident, and/or Critical IllnessÂ Â\nParticipation in the Discretionary Time Off (DTO) ProgramÂ Â\n11 Paid Holidays AnnuallyÂ\nWe sincerely thank all applicants in advance for submitting their interest in this position. We know your time is valuable.\nUltraViolet Cyber welcomes and encourages diversity in the workplace regardless of race, gender, religion, age, sexual orientation, gender identity, disability, or veteran status.Â\nIf you want to make an impact, UltraViolet Cyber is the place for you!Â\nPlease mention the word **LUCID** and tag RNjguMTU0Ljc5LjE4 when applying to show you read the job post completely (#RNjguMTU0Ljc5LjE4). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "tags": [
+    "coding",
+    "git",
+    "privacy",
+    "python",
+    "software engineering",
+    "data",
+    "policy",
+    "design"
+   ],
+   "rep": "job",
+   "verifyNote": "posted 4 day(s) ago and still listed as active",
+   "checked": "2026-12-18T18:12:29.907Z",
+   "repNote": "no posts calling “UV Cyber” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-18)",
+   "firstSeen": "2026-12-18T18:43:25.628Z"
+  },
   {
    "id": "f-5n1fq7",
    "title": "Generalist AI Trainer - Visual Evaluator",
@@ -507,48 +580,8 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-17T18:30:36.346Z",
+   "checked": "2026-12-18T18:13:06.242Z",
    "repNote": "no posts calling “Weekday AI” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
-   "firstSeen": "2026-12-17T19:01:35.060Z"
-  },
-  {
-   "id": "f-1nf52j8",
-   "title": "Business Strategy & Operations Manager",
-   "org": "Motive",
-   "url": "https://jobicy.com/jobs/155446-business-strategy-operations-manager",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "job",
-   "jobType": "Full-Time",
-   "fields": [
-    "tech",
-    "art",
-    "research"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "USA",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-17T02:42:08+00:00",
-   "blurb": "Who we are: Motive empowers the people who run physical operations with tools to make their work safer, more productive, and more profitable. For the first time ever, safety, operations and finance teams can manage their drivers, vehicles,…",
-   "fullText": "Who we are:\nMotive empowers the people who run physical operations with tools to make their work safer, more productive, and more profitable. For the first time ever, safety, operations and finance teams can manage their drivers, vehicles, equipment, and fleet related spend in a single system. Combined with industry leading AI, the Motive platform gives you complete visibility and control, and significantly reduces manual workloads by automating and simplifying tasks.\nMotive serves nearly 100,000 customers – from Fortune 500 enterprises to small businesses – across a wide range of industries, including transportation and logistics, construction, energy, field service, manufacturing, agriculture, food and beverage, retail, and the public sector.\nVisit gomotive.com to learn more.\nAbout the Role\nSales Strategy & Operations at Motive drives the strategy, execution, and scale of Motive's revenue growth. Our work is cross-functional and touches nearly every part of the business.\nWe are looking for a Sales Strategy & Operations Manager to support our Strategic segment — the largest and most complex fleets in our market, where a single account can represent millions in ARR and a multi-year, multi-product relationship. This is our highest-stakes book of business, and the operating rigor behind it has to match the size of the prize.\nWe are looking for someone who will bring innovation, experience, and a fresh perspective to our team. Your ability to think strategically, adapt quickly, and get things done will earn credibility with all levels of the organization. Our mandate is to make the sales motion run more effectively, efficiently, and ultimately drive higher productivity. This role will bring a data driven perspective to forecasting, pipeline generation and management, territory design, and other sales metrics. You will collaborate closely with Strategic Sales Leadership, the Enterprise Sales Operations team, and the broader Go-to-Market organization, and will direct analytical support from our Strategy & Operations team in Pakistan.\nWhat You'll Do\n• Serve as the primary sales operations business partner to Strategic Sales Leadership and their Directors of Strategic Accounts\n• Own the weekly, monthly, and quarterly business cadences for the segment — forecast calls, pipeline inspection, QBRs — and escalate deviations from goals and expectations\n• Pinpoint the drivers of performance in a low-volume, high-value motion and lead initiatives to increase win rates, deal velocity, and multi-product attach\n• Own territory design and book-of-business optimization, moving from one-size-fits-all account counts to a variable model that reflects account potential, incumbent providers, and industry focus\n• Own key reporting and analytics for the Strategic team (Salesforce, Google Sheets, Hex on Snowflake) and build the analytical tools leaders need to understand their business\n• Build your own leverage — use AI and automation tooling (Glean agents, Google Apps Script, n8n) to eliminate manual reporting and workflow steps rather than absorbing them\n• Partner with cross-functional teams to scope and execute strategic projects that reduce workflow friction and inefficiencies for the sales organization\n• Be the connective tissue between Strategic Sales and the rest of the Enterprise business\n• Become a trusted advisor for sales leadership, offering an operational lens on how to tackle business problems at scale\nWhat We Hope You Bring\n• 6+ years of Field Sales/Revenue Operations experience at a high-growth SaaS company, including direct support of an Enterprise or Strategic segment\n• Comfort operating in a low-volume, high-ACV motion where deal-level judgment matters as much as aggregate trend analysis\n• Exceptional spreadsheet and data management skills to quickly structure analyses, answer key business questions, and drive decision making\n• Experience in building Salesforce reports and dashboards, knowledge in how SFDC applications integrate with each other, and ability to enable sales on SFDC best practices and related tools\n• Experience partnering with Sales Leadership on initiatives such as weekly forecasting, territory alignment, ROE, QBRs and other related projects\n• Experience scoping and reviewing analytical work delivered by offshore or distributed teams\n• Demonstrated ability to be a self-starter — you will take the initiative to own projects and can operate well with little guidance\n• Demonstrated ability to prioritize workload and manage multiple concurrent projects in a rapidly changing, hyper-growth environment\n• Strong written and verbal communication skills\n• Excel and Google Sheets expertise is a must; SQL proficiency and hands-on experience in a notebook-based analytics tool such as Hex querying a cloud data warehouse such as Snowflake is strongly preferred\n• Genuine AI proficiency and curiosity — you already use LLMs in your daily work and have built something real with agent, scripting, or workflow automation tooling (Glean, Google Apps Script, n8n, or equivalent). We are an AI-first operations team, and we value operators who build their own solutions\nPay Transparency\nYour compensation may be based on several factors, including education, work experience, and certifications. For certain roles, total compensation may include restricted stock units. Motive offers benefits including health, pharmacy, optical and dental care benefits, paid time off, sick time off, short term and long term disability coverage, life insurance as well as 401k contribution (all benefits are subject to eligibility requirements). Learn more about our benefits by visiting Motive Perks & Benefits .\nThe compensation range for this position will depend on where you reside. Motive uses three geographic zones to determine pay range. For this role, the compensation ranges are:\nSan Francisco, California\n$178,000—$222,000 USD\nU.S. metropolitan areas: New York City Area and Seattle, WA\n$170,000—$212,000 USD\nOther locations in the United States\n$154,000—$193,000 USD\nCreating a diverse and inclusive workplace is one of Motive's core values. We are an equal opportunity employer and welcome people of different backgrounds, experiences, abilities and perspectives.\nPlease review our Candidate Privacy Notice here .\nUK Candidate Privacy Notice here .\nThe applicant must be authorized to receive and access those commodities and technologies controlled under U.S. Export Administration Regulations. It is Motive's policy to require that employees be authorized to receive access to Motive products and technology.\nRegarding US-based roles, depending on your role and primary work location, Motive Technologies, Inc. (“Employer”) discloses candidates may be required to execute a non-compete covenant with the Employer. This requirement does not apply to lawyers, interns, or employees working in CA, MN, MT, ND, OK, or where otherwise prohibited by law.\nNon-compete covenant terms in all other jurisdictions will be subject to the applicable statutory requirements, including but not limited to, procedures, industry related prohibitions, or salary and compensation thresholds.\nAll job postings are for existing vacancies. Please note; some interviews or new-hire training sessions may be held in person at one of our global offices.",
-   "tags": [
-    "data",
-    "policy",
-    "sql",
-    "ai",
-    "product",
-    "privacy",
-    "design",
-    "craft",
-    "teaching",
-    "sewing"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-17T18:30:15.530Z",
-   "repNote": "no posts calling “Motive” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-17)",
    "firstSeen": "2026-12-17T19:01:35.060Z"
   },
   {
@@ -578,7 +611,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-17T18:30:34.935Z",
+   "checked": "2026-12-18T18:13:05.052Z",
    "repNote": "no posts calling “neurohire.ai” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-12-16T22:20:44.450Z"
   },
@@ -603,7 +636,7 @@
    "deadline": null,
    "date": "2026-12-14T22:20:21+00:00",
    "blurb": "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our…",
-   "fullText": "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our last fiscal year with extensive growth potential ahead.\nÂ\nAt the heart of Veeva are our values: Do the Right Thing, Customer Success, Employee Success, and Speed. We're not just any public company â we made history in 2021 by becoming aÂ public benefit corporation Â (PBC), legally bound to balancing the interests of customers, employees, society, and investors.\nÂ\nAs aÂ Work Anywhere Â company, we support your flexibility to work from home or in the office, so you can thrive in your ideal environment.\nÂ\nJoin us inÂ transforming the life sciences industry , committed to making a positive impact on its customers, employees, and communities.\nThe Role\nWe are seeking an experienced and dedicated Manager to lead a high-performing team within our Research Site Support organization in the Americas. In this role, you will play a critical part in shaping the customer support experience for Veeva's innovative SaaS solutions, specifically within the Clinical Research Site space.\nYou will be responsible for fostering a collaborative team environment, driving operational excellence, and ensuring our customers receive world-class support.Â\nThis position requires strong leadership, technical understanding, and a commitment to continuous improvement and team development.\nBuild and lead the Americas team that supports clinical research sites: the hospitals and clinics that run clinical trials. They use Veeva SiteVault to manage their trial documents, and it's expanding into trial management (CTMS) and paperless study data capture (eSource). You'll grow the team, shape how sites experience Veeva's support, setting up the processes behind these new products, and working across teams to help sites get started on them.\nYour team helps the study coordinators and research staff who run their studies on SiteVault, which is free for more than 90% of research sites.\nYou'll enjoy this role if you're a hands-on support leader with solid technical understanding who moves quickly and gets energy from working with people.\nWhat Youâll Do\nLead, mentor, and manage a team of Technical Support professionals (end user support), ensuring they meet performance goals and adhere to best practices.\nGrow the team, hiring and onboarding the people who will support SiteVault CTMS and eSource.\nLead a team while maintaining an active contribution to case resolution.Â\nOversee daily support operations, workload allocation, and team scheduling to ensure adequate coverage and high-quality service delivery.\nUtilize a hands-on approach by dedicating approximately 30% of your time to direct customer support and case resolution.\nManage and resolve complex customer escalations, collaborating with cross-functional teams to achieve optimal outcomes.\nIdentify opportunities for process and tools improvement, implementing solutions that enhance team efficiency and customer satisfaction.\nFoster a collaborative and engaging team culture that promotes knowledge sharing and continuous learning.\nAct as a subject matter expert for assigned products, guiding your team and contributing to complex case resolution when necessary.\nCollaborate with global leadership and other regional teams to ensure consistency and alignment in support processes.\nPartner with Implementation, Sales, Consulting, Product, and Marketing to help sites get started on SiteVault CTMS and eSource, smoothing handoffs so new customers feel confident from their first interaction.\nRequirements\nMinimum of 4 years of experience in an Application Support or 1st line support role.\nMinimum of 1 years of proven people management experience, specifically with teams supporting cross-functional or multi-product environments.\n3+ years of experience with enterprise ticketing systems (e.g., Zendesk, ServiceNow, Jira Service Management).\nDemonstrated expertise in effectively handling and resolving high-priority customer escalations.\nFluent in English (both written and verbal communication).\nAn excellent communicator with a creative and solution-oriented mindset.\nNice to Have\nKnowledge of Zendesk, Jira, and Confluence\nLife Sciences experienceÂ\nClinical Trial Management System (CTMS) experience\nBusiness operations experience\nInterviewing with Veeva\nWe value your time and believe in a transparent hiring process. Here is the process you can expect.\nFollow the application process and submit your resume.\nWithin 3 days, you will receive a link to a personality assessment administered by a third party , unless you have already completed it with Veeva previously.\nOnce you complete the assessment, our team will review your full application package and follow up via email with our decision.\nIf moving to the interview stage, the process is as follows:\n• A conversation with the hiring manager\n• A practical case exercise\n• A final conversation with our group's Senior Leader.\nOnce all interviews are complete, the manager will be in touch with a final decision.\nPerks & Benefits\nMedical, dental, vision, and basic life insurance\nFlexible PTO and company paid holidays\nRetirement programs\n1% charitable giving program\nCompensation\nBase pay:Â $ 75,000 - $100,000\nThe salary range listed here has been provided to comply with local regulations and represents a potential base salary range for this role. Please note that actual salaries may vary within the range above or below, depending on experience and location. We look at compensation for each individual and base our offer on your unique qualifications, experience, and expected contributions. This position may also be eligible for other types of compensation in addition to base salary, such as variable bonus and/or stock bonus.\n#LI-Remote\n#LI-Associate\nVeevaâs headquarters is located in the San Francisco Bay Area with offices in more than 15 countries around the world.\nÂ\nVeeva is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, sex, sexual orientation, gender identity or expression, religion, national origin or ancestry, age, disability, marital status, pregnancy, protected veteran status, protected genetic information, political affiliation, or any other characteristics protected by local laws, regulations, or ordinances. If you need assistance or accommodation due to a disability or special need when applying for a role or in our recruitment process, please contact us atÂ talent_accommodations@veeva.com .\nPlease mention the word **VIBRANT** and tag RNDAuMTI0LjIzNS4yNDE= when applying to show you read the job post completely (#RNDAuMTI0LjIzNS4yNDE=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "fullText": "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our last fiscal year with extensive growth potential ahead.\nÂ\nAt the heart of Veeva are our values: Do the Right Thing, Customer Success, Employee Success, and Speed. We're not just any public company â we made history in 2021 by becoming aÂ public benefit corporation Â (PBC), legally bound to balancing the interests of customers, employees, society, and investors.\nÂ\nAs aÂ Work Anywhere Â company, we support your flexibility to work from home or in the office, so you can thrive in your ideal environment.\nÂ\nJoin us inÂ transforming the life sciences industry , committed to making a positive impact on its customers, employees, and communities.\nThe Role\nWe are seeking an experienced and dedicated Manager to lead a high-performing team within our Research Site Support organization in the Americas. In this role, you will play a critical part in shaping the customer support experience for Veeva's innovative SaaS solutions, specifically within the Clinical Research Site space.\nYou will be responsible for fostering a collaborative team environment, driving operational excellence, and ensuring our customers receive world-class support.Â\nThis position requires strong leadership, technical understanding, and a commitment to continuous improvement and team development.\nBuild and lead the Americas team that supports clinical research sites: the hospitals and clinics that run clinical trials. They use Veeva SiteVault to manage their trial documents, and it's expanding into trial management (CTMS) and paperless study data capture (eSource). You'll grow the team, shape how sites experience Veeva's support, setting up the processes behind these new products, and working across teams to help sites get started on them.\nYour team helps the study coordinators and research staff who run their studies on SiteVault, which is free for more than 90% of research sites.\nYou'll enjoy this role if you're a hands-on support leader with solid technical understanding who moves quickly and gets energy from working with people.\nWhat Youâll Do\nLead, mentor, and manage a team of Technical Support professionals (end user support), ensuring they meet performance goals and adhere to best practices.\nGrow the team, hiring and onboarding the people who will support SiteVault CTMS and eSource.\nLead a team while maintaining an active contribution to case resolution.Â\nOversee daily support operations, workload allocation, and team scheduling to ensure adequate coverage and high-quality service delivery.\nUtilize a hands-on approach by dedicating approximately 30% of your time to direct customer support and case resolution.\nManage and resolve complex customer escalations, collaborating with cross-functional teams to achieve optimal outcomes.\nIdentify opportunities for process and tools improvement, implementing solutions that enhance team efficiency and customer satisfaction.\nFoster a collaborative and engaging team culture that promotes knowledge sharing and continuous learning.\nAct as a subject matter expert for assigned products, guiding your team and contributing to complex case resolution when necessary.\nCollaborate with global leadership and other regional teams to ensure consistency and alignment in support processes.\nPartner with Implementation, Sales, Consulting, Product, and Marketing to help sites get started on SiteVault CTMS and eSource, smoothing handoffs so new customers feel confident from their first interaction.\nRequirements\nMinimum of 4 years of experience in an Application Support or 1st line support role.\nMinimum of 1 years of proven people management experience, specifically with teams supporting cross-functional or multi-product environments.\n3+ years of experience with enterprise ticketing systems (e.g., Zendesk, ServiceNow, Jira Service Management).\nDemonstrated expertise in effectively handling and resolving high-priority customer escalations.\nFluent in English (both written and verbal communication).\nAn excellent communicator with a creative and solution-oriented mindset.\nNice to Have\nKnowledge of Zendesk, Jira, and Confluence\nLife Sciences experienceÂ\nClinical Trial Management System (CTMS) experience\nBusiness operations experience\nInterviewing with Veeva\nWe value your time and believe in a transparent hiring process. Here is the process you can expect.\nFollow the application process and submit your resume.\nWithin 3 days, you will receive a link to a personality assessment administered by a third party , unless you have already completed it with Veeva previously.\nOnce you complete the assessment, our team will review your full application package and follow up via email with our decision.\nIf moving to the interview stage, the process is as follows:\n• A conversation with the hiring manager\n• A practical case exercise\n• A final conversation with our group's Senior Leader.\nOnce all interviews are complete, the manager will be in touch with a final decision.\nPerks & Benefits\nMedical, dental, vision, and basic life insurance\nFlexible PTO and company paid holidays\nRetirement programs\n1% charitable giving program\nCompensation\nBase pay:Â $ 75,000 - $100,000\nThe salary range listed here has been provided to comply with local regulations and represents a potential base salary range for this role. Please note that actual salaries may vary within the range above or below, depending on experience and location. We look at compensation for each individual and base our offer on your unique qualifications, experience, and expected contributions. This position may also be eligible for other types of compensation in addition to base salary, such as variable bonus and/or stock bonus.\n#LI-Remote\n#LI-Associate\nVeevaâs headquarters is located in the San Francisco Bay Area with offices in more than 15 countries around the world.\nÂ\nVeeva is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, sex, sexual orientation, gender identity or expression, religion, national origin or ancestry, age, disability, marital status, pregnancy, protected veteran status, protected genetic information, political affiliation, or any other characteristics protected by local laws, regulations, or ordinances. If you need assistance or accommodation due to a disability or special need when applying for a role or in our recruitment process, please contact us atÂ talent_accommodations@veeva.com .\nPlease mention the word **VIBRANT** and tag RNjguMTU0Ljc5LjE4 when applying to show you read the job post completely (#RNjguMTU0Ljc5LjE4). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "tags": [
     "research",
     "data",
@@ -615,8 +648,8 @@
     "history"
    ],
    "rep": "job",
-   "verifyNote": "posted 3 day(s) ago and still listed as active",
-   "checked": "2026-12-17T18:30:15.530Z",
+   "verifyNote": "posted 4 day(s) ago and still listed as active",
+   "checked": "2026-12-18T18:12:29.907Z",
    "repNote": "no posts calling “Veeva Systems” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-14)",
    "firstSeen": "2026-12-16T07:10:10.627Z"
   },
@@ -646,7 +679,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-17T18:30:34.414Z",
+   "checked": "2026-12-18T18:13:04.536Z",
    "repNote": "no posts calling “Weekday AI” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
    "firstSeen": "2026-12-15T11:24:02.514Z"
   },
@@ -677,7 +710,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-17T18:30:32.282Z",
+   "checked": "2026-12-18T18:12:44.772Z",
    "repNote": "no posts calling “Weekday AI” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
    "firstSeen": "2026-12-09T00:40:57.141Z"
   },
@@ -706,7 +739,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-17T18:30:32.164Z",
+   "checked": "2026-12-18T18:12:44.719Z",
    "repNote": "no posts calling “Affirm” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-16)",
    "firstSeen": "2026-12-05T21:28:24.534Z"
   },
@@ -735,7 +768,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-17T18:30:31.460Z",
+   "checked": "2026-12-18T18:12:44.210Z",
    "repNote": "no posts calling “Grasshopper Bank” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-04)",
    "firstSeen": "2026-12-04T22:02:05.481Z"
   },
@@ -766,7 +799,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-17T18:30:30.512Z",
+   "checked": "2026-12-18T18:12:43.611Z",
    "repNote": "no posts calling “neurohire.ai” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-12-04T22:02:05.481Z"
   },
@@ -797,7 +830,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-17T18:30:19.319Z",
+   "checked": "2026-12-18T18:12:32.299Z",
    "repNote": "no posts calling “Weekday AI” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
    "firstSeen": "2026-12-01T04:28:13.504Z"
   },
@@ -830,8 +863,8 @@
     "pattern making"
    ],
    "rep": "job",
-   "verifyNote": "posted 23 day(s) ago and still listed as active",
-   "checked": "2026-12-17T18:30:15.530Z",
+   "verifyNote": "posted 24 day(s) ago and still listed as active",
+   "checked": "2026-12-18T18:12:29.907Z",
    "repNote": "no posts calling “Steward Web Development” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
    "firstSeen": "2026-12-01T04:28:13.504Z"
   },
@@ -861,37 +894,10 @@
     "curatorial"
    ],
    "rep": "call",
-   "checked": "2026-12-17T18:30:15.529Z",
+   "checked": "2026-12-18T18:12:29.907Z",
    "repNote": "no posts calling “lincolncenter” a scam on Reddit (r/Scams, r/artbusiness) or Hacker News (checked 2026-11-26)",
    "firstSeen": "2026-11-26T22:57:08.717Z",
    "verifyNote": "application page is live; open until 2027-01-24"
-  },
-  {
-   "id": "f-1kfav6k",
-   "title": "Embedded Firmware Engineer",
-   "org": "Utilidata",
-   "url": "https://karman.applytojob.com/apply/ZATv9CJjd9/Embedded-Firmware-Engineer",
-   "source": "SimplifyJobs new-grad list",
-   "sourceUrl": "https://github.com/SimplifyJobs/New-Grad-Positions",
-   "kind": "job",
-   "jobType": "",
-   "fields": [
-    "tech"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Remote in USA",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-11-17T23:46:36.000Z",
-   "blurb": "Hardware role for new",
-   "fullText": "Hardware role for new grads.",
-   "tags": [],
-   "rep": "job",
-   "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-17T18:30:16.305Z",
-   "repNote": "no posts calling “Utilidata” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-25)",
-   "firstSeen": "2026-11-25T23:08:18.621Z"
   },
   {
    "id": "f-1a63uee",
@@ -918,7 +924,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-17T18:30:18.908Z",
+   "checked": "2026-12-18T18:12:32.246Z",
    "repNote": "no posts calling “USAble Life” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-11-24T23:36:02.641Z"
   },
@@ -948,7 +954,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-17T18:30:17.912Z",
+   "checked": "2026-12-18T18:12:31.498Z",
    "repNote": "no posts calling “Milliman” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-11-24T01:31:04.009Z"
   },
@@ -978,7 +984,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-17T18:30:17.301Z",
+   "checked": "2026-12-18T18:12:30.113Z",
    "repNote": "no posts calling “neurohire.ai” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-11-24T01:31:04.009Z"
   },
@@ -1005,7 +1011,7 @@
    "tags": [],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-17T18:30:17.162Z",
+   "checked": "2026-12-18T18:12:30.045Z",
    "repNote": "no posts calling “neurohire.ai” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-11-24T01:31:04.009Z"
   }
@@ -1282,6 +1288,8 @@
   "f-1jn4ma5": "2026-12-16T22:20:44.450Z",
   "f-16ovvti": "2026-12-16T22:20:44.450Z",
   "f-1nf52j8": "2026-12-17T19:01:35.060Z",
-  "f-5n1fq7": "2026-12-17T19:01:35.060Z"
+  "f-5n1fq7": "2026-12-17T19:01:35.060Z",
+  "f-1lidbwz": "2026-12-18T18:43:25.628Z",
+  "f-1cgfm29": "2026-12-18T18:43:25.628Z"
  }
 }
