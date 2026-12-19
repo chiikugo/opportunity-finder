@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:43:25.628Z",
+ "updated": "2026-12-19T18:13:04.557Z",
  "sources": [
   {
    "name": "NYU ITP / IMA opportunities",
@@ -22,9 +22,8 @@
   {
    "name": "Opportunity Desk",
    "url": "https://opportunitydesk.org/",
-   "ok": false,
-   "count": 0,
-   "error": "The operation was aborted due to timeout"
+   "ok": true,
+   "count": 0
   },
   {
    "name": "Surface Design Association",
@@ -60,13 +59,13 @@
    "name": "Remote OK",
    "url": "https://remoteok.com",
    "ok": true,
-   "count": 62
+   "count": 58
   },
   {
    "name": "SimplifyJobs new-grad list",
    "url": "https://github.com/SimplifyJobs/New-Grad-Positions",
    "ok": true,
-   "count": 94
+   "count": 95
   }
  ],
  "programs": {
@@ -90,17 +89,17 @@
      "location": "London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA"
     }
    ],
-   "checked": "2026-12-18T18:11:18.756Z"
+   "checked": "2026-12-19T17:41:31.841Z"
   },
   "outreachy": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-18T18:11:19.108Z"
+   "checked": "2026-12-19T17:41:32.294Z"
   },
   "gsoc": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-18T18:11:19.215Z"
+   "checked": "2026-12-19T17:41:32.437Z"
   },
   "mlh-fellowship": {
    "open": true,
@@ -112,7 +111,7 @@
      "url": "https://fellowship.mlh.com/"
     }
    ],
-   "checked": "2026-12-18T18:11:19.712Z"
+   "checked": "2026-12-19T17:41:32.975Z"
   },
   "codepath-instructor": {
    "open": true,
@@ -124,57 +123,57 @@
      "location": "Remote, United States"
     }
    ],
-   "checked": "2026-12-18T18:11:19.745Z"
+   "checked": "2026-12-19T17:41:33.042Z"
   },
   "venture-for-america": {
    "open": false,
    "reason": "page didn't load for our check (fetch failed)",
-   "checked": "2026-12-18T18:11:21.855Z"
+   "checked": "2026-12-19T17:41:35.197Z"
   },
   "techcongress": {
    "open": false,
    "reason": "page says it's closed",
-   "checked": "2026-12-18T18:11:22.064Z"
+   "checked": "2026-12-19T17:41:35.488Z"
   },
   "loc-junior-fellows": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-12-18T18:11:22.105Z"
+   "checked": "2026-12-19T17:41:35.529Z"
   },
   "smithsonian-internships": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-12-18T18:11:22.105Z"
+   "checked": "2026-12-19T17:41:35.529Z"
   },
   "fulbright": {
    "open": false,
    "reason": "page says it's closed",
-   "checked": "2026-12-18T18:11:22.231Z"
+   "checked": "2026-12-19T17:41:36.030Z"
   },
   "craft-research-fund": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-18T18:11:22.378Z"
+   "checked": "2026-12-19T17:41:36.091Z"
   },
   "warhol-arts-writers": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-18T18:11:22.958Z"
+   "checked": "2026-12-19T17:41:36.823Z"
   },
   "pasold": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-12-18T18:11:22.958Z"
+   "checked": "2026-12-19T17:41:36.823Z"
   },
   "met-costume-institute": {
    "open": false,
    "reason": "page didn't load for our check (429)",
-   "checked": "2026-12-18T18:11:23.030Z"
+   "checked": "2026-12-19T17:41:36.915Z"
   },
   "arttable-fellowship": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-12-18T18:11:23.181Z"
+   "checked": "2026-12-19T17:41:36.998Z"
   },
   "processing-fellowship": {
    "open": true,
@@ -186,37 +185,37 @@
      "url": "https://processingfoundation.org/programs/open-calls/"
     }
    ],
-   "checked": "2026-12-18T18:11:23.467Z"
+   "checked": "2026-12-19T17:41:37.154Z"
   },
   "eyebeam-agency": {
    "open": false,
    "reason": "deadline has passed",
-   "checked": "2026-12-18T18:11:23.515Z"
+   "checked": "2026-12-19T17:41:37.612Z"
   },
   "solitude-web-residencies": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-12-18T18:11:23.515Z"
+   "checked": "2026-12-19T17:41:37.612Z"
   },
   "lacma-art-tech": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-18T18:11:23.612Z"
+   "checked": "2026-12-19T17:41:37.753Z"
   },
   "rhizome-microgrants": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-12-18T18:11:23.849Z"
+   "checked": "2026-12-19T17:41:37.837Z"
   },
   "creative-capital": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-18T18:11:23.921Z"
+   "checked": "2026-12-19T17:41:37.926Z"
   },
   "fashion-trust-us": {
    "open": false,
    "reason": "deadline has passed",
-   "checked": "2026-12-18T18:11:24.027Z"
+   "checked": "2026-12-19T17:41:38.307Z"
   },
   "outschool": {
    "open": true,
@@ -227,7 +226,7 @@
      "url": "https://teach.outschool.com/"
     }
    ],
-   "checked": "2026-12-18T18:11:24.282Z"
+   "checked": "2026-12-19T17:41:38.974Z"
   },
   "smithsonian-transcription": {
    "open": true,
@@ -238,7 +237,7 @@
      "url": "https://transcription.si.edu/"
     }
    ],
-   "checked": "2026-12-18T18:11:24.360Z"
+   "checked": "2026-12-19T17:41:39.084Z"
   },
   "loc-by-the-people": {
    "open": true,
@@ -249,7 +248,7 @@
      "url": "https://crowd.loc.gov/"
     }
    ],
-   "checked": "2026-12-18T18:11:24.408Z"
+   "checked": "2026-12-19T17:41:39.135Z"
   },
   "zooniverse": {
    "open": true,
@@ -260,22 +259,21 @@
      "url": "https://www.zooniverse.org/projects?discipline=arts"
     }
    ],
-   "checked": "2026-12-18T18:11:24.568Z"
+   "checked": "2026-12-19T17:41:39.602Z"
   }
  },
  "removed": {
   "counts": {
-   "no link to an actual application": 13,
+   "no link to an actual application": 15,
    "news round-up, not a listing": 14,
-   "scam red flags": 2,
+   "scam red flags": 3,
    "charges an application / entry fee": 1,
    "no sign on the page that it's open": 4,
    "application page says it's closed": 1,
    "application page is dead": 3,
    "page blocks automated checks and has no future deadline we can confirm": 2,
    "deadline passed": 13,
-   "scam cross-check not finished yet": 58,
-   "called a scam on Reddit / Hacker News": 2
+   "scam cross-check not finished yet": 50
   },
   "flagged": [
    {
@@ -289,103 +287,98 @@
     "why": "charges an application / entry fee"
    },
    {
-    "title": "Data Science Extern",
-    "org": "BetterHelp",
-    "why": "scam red flags: asks you to buy things"
+    "title": "Compliance Analyst",
+    "org": "Branch",
+    "why": "scam red flags: MLM / commission-only"
    },
    {
-    "title": "Product Designer, Scheduling",
-    "org": "TeamSnap",
+    "title": "Technical Writer",
+    "org": "Branch",
+    "why": "scam red flags: MLM / commission-only"
+   },
+   {
+    "title": "Underwriter II",
+    "org": "CompScience",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Engineering Manager, SupportX",
-    "org": "SeatGeek",
+    "title": "Enterprise Sales Engineer - Central",
+    "org": "Chainguard",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Engineering Manager, Core Engineering",
-    "org": "SeatGeek",
+    "title": "Enterprise Solutions Engineer - Retail Tech",
+    "org": "Simbe Robotics",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Software Engineer (Contract)",
-    "org": "Civis Analytics",
+    "title": "Commercial Sales Engineer- East",
+    "org": "Chainguard",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Full Stack Data Analyst - GTM (USA Only, 100% Remote)",
-    "org": "Close",
+    "title": "Engineering Manager - Secure Access",
+    "org": "hatch I.T.",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Forward Deployed Product Designer",
-    "org": "Banyan Software",
+    "title": "JD Edwards Data & ERP Consultant",
+    "org": "Particle41",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Client Service Operations Manager, Creditors Rights",
-    "org": "Proof",
+    "title": "Cardiac Group Education Instructor",
+    "org": "Aviary Health",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Design Manager (EV Infrastructure)",
-    "org": "Voltera Power",
+    "title": "Solutions Engineer",
+    "org": "Zuora",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Forward Deployed Engineer (US)",
-    "org": "ArmorCode Inc.",
+    "title": "Platform Engineer-Kubernetes Operators",
+    "org": "EDB",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Business Operations Associate",
-    "org": "Manifest Cyber",
+    "title": "Forward Deployed Engineer II (Remote, US)",
+    "org": "Sayari",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Renewal Operations Manager",
-    "org": "Skillsoft",
+    "title": "AI Researcher",
+    "org": "Hume AI",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Platform Engineer - Compute",
-    "org": "Supabase",
+    "title": "Product Engineer, Nino",
+    "org": "CoinTracker",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Engineering Manager, Ranking Platform",
-    "org": "Reddit",
-    "why": "called a scam on Reddit / Hacker News (5 posts)"
-   },
-   {
-    "title": "Strategic Finance Analyst - 15 Month Contract",
-    "org": "1Password",
+    "title": "Product Owner, Growth",
+    "org": "Flex",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Data Scientist II, Marketing",
-    "org": "Thumbtack",
+    "title": "International Audio/Video Remote Toisan and Mandarin or Cantonese Interpreter",
+    "org": "Language Services Associates",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "GTM Systems Administrator",
-    "org": "dscout",
+    "title": "Risk Analyst",
+    "org": "Flex",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "AI Technical Mentor - Independent Contractor (US Canada, Europe, MENA, APAC)",
-    "org": "Udacity",
+    "title": "ReQlogic Program Coordinator",
+    "org": "sa.global",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Compiler Engineer - Algorithmic Workloads Compilation",
-    "org": "Mythic",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Applications Support Analyst",
-    "org": "Thomson Reuters",
+    "title": "Firearms and Ammunition Specialist",
+    "org": "Prointegrate",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
@@ -414,31 +407,6 @@
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Product Owner, Integrations",
-    "org": "agiloft",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Sales Enablement Manager",
-    "org": "Think Ahead",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "CRO Manager E Commerce Â",
-    "org": "Evolve Digital GmbH",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Platform Engineer",
-    "org": "Kagi",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Current Openings",
-    "org": "Remote Raven",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
     "title": "Remote Office Assistant",
     "org": "Coalition Technologies ",
     "why": "scam cross-check not finished yet (retried tomorrow)"
@@ -446,11 +414,6 @@
    {
     "title": "Customer Service Representative",
     "org": "ShyftOff",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Assistant Professor of Emerging Media Arts at the Johnny Carson School of Theatre and Film",
-    "org": "",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
@@ -477,43 +440,272 @@
     "title": "AI Tutor – Maltese",
     "org": "SpaceX",
     "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Full-Stack Developer",
+    "org": "Fluence International, Inc.",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Associate Front-End Developer",
+    "org": "TriNet",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "AI Software Engineer Associate",
+    "org": "General Dynamics Information Technology",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Associate AI Software Engineer",
+    "org": "Evio",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Junior Software Developer",
+    "org": "EXL",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Software Engineer – Early Career",
+    "org": "Gauntlet Networks",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "AI Field Developer",
+    "org": "WhiteMatter",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
    }
   ]
  },
  "items": [
   {
-   "id": "f-1lidbwz",
-   "title": "German to English Linguists for Patent",
-   "org": "Welo Global",
-   "url": "https://jobicy.com/jobs/169826-german-to-english-linguists-for-patent",
+   "id": "f-whket4",
+   "title": "Field Engineer",
+   "org": "Motive",
+   "url": "https://jobicy.com/jobs/169983-field-engineer",
    "source": "Jobicy",
    "sourceUrl": "https://jobicy.com",
-   "kind": "contract",
-   "jobType": "Contract",
+   "kind": "job",
+   "jobType": "Full-Time",
    "fields": [
     "tech",
+    "art",
     "research"
    ],
    "pay": "paid",
    "where": "remote",
-   "whereNote": "Canada,  France,  Germany,  Netherlands,  UK,  USA",
+   "whereNote": "USA",
    "payNote": "",
    "deadline": null,
-   "date": "2026-12-18T12:45:06+00:00",
-   "blurb": "As a trusted global transformation partner, Welocalize accelerates the global business journey by enabling brands and companies to reach, engage, and grow international audiences. Welocalize delivers multilingual content transformation…",
-   "fullText": "As a trusted global transformation partner, Welocalize accelerates the global business journey by enabling brands and companies to reach, engage, and grow international audiences. Welocalize delivers multilingual content transformation services in translation, localization, and adaptation for over 250 languages with a growing network of over 400,000 in-country linguistic resources. Driving innovation in language services, Welocalize delivers high-quality training data transformation solutions for NLP-enabled machine learning by blending technology and human intelligence to collect, annotate, and evaluate all content types. Our team works across locations in North America, Europe, and Asia serving our global clients in the markets that matter to them. www.welocalize.com\nTo perform this job successfully, an individual must be able to perform each essential duty satisfactorily. The requirements listed below are representative of the knowledge, skill, and/or ability required. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions.\nMain Purpose of the Role\nWe are looking for translators with experience in translating patents from German into English (native-level fluency of English) with immediate availability for a patent translation project.\nThe ideal candidate will have strong experience in translating and proofreading patents, specifically in the field of Electricity, Mechanics and Computer Science.\nProject Details\nLocation: Remote\nStart date: ASAP\nEmployment Type: Freelance\nTask type: Translation, Copy Edit\nContent types: Electricity, Computer Science, Mechanics\nCAT Tool: XTM\nRequirements\n• Translate patent-related content from German into English, with original meaning conveyed in a manner that is readable and understandable to target audience. The Style adequacy is a key aspect for our client;\n• Minimum two years' experience translating and reviewing content in the patent fields;\n• Effective, proficient communicator in English;\n• Native fluency in target language;\n• Degree in linguistics, translation or equivalent experience;\nCompensation\nAdditional Information\nIf you are interested and meet the requirements, please apply!",
+   "date": "2026-12-19T11:45:05+00:00",
+   "blurb": "Who we are: Motive empowers the people who run physical operations with tools to make their work safer, more productive, and more profitable. For the first time ever, safety, operations and finance teams can manage their drivers, vehicles,…",
+   "fullText": "Who we are:\nMotive empowers the people who run physical operations with tools to make their work safer, more productive, and more profitable. For the first time ever, safety, operations and finance teams can manage their drivers, vehicles, equipment, and fleet related spend in a single system. Combined with industry leading AI, the Motive platform gives you complete visibility and control, and significantly reduces manual workloads by automating and simplifying tasks.\nMotive serves nearly 100,000 customers – from Fortune 500 enterprises to small businesses – across a wide range of industries, including transportation and logistics, construction, energy, field service, manufacturing, agriculture, food and beverage, retail, and the public sector.\nVisit gomotive.com to learn more.\nAbout the Role:\nAs a Motive Field Engineer, you will be a key member of the Field Engineering team. You are a technologist and a resourceful problem solver who possesses a deep understanding of Motive Hardware, industry best practices, and optimal installation techniques.\nYou will serve as a role model for Motive quality standards and a go-to resource. You will play a key role in enabling others to deploy Motive hardware seamlessly and in creating technical installation training content.\nSimply put, you will be the hands-on expert ensuring our hardware and software are successfully deployed in the field. You will not only execute installations but also train partners, troubleshoot complex issues, and provide critical feedback to our product teams to ensure the ongoing supportability of our technology.\nWhat You’ll Do\n• Become the Subject Matter Expert on the Motive Hardware & Software Product Suite and deployment practices.\n• Provide strategic onsite presence to install, supervise, troubleshoot, QA, and support Motive implementations.\n• Build and deliver installation partner training content and certification programs.\n• Train and certify third parties on Motive Installation Standards.\n• Participate in New Product development (Alpha & Beta programs) by performing installation and testing to provide integral feedback.\n• Contribute to the online installation help center by building and maintaining articles, how-to guides, and additional resources.\n• Build and maintain a Hardware Lab for testing and using Motive products.\n• Ensure onsite efficiency and safety at all times.\nWhat We’re Looking For\n• 5+ years relevant experience.\n• Bachelor's Degree or 2+ years relevant experience/certification.\n• Demonstrated proficiency in Computer Electronics and Hardware.\n• Strong problem-solving and critical thinking skills, with the ability to handle high-priority technical scenarios.\n• Confident in customer-facing roles, capable of providing training, support, and assistance.\n• Knowledge of the Automotive & Logistics industry is required; prior experience is a plus.\n• Expertise in Motive Product use (in lab).\n• Strong work ethic and a commitment to excellence.\n• Ability to travel up to 35%.\n• Valid driver’s license required.*\n*Prior to hiring an individual for a position which includes driving as a minimum qualification or essential function, Motive will verify that the individual has an active, valid, and applicable driver’s license. Motive will also annually review and obtain a copy of the employee’s driver’s license record for any state in which the employee holds a driver’s license. Employees who drive on company business shall immediately inform their supervisor and HRBP of any status change affecting their driver’s license, including but not limited to suspension, revocation, cancellation, disqualification, expiration, or any license restrictions. Employees who fail to do so will be subject to disciplinary action, up to and including discharge.\nPay Transparency\nYour compensation may be based on several factors, including education, work experience, and certifications. For certain roles, total compensation may include restricted stock units. Motive offers benefits including health, pharmacy, optical and dental care benefits, paid time off, sick time off, short term and long term disability coverage, life insurance as well as 401k contribution (all benefits are subject to eligibility requirements). Learn more about our benefits by visiting Motive Perks & Benefits .\nThe on-target earnings (base pay + commissions) for this role:\n$75,000—$87,000 USD\nCreating a diverse and inclusive workplace is one of Motive's core values. We are an equal opportunity employer and welcome people of different backgrounds, experiences, abilities and perspectives.\nPlease review our Candidate Privacy Notice here .\nUK Candidate Privacy Notice here .\nThe applicant must be authorized to receive and access those commodities and technologies controlled under U.S. Export Administration Regulations. It is Motive's policy to require that employees be authorized to receive access to Motive products and technology.\nRegarding US-based roles, depending on your role and primary work location, Motive Technologies, Inc. (“Employer”) discloses candidates may be required to execute a non-compete covenant with the Employer. This requirement does not apply to lawyers, interns, or employees working in CA, MN, MT, ND, OK, or where otherwise prohibited by law.\nNon-compete covenant terms in all other jurisdictions will be subject to the applicable statutory requirements, including but not limited to, procedures, industry related prohibitions, or salary and compensation thresholds.\nAll job postings are for existing vacancies. Please note; some interviews or new-hire training sessions may be held in person at one of our global offices.",
    "tags": [
-    "software engineering",
-    "data",
-    "machine learning",
-    "llm",
-    "writing"
+    "policy",
+    "ai",
+    "product",
+    "privacy",
+    "installation",
+    "teaching",
+    "sewing",
+    "merchandising",
+    "research",
+    "qualitative"
    ],
    "rep": "job",
    "verifyNote": "posted 0 day(s) ago and still listed as active",
-   "checked": "2026-12-18T18:12:29.907Z",
-   "repNote": "no posts calling “Welo Global” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-21)",
-   "firstSeen": "2026-12-18T18:43:25.628Z"
+   "checked": "2026-12-19T17:42:01.103Z",
+   "repNote": "no posts calling “Motive” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-17)",
+   "firstSeen": "2026-12-19T18:13:04.557Z"
+  },
+  {
+   "id": "f-17exps2",
+   "title": "Privacy Analyst",
+   "org": "YipitData",
+   "url": "https://jobicy.com/jobs/169949-privacy-analyst-2",
+   "source": "Jobicy",
+   "sourceUrl": "https://jobicy.com",
+   "kind": "job",
+   "jobType": "Full-Time",
+   "fields": [
+    "tech",
+    "art",
+    "research"
+   ],
+   "pay": "paid",
+   "where": "remote",
+   "whereNote": "USA",
+   "payNote": "",
+   "deadline": null,
+   "date": "2026-12-19T05:38:37+00:00",
+   "blurb": "About Us: YipitData is the leading market research and analytics firm for the disruptive economy and most recently raised $475M from The Carlyle Group at a valuation of over $1B. Every day, our proprietary technology analyzes billions of…",
+   "fullText": "About Us:\nYipitData is the leading market research and analytics firm for the disruptive economy and most recently raised $475M from The Carlyle Group at a valuation of over $1B. Every day, our proprietary technology analyzes billions of alternative data points to uncover actionable insights across sectors like software, AI, cloud, e-commerce, ridesharing, and payments.\nOur data and research teams transform raw data into strategic intelligence, delivering accurate, timely, and deeply contextualized analysis that our customers—ranging from the world’s top investment funds to Fortune 500 companies—depend on to drive high-stakes decisions. From sourcing and licensing novel datasets to rigorous analysis and expert narrative framing, our teams ensure clients get not just data, but clarity and confidence.\nWe operate globally with offices in the US, APAC, and India. Our award-winning, people-centric culture—recognized by Inc. as a Best Workplace for three consecutive years—emphasizes transparency, ownership, and continuous mastery.\nWhat It’s Like to Work at YipitData:\nYipitData isn’t a place for coasting—it’s a launchpad for ambitious, impact-driven professionals.\nFrom day one, you’ll take the lead on meaningful work, accelerate your growth, and gain exposure that shapes careers.\nWhy Top Talent Chooses YipitData:\n• Ownership That Matters : You’ll lead high-impact projects with real business outcomes\n• Rapid Growth : We compress years of learning into months\n• Merit Over Titles : Trust and responsibility are earned through execution, not tenure\n• Velocity with Purpose: We move fast, support each other, and aim high—always with purpose and intention\nIf your ambition is matched by your work ethic—and you're hungry for a place where growth, impact, and ownership are the norm—YipitData might be the opportunity you’ve been waiting for.\nAbout The Role:\nAre you an analytical, proactive privacy professional looking for a new role in a fast-paced financial tech company? Joining YipitData’s legal team is a rare opportunity to become a core contributor to the success of a company that is building the future of investment research.\nAt YipitData, our legal team is an essential and collaborative partner in the Company’s growth. As Privacy Analyst, you will be a core player in operationalizing our privacy program, partnering with our engineering, IT, and Security teams to put privacy controls into practice.\nThis is a remote-friendly opportunity that can sit in NYC (where our headquarters is located), one of our office hubs, or anywhere else in the US. However, depending upon where the remote work is performed, income could be subject to New York State tax withholding.\nAs Our Privacy Analyst You Will:\n• Conduct privacy impact assessments across our programs, systems, products, and services, and help the business resolve the risks they surface.\n• Administer and evaluate due diligence questionnaires for our data vendors, and support our lawyers in drafting privacy-related contract clauses.\n• Respond to consumer and data subject access requests, and keep our data inventory, risk register, and controls inventory for GDPR, CCPA/CPRA, and other frameworks up to date.\n• Maintain our privacy policies, standards, and processes, and deliver privacy training for teams across the company.\n• Track emerging privacy and AI legislation, and drive adoption of tools that automate and scale our privacy operations.\nYou Are Likely To Succeed If:\n• You have 3+ years of relevant experience in privacy, data protection, or a closely related area, and a demonstrated track record in privacy work.\n• You are familiar with U.S. state privacy laws (CCPA/CPRA, etc.) and GDPR.\n• Your attention to detail is stellar, and you can manage multiple workstreams with competing deadlines.\n• You have excellent interpersonal and communication skills, in writing and in person, and enjoy working cross-functionally with technical and non-technical teams.\n• You thrive in the unknown, are motivated to think creatively each day, and can handle new areas of responsibility independently.\n• Nice to have: CIPP/US, CIPP/E, CIPM, or similar certification, and experience with privacy management tools.\nThis is an exciting opportunity for an experienced privacy professional at a high-growth tech or data product company with strong communication skills and sound judgment.\nWhat We Offer:\nOur compensation package includes comprehensive benefits, perks, and a competitive salary:\n• We care about your personal life, and we mean it. We offer flexible work hours, flexible vacation, a generous 401K match, parental leave, team events, wellness budget, learning reimbursement, and more!\n• Your growth at YipitData is determined by the impact that you are making, not by tenure, unnecessary facetime, or office politics. Everyone at YipitData is empowered to learn, self-improve, and master their skills in an environment focused on ownership, respect, and trust. See more on our high-impact, high-opportunity work environment above!\n• The annual base salary range for this position is anticipated to be $110,000 - $135,000. Final compensation may be determined by a number of factors, including, but not limited to, the applicant’s experience, knowledge, skills, abilities, and internal team benchmarks.\n• The compensation package also includes equity.\nThis role may be performed fully remotely within the United States. Please note that our US headquarters are located in NYC. If the remote work is performed outside of these offices, income may be subject to New York State tax withholding.\nWe are committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, marital status, disability, gender, gender identity or expression, or veteran status. We are proud to be an equal opportunity employer.\nJob Applicant Privacy Notice",
+   "tags": [
+    "data",
+    "privacy",
+    "ai",
+    "product",
+    "craft",
+    "writing",
+    "merchandising",
+    "research"
+   ],
+   "rep": "job",
+   "verifyNote": "posted 1 day(s) ago and still listed as active",
+   "checked": "2026-12-19T17:42:01.103Z",
+   "repNote": "no posts calling “YipitData” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-22)",
+   "firstSeen": "2026-12-19T18:13:04.557Z"
+  },
+  {
+   "id": "f-gu4kiw",
+   "title": "IAM Engineer",
+   "org": "YipitData",
+   "url": "https://jobicy.com/jobs/169944-iam-engineer",
+   "source": "Jobicy",
+   "sourceUrl": "https://jobicy.com",
+   "kind": "job",
+   "jobType": "Full-Time",
+   "fields": [
+    "tech",
+    "art",
+    "research"
+   ],
+   "pay": "paid",
+   "where": "remote",
+   "whereNote": "USA",
+   "payNote": "",
+   "deadline": null,
+   "date": "2026-12-19T05:37:36+00:00",
+   "blurb": "About Us: YipitData is the leading market research and analytics firm for the disruptive economy and most recently raised $475M from The Carlyle Group at a valuation of over $1B. Every day, our proprietary technology analyzes billions of…",
+   "fullText": "About Us:\nYipitData is the leading market research and analytics firm for the disruptive economy and most recently raised $475M from The Carlyle Group at a valuation of over $1B. Every day, our proprietary technology analyzes billions of alternative data points to uncover actionable insights across sectors like software, AI, cloud, e-commerce, ridesharing, and payments.\nOur data and research teams transform raw data into strategic intelligence, delivering accurate, timely, and deeply contextualized analysis that our customers—ranging from the world’s top investment funds to Fortune 500 companies—depend on to drive high-stakes decisions. From sourcing and licensing novel datasets to rigorous analysis and expert narrative framing, our teams ensure clients get not just data, but clarity and confidence.\nWe operate globally with offices in the US, APAC, and India. Our award-winning, people-centric culture—recognized by Inc. as a Best Workplace for three consecutive years—emphasizes transparency, ownership, and continuous mastery.\nWhat It’s Like to Work at YipitData:\nYipitData isn’t a place for coasting—it’s a launchpad for ambitious, impact-driven professionals.\nFrom day one, you’ll take the lead on meaningful work, accelerate your growth, and gain exposure that shapes careers.\nWhy Top Talent Chooses YipitData:\nOwnership That Matters: You’ll lead high-impact projects with real business outcomes Rapid Growth: We compress years of learning into months Merit Over Titles: Trust and responsibility are earned through execution, not tenure Velocity with Purpose: We move fast, support each other, and aim high—always with purpose and intention\nIf your ambition is matched by your work ethic—and you're hungry for a place where growth, impact, and ownership are the norm—YipitData might be the opportunity you’ve been waiting for.\nAbout The Role:\nYipitData is hiring a Senior IAM Engineer to join the Security Team . You will own how people get, change, and lose access across our internal and customer-facing systems.\nYour first focus is engineering onboarding and offboarding. Much of that work is manual today. Some vendors support certain identity tasks only in their web console, with no API or infrastructure-as-code support. Databricks is one example. You will make access follow a person's role automatically, from their first day to their last.\nYou will work closely with IT, Engineering, and Analyst teams. This is a hands-on role for someone who knows how authentication and authorization work in modern systems, and who writes the code to automate them.\nThis is a remote-friendly opportunity that can sit in NYC (where our headquarters is located), one of our office hubs, or anywhere else in the US. However, depending upon where the remote work is performed, income could be subject to New York State tax withholding.\nThe work hours are flexible on this team, but most employees work East Coast hours.\nAs Our Senior IAM Engineer, You Will:\n• Decide where our identity platform goes next and how its parts fit together. Okta is the source of truth, and every other system follows it.\n• Build onboarding, role-change, and offboarding flows that start from the HR system of record. These flows cover engineers, analysts, customers, and other user types. Give each person the right access on day one. When a person leaves, remove all of their access. This includes sessions, API tokens, SSH keys, and other credentials that do not depend on SSO.\n• Connect Okta to the systems our teams use every day, such as GitHub, Databricks, Infisical, and internal tools, through SCIM, SAML, OIDC, and vendor APIs.\n• Automate identity tasks that a vendor supports only in its web console. Use the vendor API first when one exists. If there is no API, use browser automation with a dedicated least-privilege account, idempotent steps, full logs, and alerts when a step fails or the page changes.\n• Find and fix drift between Okta groups and the teams, roles, and local grants inside each connected app. Report access that exists in an app but has no matching Okta assignment.\n• Move identity configuration into code. Every change goes through Terraform or a similar tool, peer review, automated tests, and a controlled release.\n• Run identity governance: access requests, approval flows, role-based access, access reviews, and least-privilege controls.\n• Design access for service accounts, machine identities, and other non-human users.\n• Support identity-related SOX controls, and automate the access reviews and audit evidence behind them.\n• Be the person the team calls when a login, a sync, or an offboarding goes wrong. Find the cause and fix it so that it does not happen again.\n• Find the access tickets that take the most time from IT and Security, and remove them first with automation or self-service.\n• Write the playbook that every identity change follows, from design and testing through release and documentation.\n• Mentor other engineers so that more than one person can support each critical identity service.\n• Follow new features in Okta and the wider identity market, and propose the ones that are worth the adoption cost for us.\nYou Are Likely To Succeed If:\n• You have deep, hands-on Okta experience with SSO, Lifecycle Management, and MFA in a complex environment. Experience with Okta Workflows, Okta Identity Governance, or a similar access request tool is a plus.\n• You know SAML, OIDC, OAuth 2.0, and SCIM well enough to debug a failed login or a broken provisioning sync from the raw protocol messages.\n• You have automated joiner, mover, and leaver processes from an HR system of record, such as ChartHop.\n• You write production-quality automation in Python, TypeScript, or a similar language, and you integrate with REST and GraphQL APIs with confidence.\n• You have automated tasks in web consoles that offer no API, for example with Playwright or Selenium. You know how to keep that automation reliable and auditable.\n• You have managed identity or infrastructure configuration as code with Terraform, Pulumi, AWS CDK, or similar tools, through Git review and CI/CD. Experience with the Okta Terraform provider is a plus.\n• You have run identity governance in practice: access requests, access reviews, entitlement management, and role-based access. You have replaced ticket-driven access processes with code that leaves a clear record of every change.\n• You have owned access controls that auditors test, such as SOX, SOC 2, or ISO 27001, and ideally you automated the evidence.\n• You can get engineers and analysts to agree on one access model, even when they want different things and neither team reports to you.\n• You can explain an access design and its risk to an engineer in detail, and to a business lead in plain terms.\n• You use AI tools such as Codex, Claude, and Cursor to work faster, but the thinking and judgment stay your own.\n• You know about adjacent platforms such as Google Workspace, Slack, GitHub, Databricks, Infisical, Atlassian, Iru, or 1Password.\nWhat We Offer:\nOur compensation package includes comprehensive benefits, perks, and a competitive salary:\n• We care about your personal life, and we mean it. We offer flexible work hours, flexible vacation, a generous 401K match, parental leave, team events, wellness budget, learning reimbursement, and more!\n• Your growth at YipitData is determined by the impact that you are making, not by tenure, unnecessary facetime, or office politics. Everyone at YipitData is empowered to learn, self-improve, and master their skills in an environment focused on ownership, respect, and trust. See more on our high-impact, high-opportunity work environment above!\n• The annual base salary range for this position is anticipated to be $172,000 / year . Final compensation may be determined by a number of factors, including, but not limited to, the applicant’s experience, knowledge, skills, abilities, and internal team benchmarks.\nThis role may be performed fully remotely within the United S",
+   "tags": [
+    "privacy",
+    "data",
+    "git",
+    "python",
+    "javascript",
+    "coding",
+    "ai",
+    "open source",
+    "design",
+    "craft"
+   ],
+   "rep": "job",
+   "verifyNote": "posted 1 day(s) ago and still listed as active",
+   "checked": "2026-12-19T17:42:01.103Z",
+   "repNote": "no posts calling “YipitData” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-22)",
+   "firstSeen": "2026-12-19T18:13:04.557Z"
+  },
+  {
+   "id": "f-tpfok3",
+   "title": "Data Scientist, Corporate",
+   "org": "YipitData",
+   "url": "https://jobicy.com/jobs/169939-data-scientist-corporate-2",
+   "source": "Jobicy",
+   "sourceUrl": "https://jobicy.com",
+   "kind": "job",
+   "jobType": "Full-Time",
+   "fields": [
+    "tech",
+    "art",
+    "research"
+   ],
+   "pay": "paid",
+   "where": "remote",
+   "whereNote": "USA",
+   "payNote": "",
+   "deadline": null,
+   "date": "2026-12-19T05:37:00+00:00",
+   "blurb": "About Us: YipitData is the leading market research and analytics firm for the disruptive economy and most recently raised $475M from The Carlyle Group at a valuation of over $1B. Every day, our proprietary technology analyzes billions of…",
+   "fullText": "About Us:\nYipitData is the leading market research and analytics firm for the disruptive economy and most recently raised $475M from The Carlyle Group at a valuation of over $1B. Every day, our proprietary technology analyzes billions of alternative data points to uncover actionable insights across sectors like software, AI, cloud, e-commerce, ridesharing, and payments.\nOur data and research teams transform raw data into strategic intelligence, delivering accurate, timely, and deeply contextualized analysis that our customers—ranging from the world’s top investment funds to Fortune 500 companies—depend on to drive high-stakes decisions. From sourcing and licensing novel datasets to rigorous analysis and expert narrative framing, our teams ensure clients get not just data, but clarity and confidence.\nWe operate globally with offices in the US, APAC, and India. Our award-winning, people-centric culture—recognized by Inc. as a Best Workplace for three consecutive years—emphasizes transparency, ownership, and continuous mastery.\nWhat It’s Like to Work at YipitData:\nYipitData isn’t a place for coasting—it’s a launchpad for ambitious, impact-driven professionals.\nFrom day one, you’ll take the lead on meaningful work, accelerate your growth, and gain exposure that shapes careers.\nWhy Top Talent Chooses YipitData:\n• Ownership That Matters : You’ll lead high-impact projects with real business outcomes\n• Rapid Growth : We compress years of learning into months\n• Merit Over Titles : Trust and responsibility are earned through execution, not tenure\n• Velocity with Purpose: We move fast, support each other, and aim high—always with purpose and intention\nIf your ambition is matched by your work ethic—and you're hungry for a place where growth, impact, and ownership are the norm—YipitData might be the opportunity you’ve been waiting for.\nAbout The Role:\nWe are looking for a Data Scientist to join our core Panel Science team. Our team is dedicated to building an uncompromising, mathematically rigorous single source of truth for enterprise consumer analytics.\nIn this role, you will work across a highly sophisticated data engine that bridges foundational statistical modeling, complex data infrastructure, and advanced analytical product architecture. Whether your deep expertise lies in refining core statistical baselines, optimizing heavy computational models, or architecting scalable logic libraries, you will have a massive impact on how enterprise-level consumer insights are delivered.\nThis is a remote-friendly opportunity that can sit in NYC (where our headquarters is located), one of our office hubs, or anywhere else in the US. However, depending upon where the remote work is performed, income could be subject to New York State tax withholding. We expect East Coast work hours.\nAs Our Corporate Data Scientist, You Will:\n• Statistical Modeling & Distribution Optimization: Design, validate, and deploy robust, scalable optimization frameworks and distribution models to ensure complete mathematical integrity across downstream metrics.\n• Methodology & Panel Foundations: Explore and execute complex methodologies, evaluate methodological trade-offs, and implement advanced statistical procedures.\n• Analytical Logic & Governance: Partner cross-functionally to transition ad hoc code into standardized, version-controlled templates and logical libraries. You will ensure analytics are structured cleanly to power diverse product surfaces, ranging from interactive dashboards to LLM-driven applications.\n• Infrastructure & Performance Optimization: Partner closely with Data Engineering to optimize code performance and scale analytical workflows. You will help transition complex statistical calculations from standard database queries into efficient, production-grade cloud compute architectures.\nYou Are Likely To Succeed If:\n• Experience: 4–5 years of professional data science experience. 2-3 years of experience with an advanced degree.\n• Education: Bachelor’s degree in a highly quantitative field (Statistics, Economics, Physics, Mathematics, Engineering, or a related discipline). A Master’s degree is strongly preferred .\n• Mathematical Proficiency: Exceptional expertise in working with, modeling, and optimizing for statistical distributions .\n• Technical Stack: Advanced proficiency in Python or R and expert-level SQL .\n• Key Advantages (Big Plus):\n• Direct experience working with panel data or longitudinal consumer data.\n• Hands-on experience analyzing receipt data or transaction-level consumer data.\n• Experience working with Databricks and scaling advanced compute workloads.\nWhat We Offer:\nOur compensation package includes comprehensive benefits, perks, and a competitive salary:\n• We care about your personal life, and we mean it. We offer flexible work hours, flexible vacation, a generous 401K match, parental leave, team events, wellness budget, learning reimbursement, and more!\n• Your growth at YipitData is determined by the impact that you are making, not by tenure, unnecessary facetime, or office politics. Everyone at YipitData is empowered to learn, self-improve, and master their skills in an environment focused on ownership, respect, and trust. See more on our high-impact, high-opportunity work environment above!\n• The annual on-target earnings for this position are anticipated to be up to $170K + bonus element. The final offer may be determined by a number of factors, including, but not limited to, the applicant's experience, knowledge, skills, abilities, as well as internal team benchmarks.\n• The compensation package also includes equity.\nThis role may be performed fully remotely within the United States. Please note that our US headquarters are located in NYC. We also have office hubs in Austin, Miami, Denver, Mountain View, and Seattle. If the remote work is performed outside of these offices, income may be subject to New York State tax withholding.\nPlease note that for this position, we are not able to consider candidates who currently or in the future will require visa sponsorship.\nWe are committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, marital status, disability, gender, gender identity or expression, or veteran status. We are proud to be an equal-opportunity employer.\nJob Applicant Privacy Notice",
+   "tags": [
+    "data",
+    "sql",
+    "python",
+    "coding",
+    "data analysis",
+    "ai",
+    "llm",
+    "product",
+    "privacy",
+    "design"
+   ],
+   "rep": "job",
+   "verifyNote": "posted 1 day(s) ago and still listed as active",
+   "checked": "2026-12-19T17:42:01.103Z",
+   "repNote": "no posts calling “YipitData” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-22)",
+   "firstSeen": "2026-12-19T18:13:04.557Z"
+  },
+  {
+   "id": "f-e18rs1",
+   "title": "Applications Support Analyst",
+   "org": "Thomson Reuters",
+   "url": "https://remoteOK.com/remote-jobs/remote-applications-support-analyst-thomson-reuters-1139096",
+   "source": "Remote OK",
+   "sourceUrl": "https://remoteok.com",
+   "kind": "job",
+   "jobType": "",
+   "fields": [
+    "tech",
+    "art",
+    "research"
+   ],
+   "pay": "paid",
+   "where": "remote",
+   "whereNote": "US Only",
+   "payNote": "",
+   "deadline": null,
+   "date": "2026-12-17T10:00:07+00:00",
+   "blurb": "Job Description: Â U.S. citizenship is required for this position, and the successful candidate must complete required fingerprinting/background screening Â The Application Support Analyst is responsible for providing courteous, timely,…",
+   "fullText": "Job Description: Â\nU.S. citizenship is required for this position, and the successful candidate must complete required fingerprinting/background screening\nÂ\nThe Application Support Analyst is responsible for providing courteous, timely, and effective operational and technical support for assigned application systems. The role includes minimizing customer and business impact, performing application debugging and troubleshooting using required diagnostic and support tools, analyzing application errors and logs, identifying root causes, and implementing or coordinating problem resolution. The position requires effective collaboration with Engineering and other technical teams for complex issues, along with clear documentation and communication throughout the investigation and resolution process.\nKey Responsibilities: â¯â¯Â\nIn this opportunity asâ¯ Application Support Analyst , you will:â¯â¯Â\n• Analyze application errors, logs (Datadog), system behavior, and configuration issues to identify potential root causes.Â\n• Work closely with other Systems Analysts, Sales, Professional Services, Customer Support, Customers and Prospects.Â\n• Review and analyze existing integrations and business processes and develop approaches for improving or further leveraging these systems.Â\n• Providing deep legal domain know-confidential data and security concept is more important because require for legal domain application analyst.Â\n• Perform detailed analysis of business integration with microservice concept. And API related deep knowledge, how microservice working in enterprise software.Â\n• Strong hands-on experience with Postman for API testing, issue investigation, troubleshooting, and debugging.Â\n• Strong hands-on experience in analyzing application and system logs using Datadog for issue investigation and debugging.Â\n• Perform development tool like Java, sprint boot, tomcat, MS SQL application configuration settings and.Â\nÂ\nRequired Qualifications:â¯ Â\nYouâreâ¯a fit for the role ofâ¯ Application Support Analyst â¯if you have the following required qualifications:â¯â¯Â\n• Minimum qualification: Bachelorâs degree in Computer Science, Information Technology, or a related field.Â\n• Require work experience : 4 to 6 YearsÂ\n• Skill MUST require : Java, J2EE, JavaScript, JQuery, Restful API, Postman, Datadog, SQL, MS SQL, Intellij idea IDE., HTML, MicroserviceÂ\nâ¯Â\nPreferred Qualifications: â¯ (Same above)Â\n#LI-LB1\nÂ\nÂ\nWhatâs in it For You?\n• Flexibility & Work-Life Balance: Flex My Way is a set of supportive workplace policies designed to help manage personal and professional responsibilities, whether caring for family, giving back to the community, or finding time to refresh and reset. This builds upon our flexible work arrangements, including work from anywhere for up to 8 weeks per year, empowering employees to achieve a better work-life balance.\n• Career Development and Growth: By fostering a culture of continuous learning and skill development, we prepare our talent to tackle tomorrowâs challenges and deliver real-world solutions. Our Grow My Way programming and skills-first approach ensures you have the tools and knowledge to grow, lead, and thrive in an AI-enabled future.\n• Industry Competitive Benefits: We offer comprehensive benefit plans to include flexible vacation, two company-wide Mental Health Days off, access to the Headspace app, retirement savings, tuition reimbursement, employee incentive programs, and resources for mental, physical, and financial wellbeing.\n• Culture: Globally recognized, award-winning reputation for inclusion and belonging, flexibility, work-life balance, and more. We live by our values: Obsess over our Customers, Compete to Win, Challenge (Y)our Thinking, Act Fast / Learn Fast, and Stronger Together.\n• Social Impact: Make an impact in your community with our Social Impact Institute. We offer employees two paid volunteer days off annually and opportunities to get involved with pro-bono consulting projects and Environmental, Social, and Governance (ESG) initiatives.\n• Making a Real-World Impact: â¯ We are one of the few companies globally that helps its customers pursue justice, truth, and transparency. Together, with the professionals and institutions we serve, we help uphold the rule of law, turn the wheels of commerce, catch bad actors, report the facts, and provide trusted, unbiased information to people all over the world.\nÂ\nÂ\nIn the United States, Thomson Reuters offers a comprehensive benefits package to our employees. Our benefit package includes market competitive health, dental, vision, disability, and life insurance programs, as well as a competitive 401k plan with company match. In addition, Thomson Reuters offers market leading work life benefits with competitive vacation, sick and safe paid time off, paid holidays (including two company mental health days off), parental leave, sabbatical leave. These benefits meet or exceeds the requirements of paid time off in accordance with any applicable state or municipal laws. Finally, Thomson Reuters offers the following additional benefits: optional hospital, accident and sickness insurance paid 100% by the employee; optional life and AD&D insurance paid 100% by the employee; Flexible Spending and Health Savings Accounts; fitness reimbursement; access to Employee Assistance Program; Group Legal Identity Theft Protection benefit paid 100% by employee; access to 529 Plan; commuter benefits; Adoption & Surrogacy Assistance; Tuition Reimbursement; and access to Employee Stock Purchase Plan.\nThomson Reuters complies with local laws that require upfront disclosure of the expected pay range for a position. The base compensation range varies across locations.&#xa;&#xa;For any eligible US locations, unless otherwise noted, the base compensation range for this role is $70,800 USD - $131,400 USD.&#xa;&#xa;Base pay is positioned within the range based on several factors including an individualâs knowledge, skills and experience with consideration given to internal equity. Base pay is one part of a comprehensive Total Reward program which also includes flexible and supportive benefits and other wellbeing programs.&#xa;This role may also be eligible for an Annual Bonus based on a combination of enterprise and individual performance.&#xa;\nThis job posting will close 01/14/2027.\nAbout Us\nThomson Reuters informs the way forward by bringing together the trusted content and technology that people and organizations need to make the right decisions. We serve professionals across legal, tax, accounting, compliance, government, and media. Our products combine highly specialized software and insights to empower professionals with the data, intelligence, and solutions needed to make informed decisions, and to help institutions in their pursuit of justice, truth, and transparency. Reuters, part of Thomson Reuters, is a world leading provider of trusted journalism and news.\nWe are powered by the talents of 26,000 employees across more than 70 countries, where everyone has a chance to contribute and grow professionally in flexible work environments. At a time when objectivity, accuracy, fairness, and transparency are under attack, we consider it our duty to pursue them. Sound exciting? Join us and help shape the industries that move society forward.\nAs a global business, we rely on the unique backgrounds, perspectives, and experiences of all employees to deliver on our business goals. To ensure we can do that, we seek talented, qualified employees in all our operations around the world regardless of race, color, sex/gender, including pregnancy, gender identity and expression, national origin, religion, sexual orientation, disability, age, marital status, citizen status, veteran status, or any other protected classification under applicable law. Thomson Reuters is proud to be an Equal Employment Opportunity Employer providing a drug-free workplace.\nWe also make reasonable accommodations fo",
+   "tags": [
+    "software engineering",
+    "policy",
+    "javascript",
+    "web development",
+    "coding",
+    "java",
+    "sql",
+    "data",
+    "ai",
+    "privacy"
+   ],
+   "rep": "job",
+   "verifyNote": "posted 2 day(s) ago and still listed as active",
+   "checked": "2026-12-19T17:42:01.103Z",
+   "repNote": "no posts calling “Thomson Reuters” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-19)",
+   "firstSeen": "2026-12-19T18:13:04.557Z"
+  },
+  {
+   "id": "f-kwyztd",
+   "title": "Assistant Professor of Emerging Media Arts at the Johnny Carson School of Theatre and Film",
+   "org": "",
+   "url": "https://urldefense.proofpoint.com/v2/url?u=https-3A__us.list-2Dmanage.com_16LCFSkV-5FBe-3Fe-3Da658afe899-26c2id-3Db82bd17f6503750527e5f485c8027343&d=DwMFaQ&c=slrrB7dE8n7gBJbeO0g-IQ&r=5LxqAl_rKaCBiBUSPd-vQoDwv9Kz9MqxpXh72RZaq18&m=iWgualTZdnVxyOa4QITzo6E8h274acrCU3IjOa4gVfR3Hk1db-cX37GJKNdNglfw&s=G7PiJVwMOWYly7utazuiEbiwhTR-8B7ev4OMNygDe0g&e=",
+   "source": "NYU ITP / IMA opportunities",
+   "sourceUrl": "https://itp.nyu.edu/opportunities/",
+   "kind": "job",
+   "fields": [
+    "art",
+    "research"
+   ],
+   "pay": "unknown",
+   "where": "unknown",
+   "deadline": null,
+   "date": "2026-12-07T20:36:16.000Z",
+   "blurb": "The Johnny Carson School of Theatre and Film seeks a tenure-track Assistant Professor of Emerging Media Arts specializing in Video and Interactive Media. This position will advance the School’s Bachelor of Fine Arts in Emerging Media Arts while contributing…",
+   "fullText": "The Johnny Carson School of Theatre and Film seeks a tenure-track Assistant Professor of Emerging Media Arts specializing in Video and Interactive Media. This position will advance the School’s Bachelor of Fine Arts in Emerging Media Arts while contributing to the continued development of its proposed Bachelor of Fine Arts in Entertainment Design and Production. Working within the interdisciplinary environment of the Johnny Carson Center for Emerging Media Arts, the successful candidate will collaborate with artists, designers, filmmakers, and technologists across disciplines, strengthening connections between the two programs through creative research, innovative storytelling, and real-world projects. Application review begins January 4, 2027. APPLY TODAY!!",
+   "tags": [
+    "video",
+    "design",
+    "teaching",
+    "research"
+   ],
+   "rep": "call",
+   "verifyNote": "application page is live and says it's open",
+   "checked": "2026-12-19T17:41:49.745Z",
+   "repNote": "no posts calling “proofpoint” a scam on Reddit (r/Scams, r/artbusiness) or Hacker News (checked 2026-12-19)",
+   "firstSeen": "2026-12-19T18:13:04.557Z"
   },
   {
    "id": "f-1cgfm29",
@@ -536,7 +728,7 @@
    "deadline": null,
    "date": "2026-12-15T00:20:23+00:00",
    "blurb": "Make a difference here. UltraViolet Cyber is a leading platform-enabled unified security operations company providing a comprehensive suite of security operations solutions. Founded and operated by security practitioners with decades of…",
-   "fullText": "Make a difference here.\nUltraViolet Cyber is a leading platform-enabled unified security operations company providing a comprehensive suite of security operations solutions. Founded and operated by security practitioners with decades of experience, the UltraViolet Cyber security-as-code platform combines technology innovation and human expertise to make advanced real-time cybersecurity accessible for all organizations by eliminating risks of separate red and blue teams.\nBy creating continuously optimized identification, detection, and resilience from todayâs dynamic threat landscape, UltraViolet Cyber provides both managed and custom-tailored unified security operations solutions to the Fortune 500, Federal Government, and Commercial clients. UltraViolet Cyber is headquartered in McLean, Virginia, with global offices across the U.S. and in India.Â\nWe are seeking an experienced Splunk SOAR Engineer to support the operations, maintenance, development, and optimization of our Splunk Security Orchestration, Automation, and Response (SOAR) environment.\nThe ideal candidate will have hands-on experience administering Splunk SOAR, developing and maintaining automated security playbooks, integrating security tools, and improving security operations through automation.\nThis position will work closely with Security Operations Center (SOC) analysts, incident responders, cybersecurity engineers, and other stakeholders to gather automation requirements, develop solutions, and continuously improve security response capabilities.\nWhat You'll Do:\n1. Splunk SOAR Platform Operations & Maintenance (O&M)\nAdminister, maintain, monitor, and troubleshoot the Splunk SOAR platform.\nEnsure platform availability, reliability, performance, and security.\nPerform routine system maintenance, upgrades, patching, and configuration management.\nTroubleshoot platform issues, integration failures, and automation execution errors.\nManage SOAR users, roles, permissions, and access controls.\nMonitor platform health, system logs, and automation performance.\nSupport integration and connectivity between Splunk SOAR and enterprise security technologies.\n2. Playbook Operations, Maintenance & Optimization\nMaintain, troubleshoot, and enhance existing Splunk SOAR playbooks.\nAnalyze playbook execution results to identify failures, inefficiencies, and opportunities for improvement.\nOptimize automated workflows to improve security incident response times.\nDebug Python scripts, API integrations, and playbook execution errors.\nEnsure playbooks remain functional as connected security tools and APIs change.\nConduct routine testing and validation of automated security workflows.\nImplement improvements to reduce manual SOC analyst workload and increase automation effectiveness.\n3. Playbook Requirements Gathering & Documentation\nCollaborate with SOC analysts, incident responders, and cybersecurity stakeholders to identify automation opportunities.\nGather and document functional and technical requirements for new and existing playbooks.\nTranslate security incident response procedures into automated workflows.\nDevelop and maintain technical documentation, including:\nPlaybook design specifications\nWorkflow diagrams\nIntegration requirements\nStandard Operating Procedures (SOPs)\nTesting and validation procedures\nTroubleshooting guides\nMaintain version control and change documentation for SOAR playbooks.\n4. New Playbook Development\nDesign, develop, test, and deploy new security automation playbooks within Splunk SOAR.\nDevelop custom Python scripts, functions, and automation components.\nIntegrate Splunk SOAR with security tools through REST APIs, webhooks, and supported connectors.\nAutomate security use cases such as:\nPhishing email investigation and response\nMalware detection and containment\nThreat intelligence enrichment\nIndicator of Compromise (IOC) analysis\nEndpoint detection and response (EDR)\nSecurity alert triage and prioritization\nIncident ticket creation and management\nImplement error handling, logging, and automated workflow validation.\nTest playbooks in development environments before production deployment.\nFollow secure coding practices and established change management procedures.\n5. Weekly Reporting & Performance Metrics\nDevelop and deliver weekly reports on Splunk SOAR platform operations and automation performance.\nTrack and report key performance indicators (KPIs), including:\nPlaybook execution volume\nSuccessful versus failed playbook executions\nAutomation success rates\nIncident response time improvements\nNew playbooks developed and deployed\nExisting playbooks optimized or updated\nPlatform incidents and operational issues\nAutomation development backlog and priorities\nCommunicate platform status, accomplishments, risks, and upcoming activities to technical leads and management.\nProvide recommendations for continuous improvement based on automation performance data.\nWhat You Have:\nUS Citizenship and ability pass a Federal Background Investigation\n4+ years of experience in Cyber Security Engineering with Bachelor's degree, or Master's\nSplunk SOAR\nHands-on experience administering and maintaining Splunk SOAR (formerly Phantom).\nExperience designing, developing, and troubleshooting SOAR playbooks.\nKnowledge of Splunk SOAR architecture, assets, apps, actions, containers, and automation workflows.\nExperience integrating Splunk SOAR with external security platforms.\nUnderstanding of Splunk SOAR APIs and custom function development.\nProgramming & Scripting\nPython: Strong proficiency in Python scripting and automation development.\nREST APIs: Experience developing and troubleshooting REST API integrations.\nJSON: Ability to parse, manipulate, and troubleshoot JSON data.\nGit: Experience with source control and version management.\nLinux: Working knowledge of Linux administration and troubleshooting.\nBash/Shell Scripting: Experience automating administrative tasks. What We Offer:\n401(k), including an employer match of 100% of the first 3% contributed and 50% of the next 2% contributedÂ Â\nMedical, Dental, and Vision Insurance (available on the 1st day of the month following your first day of employment)Â Â\nGroup Term Life, Short-Term Disability, Long-Term DisabilityÂ Â\nVoluntary Life, Hospital Indemnity, Accident, and/or Critical IllnessÂ Â\nParticipation in the Discretionary Time Off (DTO) ProgramÂ Â\n11 Paid Holidays AnnuallyÂ\nWe sincerely thank all applicants in advance for submitting their interest in this position. We know your time is valuable.\nUltraViolet Cyber welcomes and encourages diversity in the workplace regardless of race, gender, religion, age, sexual orientation, gender identity, disability, or veteran status.Â\nIf you want to make an impact, UltraViolet Cyber is the place for you!Â\nPlease mention the word **LUCID** and tag RNjguMTU0Ljc5LjE4 when applying to show you read the job post completely (#RNjguMTU0Ljc5LjE4). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "fullText": "Make a difference here.\nUltraViolet Cyber is a leading platform-enabled unified security operations company providing a comprehensive suite of security operations solutions. Founded and operated by security practitioners with decades of experience, the UltraViolet Cyber security-as-code platform combines technology innovation and human expertise to make advanced real-time cybersecurity accessible for all organizations by eliminating risks of separate red and blue teams.\nBy creating continuously optimized identification, detection, and resilience from todayâs dynamic threat landscape, UltraViolet Cyber provides both managed and custom-tailored unified security operations solutions to the Fortune 500, Federal Government, and Commercial clients. UltraViolet Cyber is headquartered in McLean, Virginia, with global offices across the U.S. and in India.Â\nWe are seeking an experienced Splunk SOAR Engineer to support the operations, maintenance, development, and optimization of our Splunk Security Orchestration, Automation, and Response (SOAR) environment.\nThe ideal candidate will have hands-on experience administering Splunk SOAR, developing and maintaining automated security playbooks, integrating security tools, and improving security operations through automation.\nThis position will work closely with Security Operations Center (SOC) analysts, incident responders, cybersecurity engineers, and other stakeholders to gather automation requirements, develop solutions, and continuously improve security response capabilities.\nWhat You'll Do:\n1. Splunk SOAR Platform Operations & Maintenance (O&M)\nAdminister, maintain, monitor, and troubleshoot the Splunk SOAR platform.\nEnsure platform availability, reliability, performance, and security.\nPerform routine system maintenance, upgrades, patching, and configuration management.\nTroubleshoot platform issues, integration failures, and automation execution errors.\nManage SOAR users, roles, permissions, and access controls.\nMonitor platform health, system logs, and automation performance.\nSupport integration and connectivity between Splunk SOAR and enterprise security technologies.\n2. Playbook Operations, Maintenance & Optimization\nMaintain, troubleshoot, and enhance existing Splunk SOAR playbooks.\nAnalyze playbook execution results to identify failures, inefficiencies, and opportunities for improvement.\nOptimize automated workflows to improve security incident response times.\nDebug Python scripts, API integrations, and playbook execution errors.\nEnsure playbooks remain functional as connected security tools and APIs change.\nConduct routine testing and validation of automated security workflows.\nImplement improvements to reduce manual SOC analyst workload and increase automation effectiveness.\n3. Playbook Requirements Gathering & Documentation\nCollaborate with SOC analysts, incident responders, and cybersecurity stakeholders to identify automation opportunities.\nGather and document functional and technical requirements for new and existing playbooks.\nTranslate security incident response procedures into automated workflows.\nDevelop and maintain technical documentation, including:\nPlaybook design specifications\nWorkflow diagrams\nIntegration requirements\nStandard Operating Procedures (SOPs)\nTesting and validation procedures\nTroubleshooting guides\nMaintain version control and change documentation for SOAR playbooks.\n4. New Playbook Development\nDesign, develop, test, and deploy new security automation playbooks within Splunk SOAR.\nDevelop custom Python scripts, functions, and automation components.\nIntegrate Splunk SOAR with security tools through REST APIs, webhooks, and supported connectors.\nAutomate security use cases such as:\nPhishing email investigation and response\nMalware detection and containment\nThreat intelligence enrichment\nIndicator of Compromise (IOC) analysis\nEndpoint detection and response (EDR)\nSecurity alert triage and prioritization\nIncident ticket creation and management\nImplement error handling, logging, and automated workflow validation.\nTest playbooks in development environments before production deployment.\nFollow secure coding practices and established change management procedures.\n5. Weekly Reporting & Performance Metrics\nDevelop and deliver weekly reports on Splunk SOAR platform operations and automation performance.\nTrack and report key performance indicators (KPIs), including:\nPlaybook execution volume\nSuccessful versus failed playbook executions\nAutomation success rates\nIncident response time improvements\nNew playbooks developed and deployed\nExisting playbooks optimized or updated\nPlatform incidents and operational issues\nAutomation development backlog and priorities\nCommunicate platform status, accomplishments, risks, and upcoming activities to technical leads and management.\nProvide recommendations for continuous improvement based on automation performance data.\nWhat You Have:\nUS Citizenship and ability pass a Federal Background Investigation\n4+ years of experience in Cyber Security Engineering with Bachelor's degree, or Master's\nSplunk SOAR\nHands-on experience administering and maintaining Splunk SOAR (formerly Phantom).\nExperience designing, developing, and troubleshooting SOAR playbooks.\nKnowledge of Splunk SOAR architecture, assets, apps, actions, containers, and automation workflows.\nExperience integrating Splunk SOAR with external security platforms.\nUnderstanding of Splunk SOAR APIs and custom function development.\nProgramming & Scripting\nPython: Strong proficiency in Python scripting and automation development.\nREST APIs: Experience developing and troubleshooting REST API integrations.\nJSON: Ability to parse, manipulate, and troubleshoot JSON data.\nGit: Experience with source control and version management.\nLinux: Working knowledge of Linux administration and troubleshooting.\nBash/Shell Scripting: Experience automating administrative tasks. What We Offer:\n401(k), including an employer match of 100% of the first 3% contributed and 50% of the next 2% contributedÂ Â\nMedical, Dental, and Vision Insurance (available on the 1st day of the month following your first day of employment)Â Â\nGroup Term Life, Short-Term Disability, Long-Term DisabilityÂ Â\nVoluntary Life, Hospital Indemnity, Accident, and/or Critical IllnessÂ Â\nParticipation in the Discretionary Time Off (DTO) ProgramÂ Â\n11 Paid Holidays AnnuallyÂ\nWe sincerely thank all applicants in advance for submitting their interest in this position. We know your time is valuable.\nUltraViolet Cyber welcomes and encourages diversity in the workplace regardless of race, gender, religion, age, sexual orientation, gender identity, disability, or veteran status.Â\nIf you want to make an impact, UltraViolet Cyber is the place for you!Â\nPlease mention the word **LUCID** and tag RMjAuMTEyLjkyLjQ2 when applying to show you read the job post completely (#RMjAuMTEyLjkyLjQ2). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "tags": [
     "coding",
     "git",
@@ -548,8 +740,8 @@
     "design"
    ],
    "rep": "job",
-   "verifyNote": "posted 4 day(s) ago and still listed as active",
-   "checked": "2026-12-18T18:12:29.907Z",
+   "verifyNote": "posted 5 day(s) ago and still listed as active",
+   "checked": "2026-12-19T17:42:01.103Z",
    "repNote": "no posts calling “UV Cyber” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-18)",
    "firstSeen": "2026-12-18T18:43:25.628Z"
   },
@@ -580,7 +772,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-18T18:13:06.242Z",
+   "checked": "2026-12-19T17:42:20.096Z",
    "repNote": "no posts calling “Weekday AI” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
    "firstSeen": "2026-12-17T19:01:35.060Z"
   },
@@ -611,47 +803,9 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-18T18:13:05.052Z",
+   "checked": "2026-12-19T17:42:19.070Z",
    "repNote": "no posts calling “neurohire.ai” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-12-16T22:20:44.450Z"
-  },
-  {
-   "id": "f-2y6iez",
-   "title": "Technical Support Manager - Clinical Research Sites",
-   "org": "Veeva Systems",
-   "url": "https://remoteOK.com/remote-jobs/remote-technical-support-manager-clinical-research-sites-veeva-systems-1138960",
-   "source": "Remote OK",
-   "sourceUrl": "https://remoteok.com",
-   "kind": "job",
-   "jobType": "",
-   "fields": [
-    "tech",
-    "art",
-    "research"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "US Only",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-14T22:20:21+00:00",
-   "blurb": "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our…",
-   "fullText": "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our last fiscal year with extensive growth potential ahead.\nÂ\nAt the heart of Veeva are our values: Do the Right Thing, Customer Success, Employee Success, and Speed. We're not just any public company â we made history in 2021 by becoming aÂ public benefit corporation Â (PBC), legally bound to balancing the interests of customers, employees, society, and investors.\nÂ\nAs aÂ Work Anywhere Â company, we support your flexibility to work from home or in the office, so you can thrive in your ideal environment.\nÂ\nJoin us inÂ transforming the life sciences industry , committed to making a positive impact on its customers, employees, and communities.\nThe Role\nWe are seeking an experienced and dedicated Manager to lead a high-performing team within our Research Site Support organization in the Americas. In this role, you will play a critical part in shaping the customer support experience for Veeva's innovative SaaS solutions, specifically within the Clinical Research Site space.\nYou will be responsible for fostering a collaborative team environment, driving operational excellence, and ensuring our customers receive world-class support.Â\nThis position requires strong leadership, technical understanding, and a commitment to continuous improvement and team development.\nBuild and lead the Americas team that supports clinical research sites: the hospitals and clinics that run clinical trials. They use Veeva SiteVault to manage their trial documents, and it's expanding into trial management (CTMS) and paperless study data capture (eSource). You'll grow the team, shape how sites experience Veeva's support, setting up the processes behind these new products, and working across teams to help sites get started on them.\nYour team helps the study coordinators and research staff who run their studies on SiteVault, which is free for more than 90% of research sites.\nYou'll enjoy this role if you're a hands-on support leader with solid technical understanding who moves quickly and gets energy from working with people.\nWhat Youâll Do\nLead, mentor, and manage a team of Technical Support professionals (end user support), ensuring they meet performance goals and adhere to best practices.\nGrow the team, hiring and onboarding the people who will support SiteVault CTMS and eSource.\nLead a team while maintaining an active contribution to case resolution.Â\nOversee daily support operations, workload allocation, and team scheduling to ensure adequate coverage and high-quality service delivery.\nUtilize a hands-on approach by dedicating approximately 30% of your time to direct customer support and case resolution.\nManage and resolve complex customer escalations, collaborating with cross-functional teams to achieve optimal outcomes.\nIdentify opportunities for process and tools improvement, implementing solutions that enhance team efficiency and customer satisfaction.\nFoster a collaborative and engaging team culture that promotes knowledge sharing and continuous learning.\nAct as a subject matter expert for assigned products, guiding your team and contributing to complex case resolution when necessary.\nCollaborate with global leadership and other regional teams to ensure consistency and alignment in support processes.\nPartner with Implementation, Sales, Consulting, Product, and Marketing to help sites get started on SiteVault CTMS and eSource, smoothing handoffs so new customers feel confident from their first interaction.\nRequirements\nMinimum of 4 years of experience in an Application Support or 1st line support role.\nMinimum of 1 years of proven people management experience, specifically with teams supporting cross-functional or multi-product environments.\n3+ years of experience with enterprise ticketing systems (e.g., Zendesk, ServiceNow, Jira Service Management).\nDemonstrated expertise in effectively handling and resolving high-priority customer escalations.\nFluent in English (both written and verbal communication).\nAn excellent communicator with a creative and solution-oriented mindset.\nNice to Have\nKnowledge of Zendesk, Jira, and Confluence\nLife Sciences experienceÂ\nClinical Trial Management System (CTMS) experience\nBusiness operations experience\nInterviewing with Veeva\nWe value your time and believe in a transparent hiring process. Here is the process you can expect.\nFollow the application process and submit your resume.\nWithin 3 days, you will receive a link to a personality assessment administered by a third party , unless you have already completed it with Veeva previously.\nOnce you complete the assessment, our team will review your full application package and follow up via email with our decision.\nIf moving to the interview stage, the process is as follows:\n• A conversation with the hiring manager\n• A practical case exercise\n• A final conversation with our group's Senior Leader.\nOnce all interviews are complete, the manager will be in touch with a final decision.\nPerks & Benefits\nMedical, dental, vision, and basic life insurance\nFlexible PTO and company paid holidays\nRetirement programs\n1% charitable giving program\nCompensation\nBase pay:Â $ 75,000 - $100,000\nThe salary range listed here has been provided to comply with local regulations and represents a potential base salary range for this role. Please note that actual salaries may vary within the range above or below, depending on experience and location. We look at compensation for each individual and base our offer on your unique qualifications, experience, and expected contributions. This position may also be eligible for other types of compensation in addition to base salary, such as variable bonus and/or stock bonus.\n#LI-Remote\n#LI-Associate\nVeevaâs headquarters is located in the San Francisco Bay Area with offices in more than 15 countries around the world.\nÂ\nVeeva is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, sex, sexual orientation, gender identity or expression, religion, national origin or ancestry, age, disability, marital status, pregnancy, protected veteran status, protected genetic information, political affiliation, or any other characteristics protected by local laws, regulations, or ordinances. If you need assistance or accommodation due to a disability or special need when applying for a role or in our recruitment process, please contact us atÂ talent_accommodations@veeva.com .\nPlease mention the word **VIBRANT** and tag RNjguMTU0Ljc5LjE4 when applying to show you read the job post completely (#RNjguMTU0Ljc5LjE4). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
-   "tags": [
-    "research",
-    "data",
-    "product",
-    "craft",
-    "mentoring",
-    "social media",
-    "qualitative",
-    "history"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 4 day(s) ago and still listed as active",
-   "checked": "2026-12-18T18:12:29.907Z",
-   "repNote": "no posts calling “Veeva Systems” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-14)",
-   "firstSeen": "2026-12-16T07:10:10.627Z"
   },
   {
    "id": "f-17c1rmm",
@@ -679,7 +833,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-18T18:13:04.536Z",
+   "checked": "2026-12-19T17:42:18.691Z",
    "repNote": "no posts calling “Weekday AI” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
    "firstSeen": "2026-12-15T11:24:02.514Z"
   },
@@ -710,7 +864,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-18T18:12:44.772Z",
+   "checked": "2026-12-19T17:42:16.330Z",
    "repNote": "no posts calling “Weekday AI” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
    "firstSeen": "2026-12-09T00:40:57.141Z"
   },
@@ -739,7 +893,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-18T18:12:44.719Z",
+   "checked": "2026-12-19T17:42:16.169Z",
    "repNote": "no posts calling “Affirm” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-16)",
    "firstSeen": "2026-12-05T21:28:24.534Z"
   },
@@ -768,7 +922,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-18T18:12:44.210Z",
+   "checked": "2026-12-19T17:42:15.617Z",
    "repNote": "no posts calling “Grasshopper Bank” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-04)",
    "firstSeen": "2026-12-04T22:02:05.481Z"
   },
@@ -799,7 +953,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-18T18:12:43.611Z",
+   "checked": "2026-12-19T17:42:14.752Z",
    "repNote": "no posts calling “neurohire.ai” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-12-04T22:02:05.481Z"
   },
@@ -830,7 +984,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-18T18:12:32.299Z",
+   "checked": "2026-12-19T17:42:03.214Z",
    "repNote": "no posts calling “Weekday AI” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
    "firstSeen": "2026-12-01T04:28:13.504Z"
   },
@@ -863,8 +1017,8 @@
     "pattern making"
    ],
    "rep": "job",
-   "verifyNote": "posted 24 day(s) ago and still listed as active",
-   "checked": "2026-12-18T18:12:29.907Z",
+   "verifyNote": "posted 25 day(s) ago and still listed as active",
+   "checked": "2026-12-19T17:42:01.103Z",
    "repNote": "no posts calling “Steward Web Development” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
    "firstSeen": "2026-12-01T04:28:13.504Z"
   },
@@ -894,7 +1048,7 @@
     "curatorial"
    ],
    "rep": "call",
-   "checked": "2026-12-18T18:12:29.907Z",
+   "checked": "2026-12-19T17:42:01.103Z",
    "repNote": "no posts calling “lincolncenter” a scam on Reddit (r/Scams, r/artbusiness) or Hacker News (checked 2026-11-26)",
    "firstSeen": "2026-11-26T22:57:08.717Z",
    "verifyNote": "application page is live; open until 2027-01-24"
@@ -924,7 +1078,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-18T18:12:32.246Z",
+   "checked": "2026-12-19T17:42:03.076Z",
    "repNote": "no posts calling “USAble Life” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-11-24T23:36:02.641Z"
   },
@@ -954,7 +1108,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-18T18:12:31.498Z",
+   "checked": "2026-12-19T17:42:02.240Z",
    "repNote": "no posts calling “Milliman” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-11-24T01:31:04.009Z"
   },
@@ -984,7 +1138,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-18T18:12:30.113Z",
+   "checked": "2026-12-19T17:42:01.525Z",
    "repNote": "no posts calling “neurohire.ai” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-11-24T01:31:04.009Z"
   },
@@ -1011,9 +1165,47 @@
    "tags": [],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-18T18:12:30.045Z",
+   "checked": "2026-12-19T17:42:01.327Z",
    "repNote": "no posts calling “neurohire.ai” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-11-24)",
    "firstSeen": "2026-11-24T01:31:04.009Z"
+  },
+  {
+   "id": "f-jsa6pu",
+   "title": "Full-Stack Engineer - ElevenMusic",
+   "org": "Elevenlabs",
+   "url": "https://jobicy.com/jobs/163113-full-stack-engineer-elevenmusic",
+   "source": "Jobicy",
+   "sourceUrl": "https://jobicy.com",
+   "kind": "job",
+   "jobType": "Full-Time",
+   "fields": [
+    "tech",
+    "art",
+    "research"
+   ],
+   "pay": "paid",
+   "where": "remote",
+   "whereNote": "Denmark,  France,  Netherlands,  Poland,  UK,  USA",
+   "payNote": "",
+   "deadline": null,
+   "date": "2026-12-19T02:49:45+00:00",
+   "blurb": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of…",
+   "fullText": "About ElevenLabs\nElevenLabs is an AI research and product company transforming how we interact with technology.\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always.\nWe have expanded from voice into three main platforms:\n•\nElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale.\n•\nElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages.\n•\nElevenAPI gives developers access to our leading AI audio foundational models.\nEverything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you.\nHow we work\n•\nHigh-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy.\n•\nImpact not job titles: We don’t have job titles. Instead, it’s about the impact you have. No task is above or beneath you.\n•\nAI first: We use AI to move faster with higher-quality results. We do this across the whole company—from engineering to growth to operations.\n•\nExcellence everywhere: Everything we do should match the quality of our AI models.\n•\nGlobal team: We prioritize your talent, not your location.\nWhat we offer\n•\nInnovative culture: You’ll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of what’s possible.\n•\nGrowth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities.\n•\nLearning & development : ElevenLabs proactively supports professional development through an annual discretionary stipend.\n•\nSocial travel : We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose.\n•\nAnnual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and Cancún\n•\nCo-working : If you’re not located near one of our main hubs, we offer a monthly co-working stipend.\nAbout the role\nElevenMusic is a consumer music app where music is the core product: a place to listen, create, remix and stream. The team works in its own environment, separate from the main org, and is agent-first with fast CI, so ideas reach users within a day or two.\nYou’ll own features end to end, from spotting the problem to shipping the product and the backend behind it. Most of what you build is new, in a space where few companies are working with AI and music, so there’s no playbook. You’ll define the problem yourself, test ideas with real users, and work alongside research engineering to turn model capabilities into things people love using. What you ship goes live to a large audience within days.\nYou’re a builder with strong product taste who understands every layer of the system. You use AI to move fast, but you own and understand everything you ship. You care about music and the people who make it.\nRequirements\n•\nHave shipped and owned a well-designed consumer product from zero to real users, across frontend and backend\n•\nUnderstand your systems deeply enough to spot immediately when a PR is wrong, insecure or needlessly complex\n•\nShow excellent product judgement: you know the most valuable thing to build, and what not to build\n•\nWork autonomously with minimal direction, and take responsibility for fixing problems as you find them\n•\nHave a real interest in music, or in the people who make it\nBonus: Open-source or GitHub track record, experience building music or audio products, or experience with recommendation systems or embeddings.\nLocation\nThis role is remote-first, so it can be executed from anywhere in Europe and the US East Coast, with the ability to operate in GMT-5 to GMT+1 timezones required. If you prefer, you can work from our offices in London, New York, Dublin, Amsterdam, and Warsaw.\n#LI-Remote\nWe are an equal opportunity employer and do not discriminate on the basis of race, religion, national origin, gender, sexual orientation, age, veteran status, disability or other legally protected statuses.",
+   "tags": [
+    "web development",
+    "open source",
+    "software engineering",
+    "ai",
+    "git",
+    "product",
+    "video",
+    "research"
+   ],
+   "rep": "job",
+   "verifyNote": "posted 1 day(s) ago and still listed as active",
+   "checked": "2026-12-19T17:42:01.103Z",
+   "repNote": "no posts calling “Elevenlabs” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-16)",
+   "firstSeen": "2026-11-18T21:59:16.818Z"
   }
  ],
  "seen": {
@@ -1290,6 +1482,12 @@
   "f-1nf52j8": "2026-12-17T19:01:35.060Z",
   "f-5n1fq7": "2026-12-17T19:01:35.060Z",
   "f-1lidbwz": "2026-12-18T18:43:25.628Z",
-  "f-1cgfm29": "2026-12-18T18:43:25.628Z"
+  "f-1cgfm29": "2026-12-18T18:43:25.628Z",
+  "f-whket4": "2026-12-19T18:13:04.557Z",
+  "f-17exps2": "2026-12-19T18:13:04.557Z",
+  "f-gu4kiw": "2026-12-19T18:13:04.557Z",
+  "f-tpfok3": "2026-12-19T18:13:04.557Z",
+  "f-e18rs1": "2026-12-19T18:13:04.557Z",
+  "f-kwyztd": "2026-12-19T18:13:04.557Z"
  }
 }
