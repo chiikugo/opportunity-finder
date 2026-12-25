@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:36:42.144Z",
+ "updated": "2026-12-25T19:23:10.527Z",
  "sources": [
   {
    "name": "NYU ITP / IMA opportunities",
@@ -59,13 +59,13 @@
    "name": "Remote OK",
    "url": "https://remoteok.com",
    "ok": true,
-   "count": 75
+   "count": 78
   },
   {
    "name": "SimplifyJobs new-grad list",
    "url": "https://github.com/SimplifyJobs/New-Grad-Positions",
    "ok": true,
-   "count": 91
+   "count": 93
   }
  ],
  "programs": {
@@ -89,17 +89,17 @@
      "location": "London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA"
     }
    ],
-   "checked": "2026-12-24T19:34:12.475Z"
+   "checked": "2026-12-25T19:21:46.449Z"
   },
   "outreachy": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-24T19:34:12.806Z"
+   "checked": "2026-12-25T19:21:46.777Z"
   },
   "gsoc": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-24T19:34:12.956Z"
+   "checked": "2026-12-25T19:21:46.971Z"
   },
   "mlh-fellowship": {
    "open": true,
@@ -111,7 +111,7 @@
      "url": "https://fellowship.mlh.com/"
     }
    ],
-   "checked": "2026-12-24T19:34:13.599Z"
+   "checked": "2026-12-25T19:21:47.415Z"
   },
   "codepath-instructor": {
    "open": true,
@@ -123,57 +123,57 @@
      "location": "Remote, United States"
     }
    ],
-   "checked": "2026-12-24T19:34:13.652Z"
+   "checked": "2026-12-25T19:21:47.470Z"
   },
   "venture-for-america": {
    "open": false,
    "reason": "page didn't load for our check (fetch failed)",
-   "checked": "2026-12-24T19:34:15.867Z"
+   "checked": "2026-12-25T19:21:49.634Z"
   },
   "techcongress": {
    "open": false,
    "reason": "page says it's closed",
-   "checked": "2026-12-24T19:34:16.010Z"
+   "checked": "2026-12-25T19:21:49.873Z"
   },
   "loc-junior-fellows": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-12-24T19:34:16.057Z"
+   "checked": "2026-12-25T19:21:49.923Z"
   },
   "smithsonian-internships": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-12-24T19:34:16.057Z"
+   "checked": "2026-12-25T19:21:49.923Z"
   },
   "fulbright": {
    "open": false,
    "reason": "page says it's closed",
-   "checked": "2026-12-24T19:34:16.381Z"
+   "checked": "2026-12-25T19:21:50.275Z"
   },
   "craft-research-fund": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-24T19:34:16.494Z"
+   "checked": "2026-12-25T19:21:50.397Z"
   },
   "warhol-arts-writers": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-24T19:34:16.999Z"
+   "checked": "2026-12-25T19:21:50.903Z"
   },
   "pasold": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-12-24T19:34:16.999Z"
+   "checked": "2026-12-25T19:21:50.903Z"
   },
   "met-costume-institute": {
    "open": false,
    "reason": "page didn't load for our check (429)",
-   "checked": "2026-12-24T19:34:17.184Z"
+   "checked": "2026-12-25T19:21:51.029Z"
   },
   "arttable-fellowship": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-12-24T19:34:17.291Z"
+   "checked": "2026-12-25T19:21:51.125Z"
   },
   "processing-fellowship": {
    "open": true,
@@ -185,37 +185,37 @@
      "url": "https://processingfoundation.org/programs/open-calls/"
     }
    ],
-   "checked": "2026-12-24T19:34:17.460Z"
+   "checked": "2026-12-25T19:21:51.321Z"
   },
   "eyebeam-agency": {
    "open": false,
    "reason": "deadline has passed",
-   "checked": "2026-12-24T19:34:17.784Z"
+   "checked": "2026-12-25T19:21:51.655Z"
   },
   "solitude-web-residencies": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-12-24T19:34:17.785Z"
+   "checked": "2026-12-25T19:21:51.655Z"
   },
   "lacma-art-tech": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-24T19:34:17.893Z"
+   "checked": "2026-12-25T19:21:51.784Z"
   },
   "rhizome-microgrants": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-12-24T19:34:18.001Z"
+   "checked": "2026-12-25T19:21:51.874Z"
   },
   "creative-capital": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-24T19:34:18.205Z"
+   "checked": "2026-12-25T19:21:52.020Z"
   },
   "fashion-trust-us": {
    "open": false,
    "reason": "deadline has passed",
-   "checked": "2026-12-24T19:34:18.343Z"
+   "checked": "2026-12-25T19:21:52.188Z"
   },
   "outschool": {
    "open": true,
@@ -226,7 +226,7 @@
      "url": "https://teach.outschool.com/"
     }
    ],
-   "checked": "2026-12-24T19:34:18.576Z"
+   "checked": "2026-12-25T19:21:52.465Z"
   },
   "smithsonian-transcription": {
    "open": true,
@@ -237,7 +237,7 @@
      "url": "https://transcription.si.edu/"
     }
    ],
-   "checked": "2026-12-24T19:34:18.649Z"
+   "checked": "2026-12-25T19:21:52.549Z"
   },
   "loc-by-the-people": {
    "open": true,
@@ -248,7 +248,7 @@
      "url": "https://crowd.loc.gov/"
     }
    ],
-   "checked": "2026-12-24T19:34:18.693Z"
+   "checked": "2026-12-25T19:21:52.609Z"
   },
   "zooniverse": {
    "open": true,
@@ -259,21 +259,21 @@
      "url": "https://www.zooniverse.org/projects?discipline=arts"
     }
    ],
-   "checked": "2026-12-24T19:34:18.992Z"
+   "checked": "2026-12-25T19:21:53.573Z"
   }
  },
  "removed": {
   "counts": {
-   "no link to an actual application": 16,
+   "no link to an actual application": 15,
    "news round-up, not a listing": 13,
-   "scam red flags": 2,
+   "scam red flags": 1,
    "no sign on the page that it's open": 8,
    "application page says it's closed": 1,
    "application page is dead": 4,
    "page blocks automated checks and has no future deadline we can confirm": 2,
    "deadline passed": 3,
-   "scam cross-check not finished yet": 58,
-   "called a scam on Reddit / Hacker News": 2
+   "scam cross-check not finished yet": 74,
+   "called a scam on Reddit / Hacker News": 1
   },
   "flagged": [
    {
@@ -282,88 +282,158 @@
     "why": "scam red flags: interview or contact over a chat app"
    },
    {
-    "title": "Forward Deployed Engineer, Payments",
-    "org": "Polygon Labs",
-    "why": "scam red flags: interview or contact over a chat app"
-   },
-   {
-    "title": "Software Engineer",
-    "org": "Modern Treasury",
+    "title": "Group Product Manager – Corporate Systems",
+    "org": "Smartsheet",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Copywriter Intern - Spring 2027",
-    "org": "Golden Hippo",
+    "title": "Water Facilities Technical Leader (Pump Stations/Hydraulics/W/WW Conveyance/Piping Design)",
+    "org": "BGE, Inc.",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Engineering Manager (Frontend)",
-    "org": "ClickUp",
+    "title": "MLOps Field Engineer",
+    "org": "Canonical",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "PreSales Solutions Engineer",
-    "org": "Sumo Logic",
+    "title": "Community & Belonging Partner",
+    "org": "GitLab",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Organic Content Manager",
-    "org": "Grove Collaborative",
+    "title": "Technical Support Engineer II – Channel Data Management (CDM)",
+    "org": "Vendavo",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Associate, Configuration Process Improvement",
-    "org": "Oscar",
+    "title": "Account Executive (Underwriter)",
+    "org": "IMA Financial Group",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Associate Product Manager",
-    "org": "AVIDA",
+    "title": "Fullstack Engineer",
+    "org": "Dispatch",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "(US) Learning Designer",
-    "org": "PointClickCare",
+    "title": "Business Analyst - Workforce Development Software",
+    "org": "Career Team",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Cybersecurity Sales Engineer",
-    "org": "Cyware",
+    "title": "Engineering Manager - Distributed Systems, Python / Go",
+    "org": "Canonical",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Product Manager I",
-    "org": "The Movement Cooperative",
+    "title": "Backend Product Software Engineer, Product Trust",
+    "org": "Dropbox",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Product Design Manager, Growth and Engagement",
-    "org": "Mural",
+    "title": "Sales Operations Manager - Deal Desk",
+    "org": "Tekion",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Copy Supervisor",
-    "org": "Inizio Evoke",
+    "title": "Manager, Training and Enablement",
+    "org": "Cloudbeds",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Enterprise Account Executive - Software Sales",
-    "org": "Procurement Sciences",
+    "title": "GSI Partner Sales Engineer - AMER",
+    "org": "Chainguard",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Account Executive, Product Sales (Terminal), Enterprise",
-    "org": "Stripe",
-    "why": "called a scam on Reddit / Hacker News (2 posts)"
+    "title": "Catalog Engineer",
+    "org": "MKS2 Technologies",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Account Executive Product - Fraud & Risk",
-    "org": "Stripe",
-    "why": "called a scam on Reddit / Hacker News (2 posts)"
+    "title": "Business Analyst/Scrum Master",
+    "org": "MKS2 Technologies",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "AI Scientist",
-    "org": "Proxima",
+    "title": "AI Ops Engineer",
+    "org": "MKS2 Technologies",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "AI/ML Data Scientist",
+    "org": "MKS2 Technologies",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Growth Manager (Contract)",
+    "org": "Reddit",
+    "why": "called a scam on Reddit / Hacker News (5 posts)"
+   },
+   {
+    "title": "Software Engineer, Trust & Safety",
+    "org": "Vercel",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Manager, Engineering (Football)",
+    "org": "Teamworks",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Team Leader, Engineering - Financial Connections",
+    "org": "Rocket Money",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Computer and Information Systems Manager",
+    "org": "Tubi",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Graphic Designer",
+    "org": "Five9",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Product Operations Manager",
+    "org": "Playlab",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Sales Operations Manager- Renewals, Up Sell and Cancellations",
+    "org": "Tekion",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Applied Scientist Intern",
+    "org": "Upstart",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "CUDA Python Technical Product Manager",
+    "org": "NVIDIA",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Order Operations Analyst",
+    "org": "Juniper Square",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Customer Reliability Engineer",
+    "org": "Vultr",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Outdoor Data Operations Contractor",
+    "org": "AllTrails",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Resident Network Engineer",
+    "org": "Vultr",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
@@ -397,21 +467,6 @@
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Loan Coordinator",
-    "org": "Pavago",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Account Manager, Healthcare - MedTech",
-    "org": "NVIDIA",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Full Stack Engineer II - Infrastructure Team (Remote)",
-    "org": "CrowdStrike",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
     "title": "Relentlessly Curious Payments Operations Specialist",
     "org": "YNAB",
     "why": "scam cross-check not finished yet (retried tomorrow)"
@@ -420,65 +475,123 @@
     "title": "Researcher",
     "org": "Civitech",
     "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Remote Office Assistant",
-    "org": "Coalition Technologies ",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Customer Service Representative",
-    "org": "ShyftOff",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Submissions Open for 2027 ATMI National Conference",
-    "org": "",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Founding Creative Lead — 3D Games, Robotics & Film (NYC; Equity Initially)",
-    "org": "",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Freelance Writer",
-    "org": "IAPWE",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Freelance Copywriter",
-    "org": "Coalition Technologies ",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Full-Stack Developer",
-    "org": "Fluence International, Inc.",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Full Stack Developer",
-    "org": "neurohire.ai",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "IT Data Engineer 1 - AI/LLM",
-    "org": "Aflac",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Data Annotator / Reviewer - Aerial Drone Imagery",
-    "org": "Mindy Support",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Software Engineer 2 - AI-Native Development & Rapid Prototyping",
-    "org": "CenturyLink",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
    }
   ]
  },
  "items": [
+  {
+   "id": "f-4mwkkn",
+   "title": "Audio Engineering (Freelance)",
+   "org": "Elevenlabs",
+   "url": "https://jobicy.com/jobs/171409-audio-engineering-freelance-2",
+   "source": "Jobicy",
+   "sourceUrl": "https://jobicy.com",
+   "kind": "contract",
+   "jobType": "Contract",
+   "fields": [
+    "tech",
+    "art"
+   ],
+   "pay": "paid",
+   "where": "remote",
+   "whereNote": "Poland,  UK,  USA",
+   "payNote": "",
+   "deadline": null,
+   "date": "2026-12-25T05:15:38+00:00",
+   "blurb": "About the role Productions is the 'done for you' managed services wing of ElevenLabs made for creators and media businesses. We bring together our AI audio tools and human experts to unlock human-edited dubs, audiobooks, and more in 15+…",
+   "fullText": "About the role\nProductions is the 'done for you' managed services wing of ElevenLabs made for creators and media businesses. We bring together our AI audio tools and human experts to unlock human-edited dubs, audiobooks, and more in 15+ languages directly on the ElevenLabs platform.\nHere are a few recent projects Productions has helped bring to life:\n•\nDubbing for some of the world's biggest creators (DudePerfect, Lex Fridman, Andrew Huberman) and media businesses\n•\nAudiobook production for leading publishers and digital storytelling platforms\n•\nVoice creation, sound design, and other audio engineering services for ElevenLabs' largest customers\n•\nYou can learn more about Productions here: https://elevenlabs.io/productions\nAs an Audio Engineer, you will:\n•\nCreate, refine, and iterate on custom voices for ElevenLabs customer using different techniques\n•\nClean, edit, and prepare customer audio to ensure optimal cloning and generation quality\n•\nProvide hands-on training and technical guidance on ElevenLabs tools and best practices\n•\nWork on Audio Quality rated labeling projects\nRequirements\n•\n3–5+ years experience in audio engineering, sound design, mixing/mastering, or related fields\n•\nExperience working directly with clients, creative teams, or technical stakeholders\n•\nStrong proficiency with DAWs (e.g., Pro Tools, Reaper, Logic, Ableton)\n•\nDeep intuition for voice characteristics, timbre, clarity, and performance nuance\n•\nAbility to translate ambiguous customer needs into clear audio and voice-design solutions\n•\nStrong organizational discipline for operating within a time-based service model\nLocation\nThis role is remote and can be executed globally\nWe are an equal opportunity employer and do not discriminate on the basis of race, religion, national origin, gender, sexual orientation, age, veteran status, disability or other legally protected statuses.\nTo find out how we use and protect your personal data during the hiring process, please see our Candidate Privacy Notice .",
+   "tags": [
+    "data",
+    "ai",
+    "privacy",
+    "design"
+   ],
+   "rep": "job",
+   "verifyNote": "posted 1 day(s) ago and still listed as active",
+   "checked": "2026-12-25T19:22:11.710Z",
+   "repNote": "no posts calling “Elevenlabs” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-16)",
+   "firstSeen": "2026-12-25T19:23:10.527Z"
+  },
+  {
+   "id": "f-5dtkhw",
+   "title": "Research Engineer - Data Infrastructure",
+   "org": "Elevenlabs",
+   "url": "https://jobicy.com/jobs/171406-research-engineer-data-infrastructure-2",
+   "source": "Jobicy",
+   "sourceUrl": "https://jobicy.com",
+   "kind": "job",
+   "jobType": "Full-Time",
+   "fields": [
+    "tech",
+    "art",
+    "research"
+   ],
+   "pay": "paid",
+   "where": "remote",
+   "whereNote": "Bulgaria,  Poland,  UK,  USA",
+   "payNote": "",
+   "deadline": null,
+   "date": "2026-12-25T05:15:19+00:00",
+   "blurb": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of…",
+   "fullText": "About ElevenLabs\nElevenLabs is an AI research and product company transforming how we interact with technology.\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always.\nWe have expanded from voice into three main platforms:\n•\nElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale.\n•\nElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages.\n•\nElevenAPI gives developers access to our leading AI audio foundational models.\nEverything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you.\nHow we work\n•\nHigh-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy.\n•\nImpact not job titles: We don’t have job titles. Instead, it’s about the impact you have. No task is above or beneath you.\n•\nAI first: We use AI to move faster with higher-quality results. We do this across the whole company—from engineering to growth to operations.\n•\nExcellence everywhere: Everything we do should match the quality of our AI models.\n•\nGlobal team: We prioritize your talent, not your location.\nWhat we offer\n•\nInnovative culture: You’ll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of what’s possible.\n•\nGrowth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities.\n•\nLearning & development : ElevenLabs proactively supports professional development through an annual discretionary stipend.\n•\nSocial travel : We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose.\n•\nAnnual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and Cancún\n•\nCo-working : If you’re not located near one of our main hubs, we offer a monthly co-working stipend.\nAbout the role\nWe are looking for a Research Engineer to join the research team at ElevenLabs, focused on the data infrastructure that powers our frontier AI models. The quality of our models is bounded by the quality and scale of the data behind them, and you will own the systems that make world-class data possible. You will thrive in this role if you enjoy:\n•\nBuilding large-scale data pipelines for collecting, processing, filtering, and transforming datasets used to train state-of-the-art models.\n•\nTraining models used in our data processing pipelines, such as classifiers, quality filters, and labeling models.\n•\nDesigning data curation strategies such as deduplication, quality scoring, labeling, and augmentation that measurably improve model performance.\n•\nCreating tooling and infrastructure that lets researchers explore and train on massive datasets quickly and reliably.\nRequirements\nWe do not require any formal certifications or degrees. Instead, we are seeking enthusiastic engineers who can showcase solving impressively hard problems with artifacts such as past projects, designs, or GitHub contributions. Ideally, you bring:\n•\nExperience building data-intensive systems, ideally in support of machine learning training pipelines.\n•\nStrong engineering skills in distributed data processing at scale (e.g., Kubernetes, or custom pipelines over large datasets).\n•\nThe capacity to autonomously evaluate how data quality, composition, and curation affect model outcomes, and to build the tooling to measure it.\nBonus: Experience building or operating web crawlers.\nLocation\nThis role is remote and can be executed globally. If you prefer, you can work from our offices in London, New York, San Francisco, and Warsaw.\n#LI-Remote\nWe are an equal opportunity employer and do not discriminate on the basis of race, religion, national origin, gender, sexual orientation, age, veteran status, disability or other legally protected statuses.\nTo find out how we use and protect your personal data during the hiring process, please see our Candidate Privacy Notice .",
+   "tags": [
+    "software engineering",
+    "data",
+    "ai",
+    "machine learning",
+    "open source",
+    "git",
+    "product",
+    "privacy",
+    "art",
+    "creative coding"
+   ],
+   "rep": "job",
+   "verifyNote": "posted 1 day(s) ago and still listed as active",
+   "checked": "2026-12-25T19:22:11.710Z",
+   "repNote": "no posts calling “Elevenlabs” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-16)",
+   "firstSeen": "2026-12-25T19:23:10.527Z"
+  },
+  {
+   "id": "f-tnsk44",
+   "title": "Research Engineer - Web Crawlers",
+   "org": "Elevenlabs",
+   "url": "https://jobicy.com/jobs/171398-research-engineer-web-crawlers-2",
+   "source": "Jobicy",
+   "sourceUrl": "https://jobicy.com",
+   "kind": "job",
+   "jobType": "Full-Time",
+   "fields": [
+    "tech",
+    "art",
+    "research"
+   ],
+   "pay": "paid",
+   "where": "remote",
+   "whereNote": "Bulgaria,  Poland,  UK,  USA",
+   "payNote": "",
+   "deadline": null,
+   "date": "2026-12-25T05:13:07+00:00",
+   "blurb": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of…",
+   "fullText": "About ElevenLabs\nElevenLabs is an AI research and product company transforming how we interact with technology.\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always.\nWe have expanded from voice into three main platforms:\n•\nElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale.\n•\nElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages.\n•\nElevenAPI gives developers access to our leading AI audio foundational models.\nEverything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you.\nHow we work\n•\nHigh-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy.\n•\nImpact not job titles: We don’t have job titles. Instead, it’s about the impact you have. No task is above or beneath you.\n•\nAI first: We use AI to move faster with higher-quality results. We do this across the whole company—from engineering to growth to operations.\n•\nExcellence everywhere: Everything we do should match the quality of our AI models.\n•\nGlobal team: We prioritize your talent, not your location.\nWhat we offer\n•\nInnovative culture: You’ll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of what’s possible.\n•\nGrowth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities.\n•\nLearning & development : ElevenLabs proactively supports professional development through an annual discretionary stipend.\n•\nSocial travel : We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose.\n•\nAnnual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and Cancún\n•\nCo-working : If you’re not located near one of our main hubs, we offer a monthly co-working stipend.\nAbout the role\nWe are looking for a Research Engineer to join the research team at ElevenLabs, focused on large-scale web crawling for our frontier AI models. The quality of our models is bounded by the quality and scale of the data behind them, and you will own the crawling systems that source world-class data from the open web. You will thrive in this role if you enjoy:\n•\nBuilding and operating large-scale, distributed web crawlers that discover, fetch, and extract data across billions of pages reliably and efficiently.\n•\nSolving hard crawling problems such as content extraction from messy HTML, deduplication at web scale, freshness and recrawl strategies, and politeness and rate-limit handling.\n•\nDesigning targeted crawling pipelines that find high-value data sources, including audio, video, and multilingual content, and turn them into clean training-ready datasets.\n•\nCreating tooling and infrastructure that lets researchers request, monitor, and explore newly crawled web data quickly and reliably.\nRequirements\nWe do not require any formal certifications or degrees. Instead, we are seeking enthusiastic engineers who can showcase solving impressively hard problems with artifacts such as past projects, designs, or GitHub contributions. Ideally, you bring:\n•\nHands-on experience building and scaling web crawlers or scraping systems, ideally in support of machine learning training data.\n•\nStrong engineering skills in distributed systems at scale (e.g., Kubernetes, queue-based architectures, or custom pipelines processing billions of documents).\n•\nThe capacity to autonomously evaluate the quality, coverage, and compliance of crawled data, and to build the tooling to measure it.\nLocation\nThis role is remote and can be executed globally. If you prefer, you can work from our offices in London, New York, San Francisco, and Warsaw.\n#LI-Remote\nWe are an equal opportunity employer and do not discriminate on the basis of race, religion, national origin, gender, sexual orientation, age, veteran status, disability or other legally protected statuses.\nTo find out how we use and protect your personal data during the hiring process, please see our Candidate Privacy Notice .",
+   "tags": [
+    "web development",
+    "software engineering",
+    "data",
+    "ai",
+    "machine learning",
+    "open source",
+    "git",
+    "product",
+    "privacy",
+    "creative coding"
+   ],
+   "rep": "job",
+   "verifyNote": "posted 1 day(s) ago and still listed as active",
+   "checked": "2026-12-25T19:22:11.710Z",
+   "repNote": "no posts calling “Elevenlabs” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-16)",
+   "firstSeen": "2026-12-25T19:23:10.527Z"
+  },
   {
    "id": "f-1355glh",
    "title": "Manager, AI Implementation (Firm Library & Integrations)",
@@ -514,8 +627,8 @@
     "writing"
    ],
    "rep": "job",
-   "verifyNote": "posted 2 day(s) ago and still listed as active",
-   "checked": "2026-12-24T19:34:36.182Z",
+   "verifyNote": "posted 3 day(s) ago and still listed as active",
+   "checked": "2026-12-25T19:22:11.711Z",
    "repNote": "no posts calling “Thomson Reuters” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-19)",
    "firstSeen": "2026-12-23T19:38:58.229Z"
   },
@@ -540,7 +653,7 @@
    "deadline": null,
    "date": "2026-12-21T22:40:07+00:00",
    "blurb": "Mind Computing is seeking a fulltime, 100% remote DevOps Engineer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will design, implement, and manage scalable, secure, and reliable cloud infrastructure…",
-   "fullText": "Mind Computing is seeking a fulltime, 100% remote DevOps Engineer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will design, implement, and manage scalable, secure, and reliable cloud infrastructure within Amazon Web Services (AWS). This role will focus on infrastructure automation, infrastructure-as-code (IaC), CI/CD pipelines, cloud security, and operational efficiency.\nThe DevOps Engineer will collaborate closely with development and engineering teams to support the deployment and operation of cloud-based applications across multiple environments. The candidate will also leverage AI-assisted tools to improve automation, troubleshooting, and delivery efficiency while maintaining security, quality, and compliance standards.\nThe candidate must reside within the continental US.\nResponsibilities:\n• Design, deploy, and maintain scalable, highly available AWS cloud infrastructure using services such as EC2, S3, RDS, VPC, ELB/ALB, and EKS.\n• Provision and manage cloud infrastructure, including compute, storage, networking, and database resources, using AWS Console, CLI, and infrastructure-as-code tools.\n• Develop and maintain infrastructure automation and deployment workflows using Terraform and AWS CloudFormation.\n• Implement cloud security best practices, including IAM, encryption, network segmentation, access controls, monitoring, and compliance requirements.\n• Monitor infrastructure performance, availability, and costs while proactively identifying and resolving operational issues.\n• Develop and maintain CI/CD pipelines to automate application builds, testing, and deployments using GitHub Actions and related tools.\n• Support containerized application deployments using Docker and Kubernetes, including Amazon EKS.\n• Collaborate with development teams to implement secure, reliable, and efficient cloud solutions that support application requirements.\n• Utilize AI-assisted tools such as GitHub Copilot, Cursor, and ChatGPT to improve scripting, infrastructure automation, pipeline development, documentation, and troubleshooting.\n• Review and validate AI-generated code, configurations, and automation to ensure security, accuracy, reliability, and compliance with organizational standards.\n• Perform additional duties as needed to support project objectives and organizational innovation initiatives.\nQualifications:\n• Bachelor's degree in Computer Science, Information Technology, or a related field, or equivalent practical experience.\n• 8+ years of experience in DevOps, cloud engineering, platform engineering, or a related technical role.\n• Strong hands-on experience designing, deploying, and managing infrastructure within AWS.\n• Experience with core AWS services, including compute, storage, networking, databases, and cloud security.\n• Production experience with infrastructure-as-code tools such as Terraform and/or AWS CloudFormation.\n• Proficiency in scripting and automation using Python, Bash, or PowerShell.\n• Strong understanding of AWS security best practices, including IAM, encryption, network security, and the AWS shared responsibility model.\n• Experience with cloud networking concepts, including subnetting, routing, load balancing, firewall rules, and VPN connectivity.\n• Practical experience using AI-assisted development or operations tools for scripting, infrastructure automation, pipeline development, or troubleshooting.\n• Strong troubleshooting and problem-solving skills, with the ability to diagnose and resolve complex cloud infrastructure and deployment issues.\n• Effective communication and collaboration skills when working with cross-functional engineering and development teams.\nAdditional Qualifications:\n• Prior experience supporting the Department of Veterans Affairs (VA), VA Office of Information and Technology (OI&T), Veterans Health Administration (VHA) or other federal agencies.\n• One or more of the following AWS certifications: AWS Certified DevOps EngineerâProfessional or AWS Certified Advanced NetworkingâSpecialty\n• Hands-on experience managing containerized workloads using Docker and Kubernetes, particularly Amazon EKS.\n• Experience implementing and maintaining CI/CD pipelines using GitHub Actions.\n• Ability to obtain a government security clearance.\nBenefits:\n• Medical/Dental/Vision\n• 401k with Employer Match\n• PTO + Federal Holidays\n• Corporate Laptop\n• Training Opportunities\n• Remote Opportunity\nNote: Selected candidates will be required to complete fingerprinting at a government facility and undergo a background check as part of the hiring process.\nMind Computing is an equal opportunity employer. Qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, disability, or protected veteran status.\nAt this time, we are unable to offer sponsorship.\nPlease mention the word **ADMIRATION** and tag RMjAuODMuMzkuMjk= when applying to show you read the job post completely (#RMjAuODMuMzkuMjk=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "fullText": "Mind Computing is seeking a fulltime, 100% remote DevOps Engineer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will design, implement, and manage scalable, secure, and reliable cloud infrastructure within Amazon Web Services (AWS). This role will focus on infrastructure automation, infrastructure-as-code (IaC), CI/CD pipelines, cloud security, and operational efficiency.\nThe DevOps Engineer will collaborate closely with development and engineering teams to support the deployment and operation of cloud-based applications across multiple environments. The candidate will also leverage AI-assisted tools to improve automation, troubleshooting, and delivery efficiency while maintaining security, quality, and compliance standards.\nThe candidate must reside within the continental US.\nResponsibilities:\n• Design, deploy, and maintain scalable, highly available AWS cloud infrastructure using services such as EC2, S3, RDS, VPC, ELB/ALB, and EKS.\n• Provision and manage cloud infrastructure, including compute, storage, networking, and database resources, using AWS Console, CLI, and infrastructure-as-code tools.\n• Develop and maintain infrastructure automation and deployment workflows using Terraform and AWS CloudFormation.\n• Implement cloud security best practices, including IAM, encryption, network segmentation, access controls, monitoring, and compliance requirements.\n• Monitor infrastructure performance, availability, and costs while proactively identifying and resolving operational issues.\n• Develop and maintain CI/CD pipelines to automate application builds, testing, and deployments using GitHub Actions and related tools.\n• Support containerized application deployments using Docker and Kubernetes, including Amazon EKS.\n• Collaborate with development teams to implement secure, reliable, and efficient cloud solutions that support application requirements.\n• Utilize AI-assisted tools such as GitHub Copilot, Cursor, and ChatGPT to improve scripting, infrastructure automation, pipeline development, documentation, and troubleshooting.\n• Review and validate AI-generated code, configurations, and automation to ensure security, accuracy, reliability, and compliance with organizational standards.\n• Perform additional duties as needed to support project objectives and organizational innovation initiatives.\nQualifications:\n• Bachelor's degree in Computer Science, Information Technology, or a related field, or equivalent practical experience.\n• 8+ years of experience in DevOps, cloud engineering, platform engineering, or a related technical role.\n• Strong hands-on experience designing, deploying, and managing infrastructure within AWS.\n• Experience with core AWS services, including compute, storage, networking, databases, and cloud security.\n• Production experience with infrastructure-as-code tools such as Terraform and/or AWS CloudFormation.\n• Proficiency in scripting and automation using Python, Bash, or PowerShell.\n• Strong understanding of AWS security best practices, including IAM, encryption, network security, and the AWS shared responsibility model.\n• Experience with cloud networking concepts, including subnetting, routing, load balancing, firewall rules, and VPN connectivity.\n• Practical experience using AI-assisted development or operations tools for scripting, infrastructure automation, pipeline development, or troubleshooting.\n• Strong troubleshooting and problem-solving skills, with the ability to diagnose and resolve complex cloud infrastructure and deployment issues.\n• Effective communication and collaboration skills when working with cross-functional engineering and development teams.\nAdditional Qualifications:\n• Prior experience supporting the Department of Veterans Affairs (VA), VA Office of Information and Technology (OI&T), Veterans Health Administration (VHA) or other federal agencies.\n• One or more of the following AWS certifications: AWS Certified DevOps EngineerâProfessional or AWS Certified Advanced NetworkingâSpecialty\n• Hands-on experience managing containerized workloads using Docker and Kubernetes, particularly Amazon EKS.\n• Experience implementing and maintaining CI/CD pipelines using GitHub Actions.\n• Ability to obtain a government security clearance.\nBenefits:\n• Medical/Dental/Vision\n• 401k with Employer Match\n• PTO + Federal Holidays\n• Corporate Laptop\n• Training Opportunities\n• Remote Opportunity\nNote: Selected candidates will be required to complete fingerprinting at a government facility and undergo a background check as part of the hiring process.\nMind Computing is an equal opportunity employer. Qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, disability, or protected veteran status.\nAt this time, we are unable to offer sponsorship.\nPlease mention the word **ADMIRATION** and tag RMjAuMTE4LjI0Ni42 when applying to show you read the job post completely (#RMjAuMTE4LjI0Ni42). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "tags": [
     "ai",
     "python",
@@ -554,8 +667,8 @@
     "design"
    ],
    "rep": "job",
-   "verifyNote": "posted 3 day(s) ago and still listed as active",
-   "checked": "2026-12-24T19:34:36.182Z",
+   "verifyNote": "posted 4 day(s) ago and still listed as active",
+   "checked": "2026-12-25T19:22:11.711Z",
    "repNote": "no posts calling “Mind Computing” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-06)",
    "firstSeen": "2026-12-23T19:38:58.229Z"
   },
@@ -580,7 +693,7 @@
    "deadline": null,
    "date": "2026-12-21T22:20:07+00:00",
    "blurb": "Mind Computing is seeking a fulltime, 100% remote AWS Developer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will have hands on experience designing, developing, and implementing scalable, secure,…",
-   "fullText": "Mind Computing is seeking a fulltime, 100% remote AWS Developer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will have hands on experience designing, developing, and implementing scalable, secure, and high-performance cloud-based applications using Amazon Web Services (AWS). This individual will bring strong expertise in AWS services, application development, cloud architecture, and DevOps practices.\nThe AWS Developer will collaborate with cross-functional teams to build cloud-native solutions, develop application integrations, and optimize cloud environments to meet business and technical requirements.\nThe candidate must reside within the continental US.\nResponsibilities:\n• Design, develop, and deploy cloud-based applications and solutions using AWS services.\n• Build and maintain applications using AWS services such as EC2, Lambda, S3, DynamoDB, RDS, and API Gateway.\n• Develop serverless applications and workflows using AWS Lambda, API Gateway, and Step Functions.\n• Develop and maintain Infrastructure as Code (IaC) using Terraform and/or AWS CloudFormation.\n• Implement secure cloud solutions by applying AWS security best practices, including IAM, encryption, access controls, and compliance requirements.\n• Optimize application performance, scalability, availability, and cloud resource utilization.\n• Develop and maintain CI/CD pipelines using AWS CodePipeline, CodeBuild, CodeDeploy, and related automation tools.\n• Monitor, troubleshoot, and improve application performance using AWS CloudWatch and other logging and monitoring solutions.\n• Design and manage relational and NoSQL database solutions using AWS services such as RDS and DynamoDB.\n• Develop and integrate REST APIs and connect cloud applications with external systems and services.\n• Collaborate with development, engineering, and project teams to translate technical requirements into effective cloud-based solutions.\n• Stay current with AWS services, cloud development best practices, and emerging technologies.\n• Perform additional duties as needed to support project objectives and organizational innovation initiatives.\nQualifications:\n• Bachelor's degree in Computer Science, Information Technology, or a related field, or equivalent practical experience.\n• 5+ years of experience as an AWS Developer, Cloud Engineer, or in a similar cloud application development role.\n• Strong hands-on experience with AWS services, cloud architecture, and cloud-native application development.\n• Proficiency in at least one programming language, such as Python, Node.js, or Java.\n• Experience developing serverless applications using AWS Lambda and API Gateway.\n• Experience with Infrastructure as Code tools, including Terraform and/or AWS CloudFormation.\n• Knowledge of AWS networking, security, identity management, and compliance best practices.\n• Experience designing and managing relational and NoSQL databases, including AWS RDS and DynamoDB.\n• Understanding of DevOps principles, CI/CD pipelines, and application deployment automation.\n• Familiarity with containerization and orchestration technologies such as Docker and Kubernetes.\n• Experience developing and integrating REST APIs.\n• Strong analytical, troubleshooting, problem-solving, and communication skills.\nAdditional Qualifications:\n• Prior experience supporting the Department of Veterans Affairs (VA), VA Office of Information and Technology (OI&T), Veterans Health Administration (VHA) or other federal agencies.\n• One or more of the following certifications: AWS Certified DeveloperâAssociate or AWS Certified Solutions Architect\n• Hands on experience developing applications and automation using Python.\n• Experience integrating AWS applications with third-party SaaS platforms such as Pega, ServiceNow, and Jira.\n• Experience with AWS machine learning, big data, or Internet of Things (IoT) services.\n• Knowledge of multi-cloud strategies and hybrid cloud architecture.\n• Ability to obtain a government security clearance.\nBenefits:\n• Medical/Dental/Vision\n• 401k with Employer Match\n• PTO + Federal Holidays\n• Corporate Laptop\n• Training Opportunities\n• Remote Opportunity\nNote: Selected candidates will be required to complete fingerprinting at a government facility and undergo a background check as part of the hiring process.\nMind Computing is an equal opportunity employer. Qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, disability, or protected veteran status.\nAt this time, we are unable to offer sponsorship.\nPlease mention the word **GLITTER** and tag RMjAuODMuMzkuMjk= when applying to show you read the job post completely (#RMjAuODMuMzkuMjk=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "fullText": "Mind Computing is seeking a fulltime, 100% remote AWS Developer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will have hands on experience designing, developing, and implementing scalable, secure, and high-performance cloud-based applications using Amazon Web Services (AWS). This individual will bring strong expertise in AWS services, application development, cloud architecture, and DevOps practices.\nThe AWS Developer will collaborate with cross-functional teams to build cloud-native solutions, develop application integrations, and optimize cloud environments to meet business and technical requirements.\nThe candidate must reside within the continental US.\nResponsibilities:\n• Design, develop, and deploy cloud-based applications and solutions using AWS services.\n• Build and maintain applications using AWS services such as EC2, Lambda, S3, DynamoDB, RDS, and API Gateway.\n• Develop serverless applications and workflows using AWS Lambda, API Gateway, and Step Functions.\n• Develop and maintain Infrastructure as Code (IaC) using Terraform and/or AWS CloudFormation.\n• Implement secure cloud solutions by applying AWS security best practices, including IAM, encryption, access controls, and compliance requirements.\n• Optimize application performance, scalability, availability, and cloud resource utilization.\n• Develop and maintain CI/CD pipelines using AWS CodePipeline, CodeBuild, CodeDeploy, and related automation tools.\n• Monitor, troubleshoot, and improve application performance using AWS CloudWatch and other logging and monitoring solutions.\n• Design and manage relational and NoSQL database solutions using AWS services such as RDS and DynamoDB.\n• Develop and integrate REST APIs and connect cloud applications with external systems and services.\n• Collaborate with development, engineering, and project teams to translate technical requirements into effective cloud-based solutions.\n• Stay current with AWS services, cloud development best practices, and emerging technologies.\n• Perform additional duties as needed to support project objectives and organizational innovation initiatives.\nQualifications:\n• Bachelor's degree in Computer Science, Information Technology, or a related field, or equivalent practical experience.\n• 5+ years of experience as an AWS Developer, Cloud Engineer, or in a similar cloud application development role.\n• Strong hands-on experience with AWS services, cloud architecture, and cloud-native application development.\n• Proficiency in at least one programming language, such as Python, Node.js, or Java.\n• Experience developing serverless applications using AWS Lambda and API Gateway.\n• Experience with Infrastructure as Code tools, including Terraform and/or AWS CloudFormation.\n• Knowledge of AWS networking, security, identity management, and compliance best practices.\n• Experience designing and managing relational and NoSQL databases, including AWS RDS and DynamoDB.\n• Understanding of DevOps principles, CI/CD pipelines, and application deployment automation.\n• Familiarity with containerization and orchestration technologies such as Docker and Kubernetes.\n• Experience developing and integrating REST APIs.\n• Strong analytical, troubleshooting, problem-solving, and communication skills.\nAdditional Qualifications:\n• Prior experience supporting the Department of Veterans Affairs (VA), VA Office of Information and Technology (OI&T), Veterans Health Administration (VHA) or other federal agencies.\n• One or more of the following certifications: AWS Certified DeveloperâAssociate or AWS Certified Solutions Architect\n• Hands on experience developing applications and automation using Python.\n• Experience integrating AWS applications with third-party SaaS platforms such as Pega, ServiceNow, and Jira.\n• Experience with AWS machine learning, big data, or Internet of Things (IoT) services.\n• Knowledge of multi-cloud strategies and hybrid cloud architecture.\n• Ability to obtain a government security clearance.\nBenefits:\n• Medical/Dental/Vision\n• 401k with Employer Match\n• PTO + Federal Holidays\n• Corporate Laptop\n• Training Opportunities\n• Remote Opportunity\nNote: Selected candidates will be required to complete fingerprinting at a government facility and undergo a background check as part of the hiring process.\nMind Computing is an equal opportunity employer. Qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, disability, or protected veteran status.\nAt this time, we are unable to offer sponsorship.\nPlease mention the word **GLITTER** and tag RMjAuMTE4LjI0Ni42 when applying to show you read the job post completely (#RMjAuMTE4LjI0Ni42). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "tags": [
     "software engineering",
     "javascript",
@@ -594,8 +707,8 @@
     "privacy"
    ],
    "rep": "job",
-   "verifyNote": "posted 3 day(s) ago and still listed as active",
-   "checked": "2026-12-24T19:34:36.182Z",
+   "verifyNote": "posted 4 day(s) ago and still listed as active",
+   "checked": "2026-12-25T19:22:11.711Z",
    "repNote": "no posts calling “Mind Computing” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-06)",
    "firstSeen": "2026-12-23T19:38:58.229Z"
   },
@@ -620,7 +733,7 @@
    "deadline": null,
    "date": "2026-12-21T22:00:07+00:00",
    "blurb": "Mind Computing is seeking a fulltime, 100% remote Pega Developer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will have extensive experience with Pega PRPC, Java development, business process…",
-   "fullText": "Mind Computing is seeking a fulltime, 100% remote Pega Developer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will have extensive experience with Pega PRPC, Java development, business process management, and enterprise application integrations. The Pega Developer will work closely with solution architects, Business Analysts, and cross-functional teams to deliver secure, scalable, and high-quality solutions within an Agile SAFe environment.\nThe candidate must reside within the continental US.\nResponsibilities:\n• Design, develop, and maintain enterprise applications using the Pega Platform to support large-scale Healthcare IT systems.\n• Complete Pega development stories and tasks within established sprint timelines while participating in Agile SAFe activities, including Epic, Story, and Task elaboration.\n• Design and implement Pega case management and business process management (BPM) solutions using Flows, Activities, User Interfaces, Agents, SLAs, and Connectors.\n• Develop and maintain integrations with relational databases, legacy applications, and external services using REST and SOAP APIs.\n• Support continuous integration and deployment efforts by developing scripts, automating workflows, and maintaining CI/CD pipelines.\n• Test, debug, and monitor application performance using Pega tools, including Performance Analyzer, database traces, application logs, and alerts.\n• Ensure applications comply with applicable federal government security policies, privacy requirements, and Section 508 accessibility standards.\n• Apply Pega design and coding best practices, including enterprise Class Structure and Ruleset design.\n• Collaborate with program management, stakeholders, and cross-functional teams to communicate technical solutions, gather feedback, and resolve issues.\n• Perform additional duties as needed to support project objectives and organizational innovation initiatives.\nQualifications:\n• Bachelor's degree in Computer Science, Information Technology, or a related field, or equivalent practical experience.\n• At least 7 years of hands-on experience developing applications using Pega PRPC v7.x/v8.x, including case management.\n• Minimum of 3 years of Java development experience.\n• Strong understanding of object-oriented analysis and design, software development principles, and troubleshooting techniques.\n• Extensive knowledge of Pega architecture, Direct Capture of Objectives (DCO), and the full Pega PRPC implementation lifecycle.\n• Experience designing and developing process-based solutions and business process management (BPM) systems.\n• Hands-on experience with Pega rules and features, including Flows, Activities, User Interfaces, Agents, SLAs, and Connectors.\n• Experience designing and implementing enterprise Class Structures and Rulesets.\n• Experience developing and integrating REST and SOAP APIs.\n• Knowledge of relational databases and application integration patterns.\n• Familiarity with Kubernetes, container orchestration, and CI/CD pipelines.\n• Strong written and verbal communication skills, with the ability to collaborate effectively across technical and program management teams.\nAdditional Qualifications:\n• Prior experience supporting the Department of Veterans Affairs (VA), VA Office of Information and Technology (OI&T), Veterans Health Administration (VHA) or other federal agencies.\n• Experience supporting federal government healthcare IT programs and working within applicable security and accessibility requirements.\n• Experience with the Pega Healthcare Foundation framework.\n• Experience deploying Pega applications in Pega Cloud or public cloud environments.\n• Familiarity with Pega Deployment Manager and automated Pega deployment processes.\n• Ability to obtain a government security clearance.\nBenefits:\n• Medical/Dental/Vision\n• 401k with Employer Match\n• PTO + Federal Holidays\n• Corporate Laptop\n• Training Opportunities\n• Remote Opportunity\nNote: Selected candidates will be required to complete fingerprinting at a government facility and undergo a background check as part of the hiring process.\nMind Computing is an equal opportunity employer. Qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, disability, or protected veteran status.\nAt this time, we are unable to offer sponsorship.\nPlease mention the word **COMPLEMENT** and tag RMjAuODMuMzkuMjk= when applying to show you read the job post completely (#RMjAuODMuMzkuMjk=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "fullText": "Mind Computing is seeking a fulltime, 100% remote Pega Developer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will have extensive experience with Pega PRPC, Java development, business process management, and enterprise application integrations. The Pega Developer will work closely with solution architects, Business Analysts, and cross-functional teams to deliver secure, scalable, and high-quality solutions within an Agile SAFe environment.\nThe candidate must reside within the continental US.\nResponsibilities:\n• Design, develop, and maintain enterprise applications using the Pega Platform to support large-scale Healthcare IT systems.\n• Complete Pega development stories and tasks within established sprint timelines while participating in Agile SAFe activities, including Epic, Story, and Task elaboration.\n• Design and implement Pega case management and business process management (BPM) solutions using Flows, Activities, User Interfaces, Agents, SLAs, and Connectors.\n• Develop and maintain integrations with relational databases, legacy applications, and external services using REST and SOAP APIs.\n• Support continuous integration and deployment efforts by developing scripts, automating workflows, and maintaining CI/CD pipelines.\n• Test, debug, and monitor application performance using Pega tools, including Performance Analyzer, database traces, application logs, and alerts.\n• Ensure applications comply with applicable federal government security policies, privacy requirements, and Section 508 accessibility standards.\n• Apply Pega design and coding best practices, including enterprise Class Structure and Ruleset design.\n• Collaborate with program management, stakeholders, and cross-functional teams to communicate technical solutions, gather feedback, and resolve issues.\n• Perform additional duties as needed to support project objectives and organizational innovation initiatives.\nQualifications:\n• Bachelor's degree in Computer Science, Information Technology, or a related field, or equivalent practical experience.\n• At least 7 years of hands-on experience developing applications using Pega PRPC v7.x/v8.x, including case management.\n• Minimum of 3 years of Java development experience.\n• Strong understanding of object-oriented analysis and design, software development principles, and troubleshooting techniques.\n• Extensive knowledge of Pega architecture, Direct Capture of Objectives (DCO), and the full Pega PRPC implementation lifecycle.\n• Experience designing and developing process-based solutions and business process management (BPM) systems.\n• Hands-on experience with Pega rules and features, including Flows, Activities, User Interfaces, Agents, SLAs, and Connectors.\n• Experience designing and implementing enterprise Class Structures and Rulesets.\n• Experience developing and integrating REST and SOAP APIs.\n• Knowledge of relational databases and application integration patterns.\n• Familiarity with Kubernetes, container orchestration, and CI/CD pipelines.\n• Strong written and verbal communication skills, with the ability to collaborate effectively across technical and program management teams.\nAdditional Qualifications:\n• Prior experience supporting the Department of Veterans Affairs (VA), VA Office of Information and Technology (OI&T), Veterans Health Administration (VHA) or other federal agencies.\n• Experience supporting federal government healthcare IT programs and working within applicable security and accessibility requirements.\n• Experience with the Pega Healthcare Foundation framework.\n• Experience deploying Pega applications in Pega Cloud or public cloud environments.\n• Familiarity with Pega Deployment Manager and automated Pega deployment processes.\n• Ability to obtain a government security clearance.\nBenefits:\n• Medical/Dental/Vision\n• 401k with Employer Match\n• PTO + Federal Holidays\n• Corporate Laptop\n• Training Opportunities\n• Remote Opportunity\nNote: Selected candidates will be required to complete fingerprinting at a government facility and undergo a background check as part of the hiring process.\nMind Computing is an equal opportunity employer. Qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, disability, or protected veteran status.\nAt this time, we are unable to offer sponsorship.\nPlease mention the word **COMPLEMENT** and tag RMjAuMTE4LjI0Ni42 when applying to show you read the job post completely (#RMjAuMTE4LjI0Ni42). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "tags": [
     "software engineering",
     "privacy",
@@ -632,125 +745,10 @@
     "pattern making"
    ],
    "rep": "job",
-   "verifyNote": "posted 3 day(s) ago and still listed as active",
-   "checked": "2026-12-24T19:34:36.182Z",
+   "verifyNote": "posted 4 day(s) ago and still listed as active",
+   "checked": "2026-12-25T19:22:11.711Z",
    "repNote": "no posts calling “Mind Computing” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-06)",
    "firstSeen": "2026-12-23T19:38:58.229Z"
-  },
-  {
-   "id": "f-5kylew",
-   "title": "Incident Response Analyst",
-   "org": "UV Cyber",
-   "url": "https://remoteOK.com/remote-jobs/remote-incident-response-analyst-uv-cyber-1139366",
-   "source": "Remote OK",
-   "sourceUrl": "https://remoteok.com",
-   "kind": "job",
-   "jobType": "",
-   "fields": [
-    "tech",
-    "research"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "US Only",
-   "payNote": "$120,000–$140,000 / yr",
-   "deadline": null,
-   "date": "2026-12-21T16:20:06+00:00",
-   "blurb": "UltraVioletâs Threat Intelligence & Detection Engineering (TIDE) team is looking for an experienced Incident Response Analyst to join and support our new Incident Response (IR) program. This individual will play a pivotal role in rapidly…",
-   "fullText": "UltraVioletâs Threat Intelligence & Detection Engineering (TIDE) team is looking for an experienced Incident Response Analyst to join and support our new Incident Response (IR) program. This individual will play a pivotal role in rapidly responding to and containing security incidents for our customers. Your primary responsibilities will be investigating incidents across customer endpoint, network, identity, email, and cloud environments, containing and eradicating threat actor activity, performing threat hunts when findings point to wider compromise, working alongside our threat intelligence, SOC, and account teams, and documenting and presenting your findings to customers and executives. This role requires you to lean on technical expertise, sound analytic judgment, and current knowledge of the threat actors we face and their tactics, techniques, and procedures (TTPs) to help customers contain active threats, recover, and stay ahead of what comes next. You will work closely with our threat intelligence, SOC, and account teams as well as customers to report on findings, recommend recovery and hardening actions, and strengthen security posture.Â Â\nÂ\n•\nÂ\nPreferred Experience Beyond Incident Response Â\nRetainer customers also buy proactive work, and our incident response analysts work with the SOC, threat intelligence, TIDE, and account teams. Exposure to any of these is a plus, and we will train you on the rest: Â\n•\nSOC investigations, escalation, and triage. Â\n•\nDelivering incident response training, internally to SOC analysts or externally to client teams. Â\n•\nDrafting incident response plans, SOPs, and playbooks. Â\n•\nSupporting client readiness assessments and tabletop exercises. Â\n•\nSupporting purple team exercises: reporting, attack narrative, and blue team guidance. Â\n•\nContributing to threat intelligence reporting, blog posts, or conference talks\nWhat You'll Do:\nInvestigate incidents across endpoint, network, identity, email, and cloud sources to determine scope, root cause, and adversary activity. Â\nPerform host analysis on Windows, Linux, and macOS, including memory and artifact review. Â\nBuild incident timelines and map adversary behavior to MITRE ATT&CK and MITRE ATLAS. Â\nPerform threat hunts across customer environments when incident findings point to wider adversary activity. Â\nMaintain current knowledge of emerging threats, threat actor groups, and their tradecraft, so you know who you are dealing with during an incident. Â\nOwn assigned investigative workstreams, and escalate findings and blockers to the incident lead. Â\nCarry out containment and eradication steps with customer teams, and recommend recovery and hardening actions. Â\nDocument findings and evidence handling, and write technical reports and executive summaries. Â\nCommunicate clearly with customer security teams, executives, and legal counsel during active incidents. Â\nWork with our threat intelligence, SOC, and account teams to apply actor intelligence to scoping, hand off findings, and support the customer relationship. Â\nContribute to playbooks, runbooks, and tooling that speed up investigations. Â\nWhat You've Done:\n4 or more years of experience in security operations or incident response, including 2 or more years of hands-on incident response. Â\nWorking knowledge of host analysis (Windows plus Linux or macOS), memory analysis, and log analysis. Â\nExperience using EDR and SIEM platforms for triage and live response. Â\nFamiliarity with adversary tactics and techniques, including MITRE ATT&CK and MITRE ATLAS. Â\nExperience thoroughly documenting findings and presenting them in written and oral form, including explaining technical findings to non-technical audiences. Â\nExperience responding to enterprise incidents such as ransomware, business email compromise, and intrusions by advanced threat actors. Â\nCurrent knowledge of emerging threats and threat actor tradecraft, and the habit of staying current. Â\nExperience working with threat intelligence, SOC, and account teams, as well as customers, during incidents. Â\nThe ability to make important decisions with ambiguous or incomplete information. Â\nComposure and sound judgment during high-severity incidents, with the ability to prioritize competing demands. Â\nSelf-directed and dependable in a fully remote, distributed team. Â\nWillingness to work overnight, on weekends, and on holidays when an incident arrives during those times. Â\nBachelorâs degree in computer science, information security, or a related field, or equivalent practical experience. Â\nAuthorization to work in the U.S. Â\nPreferred Qualifications Â\nOne or more of GCIH, GCFA, GNFA, or an equivalent certification. CISSP, OSCP, or a cloud security certification also count. Â\nIncident response experience in SentinelOne, CrowdStrike Falcon, and Microsoft Defender environments. Â\nExperience using AI tools to speed up investigation, log analysis, scripting, and reporting, with the judgment to validate their output. Â\nHands-on threat hunting experience, including hunts driven by threat intelligence. Â\nExperience turning incident findings into detections and customer recommendations with threat intelligence, SOC, and account teams. Â\nIncident response experience in Microsoft 365 and Azure, AWS, or Google Cloud. Â\nHands-on experience with free and open-source tools such as Velociraptor, Volatility, Wireshark, Autopsy and The Sleuth Kit, and FTK Imager. Â\nScripting in Python or PowerShell. Â\nPrior consulting or client-facing incident response experience.\nPreferred Experience Beyond Incident Response:\nÂ\nRetainer customers also buy proactive work, and our incident response analysts work with the SOC, threat intelligence, TIDE, and account teams. Exposure to any of these is a plus, and we will train you on the rest: Â\nSOC investigations, escalation, and triage. Â\nDelivering incident response training, internally to SOC analysts or externally to client teams. Â\nDrafting incident response plans, SOPs, and playbooks. Â\nSupporting client readiness assessments and tabletop exercises. Â\nSupporting purple team exercises: reporting, attack narrative, and blue team guidance. Â\nContributing to threat intelligence reporting, blog posts, or conference talks\nWhat We Offer:\n401(k), including an employer match of 100% of the first 3% contributed and 50% of the next 2% contributedÂ Â\nMedical, Dental, and Vision Insurance (available on the 1st day of the month following your first day of employment)Â Â\nGroup Term Life, Short-Term Disability, Long-Term DisabilityÂ Â\nVoluntary Life, Hospital Indemnity, Accident, and/or Critical IllnessÂ Â\nParticipation in the Discretionary Time Off (DTO) ProgramÂ Â\n11 Paid Holidays AnnuallyÂ\nPlease mention the word **REASSURANCE** and tag RMjAuODMuMzkuMjk= when applying to show you read the job post completely (#RMjAuODMuMzkuMjk=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
-   "tags": [
-    "python",
-    "software engineering",
-    "ai",
-    "open source",
-    "privacy",
-    "writing"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 3 day(s) ago and still listed as active",
-   "checked": "2026-12-24T19:34:36.182Z",
-   "repNote": "no posts calling “UV Cyber” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-18)",
-   "firstSeen": "2026-12-22T19:58:30.672Z"
-  },
-  {
-   "id": "f-1wkuu2x",
-   "title": "Sales Product Specialist",
-   "org": "Thomson Reuters",
-   "url": "https://remoteOK.com/remote-jobs/remote-sales-product-specialist-thomson-reuters-1139355",
-   "source": "Remote OK",
-   "sourceUrl": "https://remoteok.com",
-   "kind": "job",
-   "jobType": "",
-   "fields": [
-    "tech",
-    "art",
-    "research"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "US Only",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-21T04:00:10+00:00",
-   "blurb": "Job Description This Product Specialist role serves as the subject matter expert for assigned products in the Corporate Markets, training account managers and solution consultants, supporting sales with strategy and presentations, and…",
-   "fullText": "Job Description\nThis Product Specialist role serves as the subject matter expert for assigned products in the Corporate Markets, training account managers and solution consultants, supporting sales with strategy and presentations, and acting as the customer's voice to product and marketing teams. The position also authors product point-of-view content, builds go-to-market campaigns with partners, and feeds customer insights into the product roadmap. Success is measured by product-specific sales, quota attainment, win rate, sales cycle length, partner attach, customer satisfaction and retention, pipeline quality, and adoption of point-of-view content.\nKey Responsibilities\nProduct Expertise and Education\n• Serve as the subject matter expert on assigned products, understanding their features, benefits, and competitive positioning for the Corporate Markets.\n• Develop and deliver training programs and materials to educate account managers, Solution Consultants, and Account Coordinators on product specifications, sales strategies, sales tools, competitive intelligence, and best practices to drive successful customer engagements.\n• Provide ongoing support and mentorship to go to market positions that will include but not limited to sales, retention, solution consultant roles, addressing product-related queries and challenges.\nSales Strategy and Support\n• Collaborate with the sales team to develop and refine product-specific sales strategies, plans, and tactics, including target segmentation, competitive analysis, and value proposition development.\n• Assist in the preparation of sales presentations, proposals, and demonstrations.\n• Conduct market analysis to identify opportunities and threats, and provide insights to the sales team.\nCustomer Engagement\n• Author the Product Point of View, building the reusable product change story, proof points, and business case content the Commercial team applies at scale.\n• Participate in customer meetings and presentations to provide product expertise and support complex sales opportunities.\n• Work directly with customers to understand their business needs and challenges.\n• Conduct thorough needs assessments and gather detailed requirements.\n• Run and implement customer advisory boards.\nCustomer Advocacy\n• Act as a customer advocate within the company with the product management and marketing teams, representing customer and sales needs on product features, functions, and competitive pricing.\n• Identify and develop customer success stories and case studies that highlight the value of our solutions.\nPartnerships and Alliances\n• Partner with the sales team and the P&A team to develop and execute go-to-market (GTM) campaigns with partners.\n• Participate in joint strategic account planning sessions with the sales team and targeted partners, develop relationships with key partners, and ensure the partner attach metric is met or exceeded for targeted products.\nMarketing Collaboration\n• Partner with the marketing team to develop and execute product marketing campaigns.\n• Provide input on marketing materials, ensuring they accurately represent product capabilities and align with sales strategies.\nProduct Roadmap and M&A Influence\n• Gather and analyze feedback from account managers, customers, and the market to inform the product development team, influence the product roadmap, contribute to feature prioritization, and continuously improve our solutions and processes.\n• Provide input into M&A strategy and due diligence for prospective targets.\nPerformance Measures\nSales Performance\n• Product-Specific Sales and Revenue: Measures sales generated for assigned products.\n• Market Share: Indicates the specialist's growth of the product in the market.\n• Product Quota Achievement: Evaluates performance against product-specific sales targets.\n• Win Rate: Measures the percentage of deals closed for specific products.\n• Sales Cycle Length: Tracks the time taken to close deals for specific products.\n• Upsell and Cross-Sell Revenue: Evaluates the ability to sell additional products to existing customers.\n• Partner Attach: Ensures the partner attach metric is met or exceeded for targeted products.\nProduct Knowledge and Expertise\n• Product Certifications: Tracks the number of relevant certifications, including the level of product knowledge.\nCustomer Success Management\n• Customer Satisfaction: Measures overall customer satisfaction.\n• Customer Retention: Tracks the percentage of customers retained.\nEfficiency and Productivity\n• Sales Pipeline: Tracks the number and quality of opportunities for specific products.\n• Lead Conversion Rate: Evaluates the ability to convert leads into customers.\n• POV Asset Adoption: Measures usage of product point-of-view content in live pursuits and the resulting pipeline.\nRequired Qualifications\n• 12+ years in a SaaS sales, product, or strategy role serving business to businessÂ customer including direct needs assessments and advisory board leadership.\n• Demonstrated experience in turning customer feedback into product improvements, use cases, or success stories that expanded adoption.\n• Proven ownership of product-specific revenue, quota, and win-rate targets in a competitive SaaS market.\n• Experience launching or repositioning products or entering a new market segment, with measurable pipeline results.\n• Hands-on work in a fast-moving environment, adapting quickly to new products, tools, pricing, and competitive shifts.\n• Ongoing investment in product certifications and industry learning to deepen technical and commercial expertise.\n• Experience developing and delivering enablement or training programs and mentoring teams in a formal or informal reporting style\n• Experience co-selling with partner ecosystems and alliances to meet attach targets.\nPreferred Qualifications\n• N/A\n#LI-DM1\nÂ\nÂ\nWhatâs in it For You?\n• Flexibility & Work-Life Balance: Flex My Way is a set of supportive workplace policies designed to help manage personal and professional responsibilities, whether caring for family, giving back to the community, or finding time to refresh and reset. This builds upon our flexible work arrangements, including work from anywhere for up to 8 weeks per year, empowering employees to achieve a better work-life balance.\n• Career Development and Growth: By fostering a culture of continuous learning and skill development, we prepare our talent to tackle tomorrowâs challenges and deliver real-world solutions. Our Grow My Way programming and skills-first approach ensures you have the tools and knowledge to grow, lead, and thrive in an AI-enabled future.\n• Industry Competitive Benefits: We offer comprehensive benefit plans to include flexible vacation, two company-wide Mental Health Days off, access to the Headspace app, retirement savings, tuition reimbursement, employee incentive programs, and resources for mental, physical, and financial wellbeing.\n• Culture: Globally recognized, award-winning reputation for inclusion and belonging, flexibility, work-life balance, and more. We live by our values: Obsess over our Customers, Compete to Win, Challenge (Y)our Thinking, Act Fast / Learn Fast, and Stronger Together.\n• Social Impact: Make an impact in your community with our Social Impact Institute. We offer employees two paid volunteer days off annually and opportunities to get involved with pro-bono consulting projects and Environmental, Social, and Governance (ESG) initiatives.\n• Making a Real-World Impact: â¯ We are one of the few companies globally that helps its customers pursue justice, truth, and transparency. Together, with the professionals and institutions we serve, we help uphold the rule of law, turn the wheels of commerce, catch bad actors, report the facts, and provide trusted, unbiased information to people all over the world.\nÂ\nÂ\nIn the United States, Thomson Reuters offers a comprehensive benefits package to our employees. Our benefit package includes market competitive health, dental, vision, disa",
-   "tags": [
-    "product",
-    "policy",
-    "mentoring",
-    "software engineering",
-    "coding",
-    "data",
-    "ai",
-    "craft",
-    "writing",
-    "teaching"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 4 day(s) ago and still listed as active",
-   "checked": "2026-12-24T19:34:36.182Z",
-   "repNote": "no posts calling “Thomson Reuters” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-19)",
-   "firstSeen": "2026-12-22T19:58:30.672Z"
-  },
-  {
-   "id": "f-1nkk9og",
-   "title": "Product Specialist",
-   "org": "Thomson Reuters",
-   "url": "https://remoteOK.com/remote-jobs/remote-product-specialist-thomson-reuters-1139351",
-   "source": "Remote OK",
-   "sourceUrl": "https://remoteok.com",
-   "kind": "job",
-   "jobType": "",
-   "fields": [
-    "tech",
-    "art",
-    "research"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "US Only",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-21T02:40:08+00:00",
-   "blurb": "Job Description In the role of Product Specialist, you will serve as a customer-facing legal-tech enablement expert, training and supporting customers on CoCounsel, Practical Law, and Westlawâespecially AI prompting and legal/risk use…",
-   "fullText": "Job Description\nIn the role of Product Specialist, you will serve as a customer-facing legal-tech enablement expert, training and supporting customers on CoCounsel, Practical Law, and Westlawâespecially AI prompting and legal/risk use cases. You will deliver live trainings, workshops, webinars, office hours, and hands-on support, while creating scalable adoption resources such as tutorials, guides, newsletters, training decks, and in-product materials.\nYou will also analyze usage data and customer feedback to identify adoption challenges, improve enablement content, support product launches, and collaborate with Customer Success, Product Marketing, Sales, Support, Technical Consultants, and training teams.\nKey Responsibilities\nCustomer Training & Live Product Enablement\n• Serve as a product expert for CoCounsel, Practical Law, and Westlaw, guiding customers through features, capabilities, and best practices for legal or risk use cases.\n• Deliver customer trainings, workshops, webinars, office hours, and hands-on support in AI prompt engineering, translating complex product concepts into clear, actionable guidance\n• Serve as a trusted resource to customers and CSMs, providing timely guidance on product functionality and training needs\nScalable Content & Digital Outreach\n• Support the execution of scaled adoption programs including cohorts, communities, webinars, and self-service resources\n• Create content for customer enablement , including webinars, newsletters, in-product guides, training decks, and self-service materials in collaboration with Digital Program CSMsÂ\n• Analyze usage data, customer feedback, and support signals to identify where customers struggle and surface insights to inform content priorities and program improvements\n• Contribute to the team's content library by developing tutorials, documentation, how-to guides, and product training materials\nInternal Enablement for CSMs & Escalation\n• Collaborate with Digital Program CSMs to support strategic initiatives and content delivery\n• Partner with Customer Success, Product Marketing, Education Training Managers, Sales, Support, and Technical Consultants to source, adapt, and create training content for customers and internal teams\nProduct Launch Support\n• Participate in product launch activities by supporting training content development and delivery\nRequired Qualifications\n• 5+ years experience in Customer Success, Solutions/Technical Consulting, Technical Marketing, Professional Services, or Enablement in B2B SaaS\n• Legal tech platformsÂ\n• Enterprise SaaS platforms with scaled customer success or enablement motions\n• Document automation or contract lifecycle management toolsÂ\n• Experience delivering scaled customer training programs including webinars, workshops, and self-service content in a SaaS environment\n• Proven ability to create technical and customer-facing content that drives measurable adoption outcomes\n• Working knowledge of legal software applications (case management, document management, billing)Â\n• Working knowledge of AI prompt engineering and ability to coach customers on effective usage\nPreferred Qualifications\n• Hands-on product expertise in CoCounsel, Practical Law, and WestlawÂ\n• JD or Paralegal background\n#LI-BS1\nÂ\nÂ\nWhatâs in it For You?\n• Flexibility & Work-Life Balance: Flex My Way is a set of supportive workplace policies designed to help manage personal and professional responsibilities, whether caring for family, giving back to the community, or finding time to refresh and reset. This builds upon our flexible work arrangements, including work from anywhere for up to 8 weeks per year, empowering employees to achieve a better work-life balance.\n• Career Development and Growth: By fostering a culture of continuous learning and skill development, we prepare our talent to tackle tomorrowâs challenges and deliver real-world solutions. Our Grow My Way programming and skills-first approach ensures you have the tools and knowledge to grow, lead, and thrive in an AI-enabled future.\n• Industry Competitive Benefits: We offer comprehensive benefit plans to include flexible vacation, two company-wide Mental Health Days off, access to the Headspace app, retirement savings, tuition reimbursement, employee incentive programs, and resources for mental, physical, and financial wellbeing.\n• Culture: Globally recognized, award-winning reputation for inclusion and belonging, flexibility, work-life balance, and more. We live by our values: Obsess over our Customers, Compete to Win, Challenge (Y)our Thinking, Act Fast / Learn Fast, and Stronger Together.\n• Social Impact: Make an impact in your community with our Social Impact Institute. We offer employees two paid volunteer days off annually and opportunities to get involved with pro-bono consulting projects and Environmental, Social, and Governance (ESG) initiatives.\n• Making a Real-World Impact: â¯ We are one of the few companies globally that helps its customers pursue justice, truth, and transparency. Together, with the professionals and institutions we serve, we help uphold the rule of law, turn the wheels of commerce, catch bad actors, report the facts, and provide trusted, unbiased information to people all over the world.\nÂ\nÂ\nIn the United States, Thomson Reuters offers a comprehensive benefits package to our employees. Our benefit package includes market competitive health, dental, vision, disability, and life insurance programs, as well as a competitive 401k plan with company match. In addition, Thomson Reuters offers market leading work life benefits with competitive vacation, sick and safe paid time off, paid holidays (including two company mental health days off), parental leave, sabbatical leave. These benefits meet or exceeds the requirements of paid time off in accordance with any applicable state or municipal laws. Finally, Thomson Reuters offers the following additional benefits: optional hospital, accident and sickness insurance paid 100% by the employee; optional life and AD&D insurance paid 100% by the employee; Flexible Spending and Health Savings Accounts; fitness reimbursement; access to Employee Assistance Program; Group Legal Identity Theft Protection benefit paid 100% by employee; access to 529 Plan; commuter benefits; Adoption & Surrogacy Assistance; Tuition Reimbursement; and access to Employee Stock Purchase Plan. For Minnesota Applicants interested in the state benefit plan, please click here\nThomson Reuters complies with local laws that require upfront disclosure of the expected pay range for a position. The base compensation range varies across locations.&#xa;&#xa;For any eligible US locations, unless otherwise noted, the base compensation range for this role is $74,200 USD - $137,800 USD.&#xa;&#xa;Base pay is positioned within the range based on several factors including an individualâs knowledge, skills and experience with consideration given to internal equity. Base pay is one part of a comprehensive Total Reward program which also includes flexible and supportive benefits and other wellbeing programs.&#xa;This role may also be eligible for an Annual Bonus based on a combination of enterprise and individual performance.&#xa;\nThis job posting will close 02/28/2027.\nAbout Us\nThomson Reuters informs the way forward by bringing together the trusted content and technology that people and organizations need to make the right decisions. We serve professionals across legal, tax, accounting, compliance, government, and media. Our products combine highly specialized software and insights to empower professionals with the data, intelligence, and solutions needed to make informed decisions, and to help institutions in their pursuit of justice, truth, and transparency. Reuters, part of Thomson Reuters, is a world leading provider of trusted journalism and news.\nWe are powered by the talents of 26,000 employees across more than 70 countries, where everyone has a chance to contribute and grow profess",
-   "tags": [
-    "ai",
-    "policy",
-    "teaching",
-    "software engineering",
-    "coding",
-    "data",
-    "product",
-    "craft",
-    "writing",
-    "mentoring"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 4 day(s) ago and still listed as active",
-   "checked": "2026-12-24T19:34:36.182Z",
-   "repNote": "no posts calling “Thomson Reuters” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-19)",
-   "firstSeen": "2026-12-22T19:58:30.672Z"
   },
   {
    "id": "f-1e4jd4o",
@@ -775,7 +773,7 @@
    "tags": [],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-24T19:34:50.756Z",
+   "checked": "2026-12-25T19:22:19.397Z",
    "repNote": "no posts calling “Weekday AI” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
    "firstSeen": "2026-12-21T21:43:30.358Z"
   },
@@ -805,7 +803,7 @@
    ],
    "rep": "call",
    "verifyNote": "application page is live and says it's open",
-   "checked": "2026-12-24T19:34:27.095Z",
+   "checked": "2026-12-25T19:22:02.317Z",
    "repNote": "no posts calling “proofpoint” a scam on Reddit (r/Scams, r/artbusiness) or Hacker News (checked 2026-12-19)",
    "firstSeen": "2026-12-19T18:13:04.557Z"
   },
@@ -836,7 +834,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-24T19:34:48.543Z",
+   "checked": "2026-12-25T19:22:17.766Z",
    "repNote": "no posts calling “Weekday AI” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
    "firstSeen": "2026-12-17T19:01:35.060Z"
   },
@@ -866,7 +864,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-24T19:34:47.220Z",
+   "checked": "2026-12-25T19:22:16.823Z",
    "repNote": "no posts calling “Weekday AI” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
    "firstSeen": "2026-12-15T11:24:02.514Z"
   },
@@ -897,7 +895,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-24T19:34:41.320Z",
+   "checked": "2026-12-25T19:22:15.718Z",
    "repNote": "no posts calling “Weekday AI” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
    "firstSeen": "2026-12-09T00:40:57.141Z"
   },
@@ -926,7 +924,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-24T19:34:40.890Z",
+   "checked": "2026-12-25T19:22:15.122Z",
    "repNote": "no posts calling “Grasshopper Bank” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-04)",
    "firstSeen": "2026-12-04T22:02:05.481Z"
   },
@@ -956,7 +954,7 @@
     "curatorial"
    ],
    "rep": "call",
-   "checked": "2026-12-24T19:34:36.182Z",
+   "checked": "2026-12-25T19:22:11.710Z",
    "repNote": "no posts calling “lincolncenter” a scam on Reddit (r/Scams, r/artbusiness) or Hacker News (checked 2026-11-26)",
    "firstSeen": "2026-11-26T22:57:08.717Z",
    "verifyNote": "application page is live; open until 2027-01-24"
@@ -1262,6 +1260,9 @@
   "f-1355glh": "2026-12-23T19:38:58.229Z",
   "f-cpb6fz": "2026-12-23T19:38:58.229Z",
   "f-wuxdxt": "2026-12-23T19:38:58.229Z",
-  "f-1nab22q": "2026-12-23T19:38:58.229Z"
+  "f-1nab22q": "2026-12-23T19:38:58.229Z",
+  "f-4mwkkn": "2026-12-25T19:23:10.527Z",
+  "f-5dtkhw": "2026-12-25T19:23:10.527Z",
+  "f-tnsk44": "2026-12-25T19:23:10.527Z"
  }
 }
