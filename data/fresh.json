@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:32:34.897Z",
+ "updated": "2026-12-28T23:26:49.623Z",
  "sources": [
   {
    "name": "NYU ITP / IMA opportunities",
@@ -29,7 +29,7 @@
    "name": "Surface Design Association",
    "url": "https://www.surfacedesign.org/",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "name": "Fashionista",
@@ -47,7 +47,7 @@
    "name": "Remotive",
    "url": "https://remotive.com",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "name": "Jobicy",
@@ -59,13 +59,13 @@
    "name": "Remote OK",
    "url": "https://remoteok.com",
    "ok": true,
-   "count": 75
+   "count": 74
   },
   {
    "name": "SimplifyJobs new-grad list",
    "url": "https://github.com/SimplifyJobs/New-Grad-Positions",
    "ok": true,
-   "count": 107
+   "count": 109
   }
  ],
  "programs": {
@@ -89,17 +89,17 @@
      "location": "London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA"
     }
    ],
-   "checked": "2026-12-27T18:30:12.754Z"
+   "checked": "2026-12-28T23:25:10.974Z"
   },
   "outreachy": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-27T18:30:12.987Z"
+   "checked": "2026-12-28T23:25:11.594Z"
   },
   "gsoc": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-27T18:30:13.219Z"
+   "checked": "2026-12-28T23:25:11.717Z"
   },
   "mlh-fellowship": {
    "open": true,
@@ -111,7 +111,7 @@
      "url": "https://fellowship.mlh.com/"
     }
    ],
-   "checked": "2026-12-27T18:30:13.613Z"
+   "checked": "2026-12-28T23:25:12.142Z"
   },
   "codepath-instructor": {
    "open": true,
@@ -123,57 +123,57 @@
      "location": "Remote, United States"
     }
    ],
-   "checked": "2026-12-27T18:30:13.669Z"
+   "checked": "2026-12-28T23:25:12.209Z"
   },
   "venture-for-america": {
    "open": false,
    "reason": "page didn't load for our check (fetch failed)",
-   "checked": "2026-12-27T18:30:15.922Z"
+   "checked": "2026-12-28T23:25:14.389Z"
   },
   "techcongress": {
    "open": false,
    "reason": "page says it's closed",
-   "checked": "2026-12-27T18:30:16.079Z"
+   "checked": "2026-12-28T23:25:14.702Z"
   },
   "loc-junior-fellows": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-12-27T18:30:16.127Z"
+   "checked": "2026-12-28T23:25:14.782Z"
   },
   "smithsonian-internships": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-12-27T18:30:16.127Z"
+   "checked": "2026-12-28T23:25:14.782Z"
   },
   "fulbright": {
    "open": false,
    "reason": "page says it's closed",
-   "checked": "2026-12-27T18:30:16.428Z"
+   "checked": "2026-12-28T23:25:15.075Z"
   },
   "craft-research-fund": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-27T18:30:16.593Z"
+   "checked": "2026-12-28T23:25:15.224Z"
   },
   "warhol-arts-writers": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-27T18:30:17.143Z"
+   "checked": "2026-12-28T23:25:15.801Z"
   },
   "pasold": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-12-27T18:30:17.143Z"
+   "checked": "2026-12-28T23:25:15.801Z"
   },
   "met-costume-institute": {
    "open": false,
    "reason": "page didn't load for our check (429)",
-   "checked": "2026-12-27T18:30:17.284Z"
+   "checked": "2026-12-28T23:25:16.007Z"
   },
   "arttable-fellowship": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-12-27T18:30:17.388Z"
+   "checked": "2026-12-28T23:25:16.174Z"
   },
   "processing-fellowship": {
    "open": true,
@@ -185,37 +185,37 @@
      "url": "https://processingfoundation.org/programs/open-calls/"
     }
    ],
-   "checked": "2026-12-27T18:30:17.572Z"
+   "checked": "2026-12-28T23:25:16.374Z"
   },
   "eyebeam-agency": {
    "open": false,
    "reason": "deadline has passed",
-   "checked": "2026-12-27T18:30:17.959Z"
+   "checked": "2026-12-28T23:25:16.687Z"
   },
   "solitude-web-residencies": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-12-27T18:30:17.959Z"
+   "checked": "2026-12-28T23:25:16.687Z"
   },
   "lacma-art-tech": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-27T18:30:18.066Z"
+   "checked": "2026-12-28T23:25:16.842Z"
   },
   "rhizome-microgrants": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-12-27T18:30:18.177Z"
+   "checked": "2026-12-28T23:25:16.949Z"
   },
   "creative-capital": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-27T18:30:18.336Z"
+   "checked": "2026-12-28T23:25:17.061Z"
   },
   "fashion-trust-us": {
    "open": false,
    "reason": "deadline has passed",
-   "checked": "2026-12-27T18:30:18.497Z"
+   "checked": "2026-12-28T23:25:17.222Z"
   },
   "outschool": {
    "open": true,
@@ -226,7 +226,7 @@
      "url": "https://teach.outschool.com/"
     }
    ],
-   "checked": "2026-12-27T18:30:18.806Z"
+   "checked": "2026-12-28T23:25:17.563Z"
   },
   "smithsonian-transcription": {
    "open": true,
@@ -237,7 +237,7 @@
      "url": "https://transcription.si.edu/"
     }
    ],
-   "checked": "2026-12-27T18:30:18.934Z"
+   "checked": "2026-12-28T23:25:17.680Z"
   },
   "loc-by-the-people": {
    "open": true,
@@ -248,7 +248,7 @@
      "url": "https://crowd.loc.gov/"
     }
    ],
-   "checked": "2026-12-27T18:30:18.980Z"
+   "checked": "2026-12-28T23:25:17.763Z"
   },
   "zooniverse": {
    "open": true,
@@ -259,21 +259,20 @@
      "url": "https://www.zooniverse.org/projects?discipline=arts"
     }
    ],
-   "checked": "2026-12-27T18:30:19.851Z"
+   "checked": "2026-12-28T23:25:25.347Z"
   }
  },
  "removed": {
   "counts": {
    "no link to an actual application": 15,
-   "news round-up, not a listing": 13,
-   "scam red flags": 1,
-   "no sign on the page that it's open": 8,
+   "news round-up, not a listing": 14,
+   "scam red flags": 3,
+   "no sign on the page that it's open": 7,
    "application page says it's closed": 1,
    "application page is dead": 4,
    "page blocks automated checks and has no future deadline we can confirm": 2,
    "deadline passed": 3,
-   "scam cross-check not finished yet": 70,
-   "called a scam on Reddit / Hacker News": 1
+   "scam cross-check not finished yet": 78
   },
   "flagged": [
    {
@@ -282,88 +281,133 @@
     "why": "scam red flags: interview or contact over a chat app"
    },
    {
-    "title": "AI Engineer",
+    "title": "Partner Program Manager",
+    "org": "Twilio",
+    "why": "scam red flags: asks you to buy things"
+   },
+   {
+    "title": "Manager, Software Engineering",
+    "org": "Twilio",
+    "why": "scam red flags: asks you to buy things"
+   },
+   {
+    "title": "Board Certified Behavior Analyst (BCBA) Tuition Reimbursement Offered!!",
+    "org": "Above and Beyond Therapy",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "AI Product Manager, Agents & Orchestration",
+    "org": "1mind",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Security Engineer, AI Platform",
+    "org": "Brain Co.",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Board Certified Behavior Analyst (BCBA) REMOTE",
+    "org": "Above and Beyond Therapy",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Postdoctoral Research Fellow - Applied Biostatistics, Clinical Trial Simulation",
+    "org": "Boehringer Ingelheim",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Associate, Insurance Product Strategy & Innovation",
+    "org": "Oscar",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Machine Learning Engineer, Robotics",
+    "org": "Path Robotics",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Forward Deployed Software Engineer",
+    "org": "webAI",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Embedded Systems Engineer",
+    "org": "webAI",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Software Engineer",
+    "org": "Quest Analytics",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Machine Learning Engineer L3",
+    "org": "Twilio",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Machine Learning Engineer L2",
+    "org": "Twilio",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Field Customer/Tech Training Instructor",
+    "org": "Lightspeed DMS",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Creative Operations Manager",
+    "org": "Phantom",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Business Analyst",
+    "org": "webAI",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Brand Designer",
+    "org": "Phantom",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Mission Integration Engineer, Platform",
+    "org": "webAI",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Product Marketing Manager",
+    "org": "Renewed Vision",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Designer (Temporary)",
+    "org": "The New York Times",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Product Owner",
     "org": "Makai Labs",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Autonomous Systems Security Engineer",
-    "org": "Anthropic",
+    "title": "Content & Communications Manager (Contract)",
+    "org": "SafeBreach",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Enterprise Sales Executive, Consumer Products and Services",
-    "org": "Toptal",
-    "why": "called a scam on Reddit / Hacker News (2 posts)"
-   },
-   {
-    "title": "Mechanical II",
-    "org": "CannonDesign",
+    "title": "Channel Sales Engineer II",
+    "org": "Huntress",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "National Real Estate Practice Leader",
-    "org": "IMA Financial Group",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "AI Engineer, Customer Experience",
+    "title": "Community Manager",
     "org": "Boulevard",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Solutions Engineer",
-    "org": "Neo4j",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Freelance Motion Designer",
-    "org": "HUSH",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Research Engineer - RL Infrastructure",
-    "org": "Prime Intellect",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Database Developer",
-    "org": "Oddball",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Mechanical Design Engineer",
-    "org": "Nebius",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Northwest Community Manager (Seattle, Portland, Los Angeles, or Bay Area)",
-    "org": "Mem Global",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Technical Solution Analyst",
-    "org": "GridUnity",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Machine Learning PhD Intern, Economics",
-    "org": "Instacart",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Content Syndication Specialist",
-    "org": "Launch Potato",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "System Engineer (Token Factory)",
-    "org": "Nebius",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Group Product Manager, Lucie Platform",
-    "org": "Oscar",
+    "title": "Content Orchestrator",
+    "org": "Mission Inbox",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
@@ -430,135 +474,10 @@
     "title": "Researcher",
     "org": "Civitech",
     "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Remote Office Assistant",
-    "org": "Coalition Technologies ",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Customer Service Representative",
-    "org": "ShyftOff",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Submissions Open for 2027 ATMI National Conference",
-    "org": "",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Founding Creative Lead — 3D Games, Robotics & Film (NYC; Equity Initially)",
-    "org": "",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Freelance Writer",
-    "org": "IAPWE",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Freelance Copywriter",
-    "org": "Coalition Technologies ",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Full-Stack Developer",
-    "org": "Fluence International, Inc.",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Lincoln Center is Hiring Docents for Immersive Project in Jan 2027!",
-    "org": "",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Advancement Data and Reporting Analyst - 2025960",
-    "org": "World Relief",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
    }
   ]
  },
  "items": [
-  {
-   "id": "f-88871n",
-   "title": "Safety Engineer (Backend Leaning)",
-   "org": "Elevenlabs",
-   "url": "https://jobicy.com/jobs/172060-safety-engineer-backend-leaning-2",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "job",
-   "jobType": "Full-Time",
-   "fields": [
-    "tech",
-    "art",
-    "research"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Hungary,  Ireland,  Poland,  Spain,  Switzerland,  UK,  USA",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-27T02:42:18+00:00",
-   "blurb": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of…",
-   "fullText": "About ElevenLabs\nElevenLabs is an AI research and product company transforming how we interact with technology.\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always.\nWe have expanded from voice into three main platforms:\n•\nElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale.\n•\nElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages.\n•\nElevenAPI gives developers access to our leading AI audio foundational models.\nEverything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you.\nHow we work\n•\nHigh-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy.\n•\nImpact not job titles: We don’t have job titles. Instead, it’s about the impact you have. No task is above or beneath you.\n•\nAI first: We use AI to move faster with higher-quality results. We do this across the whole company—from engineering to growth to operations.\n•\nExcellence everywhere: Everything we do should match the quality of our AI models.\n•\nGlobal team: We prioritize your talent, not your location.\nWhat we offer\n•\nInnovative culture: You’ll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of what’s possible.\n•\nGrowth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities.\n•\nLearning & development : ElevenLabs proactively supports professional development through an annual discretionary stipend.\n•\nSocial travel : We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose.\n•\nAnnual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and Cancún\n•\nCo-working : If you’re not located near one of our main hubs, we offer a monthly co-working stipend.\nWhat you’ll do\n•\nBuild safety systems: Design, develop, and scale automated moderation systems, abuse detection capabilities, and guardrails for AI agents across ElevenLabs’ products.\n•\nRespond to emerging threats: Partner closely with the Investigations team to identify emerging abuse patterns, understand evolving threats, and continuously improve existing safety systems, detection mechanisms, and guardrails to address new risks.\n•\nOwn production infrastructure: Build and maintain a growing ecosystem of internal safety services, taking ownership of their architecture, deployment, reliability, monitoring, and ongoing operation.\n•\nBring ML models into production: Partner closely with ML engineers to deploy and integrate fine-tuned and proprietary ML models into production safety systems, ensuring they operate reliably and efficiently at scale.\n•\nBuild end-to-end solutions: Develop backend services, APIs, internal tools, and user-facing interfaces that enable effective moderation, safety operations, and policy enforcement.\n•\nCollaborate across teams: Work closely with Product, Legal, and Safety Policy teams to translate business, regulatory, and policy requirements into scalable engineering solutions.\n•\nProduct: Understand and navigate the tradeoffs between product growth, user experience, and platform safety.\n•\nLegal: Translate legal and regulatory requirements into practical, scalable safety systems.\n•\nSafety Policy: Collaborate on how safety policies are implemented technically, while helping inform policy decisions through an understanding of engineering capabilities and constraints.\n•\nShape our technical direction: Contribute to architectural decisions and help define how our safety infrastructure evolves as our products, users, and safety challenges grow.\nRequirements\n•\n5+ years of software engineering experience building and operating production systems.\n•\nStrong backend engineering experience, including designing APIs, working with databases, and building scalable services.\n•\nProficiency in Python and experience with modern backend frameworks.\n•\nExperience building and maintaining distributed systems and cloud-based applications.\n•\nComfortable owning systems end to end, from technical design and implementation through deployment, monitoring, and ongoing maintenance.\n•\nExperience working across different parts of the stack, with the ability to build internal tools or frontend interfaces when needed.\n•\nStrong problem-solving skills and an ability to navigate ambiguous requirements and make pragmatic engineering decisions.\n•\nAbility to collaborate effectively with engineers and non-technical stakeholders across different functions.\nBonus\n•\nExperience building Trust & Safety, content moderation, fraud detection, or abuse prevention systems.\n•\nExperience building guardrails or safety infrastructure for AI agents and LLM-based applications.\n•\nExperience deploying and integrating ML models into production applications.\n•\nFamiliarity with Kubernetes, Docker, CI/CD pipelines, and cloud infrastructure (AWS/GCP).\n•\nExperience with monitoring and observability tools such as Prometheus and Grafana.\n•\nExperience with React or other modern frontend frameworks.\n•\nExperience with real-time data processing, event-driven architectures, or technologies such as Kafka and Redis.\nLocation\nThis role is remote and can be executed globally. If you prefer, you can work from our offices in London, New York, San Francisco, and Warsaw.\n#LI-DNI\nWe are an equal opportunity employer and do not discriminate on the basis of race, religion, national origin, gender, sexual orientation, age, veteran status, disability or other legally protected statuses.\nTo find out how we use and protect your personal data during the hiring process, please see our Candidate Privacy Notice .",
-   "tags": [
-    "python",
-    "react",
-    "web development",
-    "software engineering",
-    "data",
-    "ai",
-    "machine learning",
-    "llm",
-    "ux",
-    "product"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-27T18:30:45.553Z",
-   "repNote": "no posts calling “Elevenlabs” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-16)",
-   "firstSeen": "2026-12-27T18:32:34.897Z"
-  },
-  {
-   "id": "f-9dbugf",
-   "title": "Full-Stack Engineer",
-   "org": "Elevenlabs",
-   "url": "https://jobicy.com/jobs/172057-full-stack-engineer-15",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "kind": "job",
-   "jobType": "Full-Time",
-   "fields": [
-    "tech",
-    "art",
-    "research"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Bulgaria,  Germany,  Ireland,  Netherlands,  Spain,  UK,  USA",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-27T02:41:40+00:00",
-   "blurb": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of…",
-   "fullText": "About ElevenLabs\nElevenLabs is an AI research and product company transforming how we interact with technology.\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always.\nWe have expanded from voice into three main platforms:\n•\nElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale.\n•\nElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages.\n•\nElevenAPI gives developers access to our leading AI audio foundational models.\nEverything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you.\nHow we work\n•\nHigh-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy.\n•\nImpact not job titles: We don’t have job titles. Instead, it’s about the impact you have. No task is above or beneath you.\n•\nAI first: We use AI to move faster with higher-quality results. We do this across the whole company—from engineering to growth to operations.\n•\nExcellence everywhere: Everything we do should match the quality of our AI models.\n•\nGlobal team: We prioritize your talent, not your location.\nWhat we offer\n•\nInnovative culture: You’ll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of what’s possible.\n•\nGrowth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities.\n•\nLearning & development : ElevenLabs proactively supports professional development through an annual discretionary stipend.\n•\nSocial travel : We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose.\n•\nAnnual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and Cancún\n•\nCo-working : If you’re not located near one of our main hubs, we offer a monthly co-working stipend.\nAbout the role\nWe are looking for Full-Stack engineers to develop and maintain both front-end and back-end components of our product suite.\nYour general responsibilities will include:\n•\nBuilding and maintaining our products and platform on top of our cutting-edge voice models, which will be used by millions of users.\n•\nHigh degrees of ownership. You will be responsible for shipping end-to-end features across the front and back ends of our stack, as well as helping set the direction of the features and products you're working on.\n•\nCollaborating closely with others on the Engineering, Growth and Sales teams to understand, and design solutions for, our customer and internal team’s most important problems and workflows.\nWe believe in pairing engineers with work that matches their strengths and interests. This means that there is significant flexibility in staffing engineers across the company.\nSpecific responsibilities might include:\n•\nScoping and building brand new proof of concept products, sometimes directly with partner customers, that could later be scaled to capture entirely new markets.\n•\nImproving our existing products to ensure that they’re intuitive, powerful and make innovative use of our research team’s latest break-throughs. This could involve making sweeping UX changes, adding significant functionality, or building integrations with other common consumer/enterprise solutions.\n•\nMaintaining and strengthening our internal infrastructure as we scale and grow to ensure that our products remain live, performant and secure.\n•\nWorking to collect, manage, and process massive-scale datasets to lay the groundwork for the next generation of voice models at the forefront of generative AI.\nRequirements\nWe do not require any formal experience, certifications, or degrees. Instead, we are seeking enthusiastic software engineers who can showcase solving impressively hard problems with artifacts such as past projects, designs, or GitHub contributions.\nWe do require:\n•\nExpertise in Python\n•\nExperience with Web Development using Typescript/React\n•\nFamiliarity with common software and system design patterns and infrastructure including APIs, cloud infrastructure tools, storage solutions, data structures etc.\n•\nBonus: Test design and security awareness\nLocation\nThis role is remote and can be executed globally. If you prefer, you can work from our offices in London, New York, San Francisco, and Warsaw.\n#LI-Remote\nWe are an equal opportunity employer and do not discriminate on the basis of race, religion, national origin, gender, sexual orientation, age, veteran status, disability or other legally protected statuses.\nTo find out how we use and protect your personal data during the hiring process, please see our Candidate Privacy Notice .",
-   "tags": [
-    "web development",
-    "ai",
-    "privacy",
-    "python",
-    "javascript",
-    "react",
-    "software engineering",
-    "data",
-    "open source",
-    "git"
-   ],
-   "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-27T18:30:45.553Z",
-   "repNote": "no posts calling “Elevenlabs” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-16)",
-   "firstSeen": "2026-12-27T18:32:34.897Z"
-  },
   {
    "id": "f-1355glh",
    "title": "Manager, AI Implementation (Firm Library & Integrations)",
@@ -594,8 +513,8 @@
     "writing"
    ],
    "rep": "job",
-   "verifyNote": "posted 5 day(s) ago and still listed as active",
-   "checked": "2026-12-27T18:30:45.553Z",
+   "verifyNote": "posted 6 day(s) ago and still listed as active",
+   "checked": "2026-12-28T23:25:42.448Z",
    "repNote": "no posts calling “Thomson Reuters” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-19)",
    "firstSeen": "2026-12-23T19:38:58.229Z"
   },
@@ -622,7 +541,7 @@
    "tags": [],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-27T18:30:54.437Z",
+   "checked": "2026-12-28T23:25:52.567Z",
    "repNote": "no posts calling “Weekday AI” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
    "firstSeen": "2026-12-21T21:43:30.358Z"
   },
@@ -652,7 +571,7 @@
    ],
    "rep": "call",
    "verifyNote": "application page is live and says it's open",
-   "checked": "2026-12-27T18:30:33.450Z",
+   "checked": "2026-12-28T23:25:35.176Z",
    "repNote": "no posts calling “proofpoint” a scam on Reddit (r/Scams, r/artbusiness) or Hacker News (checked 2026-12-19)",
    "firstSeen": "2026-12-19T18:13:04.557Z"
   },
@@ -683,7 +602,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-27T18:30:52.160Z",
+   "checked": "2026-12-28T23:25:50.592Z",
    "repNote": "no posts calling “Weekday AI” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
    "firstSeen": "2026-12-17T19:01:35.060Z"
   },
@@ -713,7 +632,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-27T18:30:51.148Z",
+   "checked": "2026-12-28T23:25:48.694Z",
    "repNote": "no posts calling “Weekday AI” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
    "firstSeen": "2026-12-15T11:24:02.514Z"
   },
@@ -744,7 +663,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-27T18:30:49.456Z",
+   "checked": "2026-12-28T23:25:46.628Z",
    "repNote": "no posts calling “Weekday AI” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
    "firstSeen": "2026-12-09T00:40:57.141Z"
   },
@@ -773,7 +692,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-27T18:30:48.955Z",
+   "checked": "2026-12-28T23:25:46.049Z",
    "repNote": "no posts calling “Grasshopper Bank” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-04)",
    "firstSeen": "2026-12-04T22:02:05.481Z"
   }
