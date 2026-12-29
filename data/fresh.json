@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:26:49.623Z",
+ "updated": "2026-12-29T20:53:40.136Z",
  "sources": [
   {
    "name": "NYU ITP / IMA opportunities",
@@ -35,7 +35,7 @@
    "name": "Fashionista",
    "url": "https://fashionista.com/",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "name": "ProFellow",
@@ -59,7 +59,7 @@
    "name": "Remote OK",
    "url": "https://remoteok.com",
    "ok": true,
-   "count": 74
+   "count": 78
   },
   {
    "name": "SimplifyJobs new-grad list",
@@ -89,17 +89,17 @@
      "location": "London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA"
     }
    ],
-   "checked": "2026-12-28T23:25:10.974Z"
+   "checked": "2026-12-29T20:50:54.127Z"
   },
   "outreachy": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-28T23:25:11.594Z"
+   "checked": "2026-12-29T20:50:54.507Z"
   },
   "gsoc": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-28T23:25:11.717Z"
+   "checked": "2026-12-29T20:50:54.680Z"
   },
   "mlh-fellowship": {
    "open": true,
@@ -111,7 +111,7 @@
      "url": "https://fellowship.mlh.com/"
     }
    ],
-   "checked": "2026-12-28T23:25:12.142Z"
+   "checked": "2026-12-29T20:50:55.061Z"
   },
   "codepath-instructor": {
    "open": true,
@@ -123,57 +123,57 @@
      "location": "Remote, United States"
     }
    ],
-   "checked": "2026-12-28T23:25:12.209Z"
+   "checked": "2026-12-29T20:50:55.113Z"
   },
   "venture-for-america": {
    "open": false,
    "reason": "page didn't load for our check (fetch failed)",
-   "checked": "2026-12-28T23:25:14.389Z"
+   "checked": "2026-12-29T20:50:57.371Z"
   },
   "techcongress": {
    "open": false,
    "reason": "page says it's closed",
-   "checked": "2026-12-28T23:25:14.702Z"
+   "checked": "2026-12-29T20:50:57.567Z"
   },
   "loc-junior-fellows": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-12-28T23:25:14.782Z"
+   "checked": "2026-12-29T20:50:57.637Z"
   },
   "smithsonian-internships": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-12-28T23:25:14.782Z"
+   "checked": "2026-12-29T20:50:57.637Z"
   },
   "fulbright": {
    "open": false,
    "reason": "page says it's closed",
-   "checked": "2026-12-28T23:25:15.075Z"
+   "checked": "2026-12-29T20:50:57.954Z"
   },
   "craft-research-fund": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-28T23:25:15.224Z"
+   "checked": "2026-12-29T20:50:58.130Z"
   },
   "warhol-arts-writers": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-28T23:25:15.801Z"
+   "checked": "2026-12-29T20:50:58.715Z"
   },
   "pasold": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-12-28T23:25:15.801Z"
+   "checked": "2026-12-29T20:50:58.715Z"
   },
   "met-costume-institute": {
    "open": false,
    "reason": "page didn't load for our check (429)",
-   "checked": "2026-12-28T23:25:16.007Z"
+   "checked": "2026-12-29T20:50:58.879Z"
   },
   "arttable-fellowship": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-12-28T23:25:16.174Z"
+   "checked": "2026-12-29T20:50:58.993Z"
   },
   "processing-fellowship": {
    "open": true,
@@ -185,37 +185,37 @@
      "url": "https://processingfoundation.org/programs/open-calls/"
     }
    ],
-   "checked": "2026-12-28T23:25:16.374Z"
+   "checked": "2026-12-29T20:50:59.237Z"
   },
   "eyebeam-agency": {
    "open": false,
    "reason": "deadline has passed",
-   "checked": "2026-12-28T23:25:16.687Z"
+   "checked": "2026-12-29T20:50:59.496Z"
   },
   "solitude-web-residencies": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-12-28T23:25:16.687Z"
+   "checked": "2026-12-29T20:50:59.496Z"
   },
   "lacma-art-tech": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-28T23:25:16.842Z"
+   "checked": "2026-12-29T20:50:59.646Z"
   },
   "rhizome-microgrants": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-12-28T23:25:16.949Z"
+   "checked": "2026-12-29T20:50:59.741Z"
   },
   "creative-capital": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-28T23:25:17.061Z"
+   "checked": "2026-12-29T20:50:59.924Z"
   },
   "fashion-trust-us": {
    "open": false,
    "reason": "deadline has passed",
-   "checked": "2026-12-28T23:25:17.222Z"
+   "checked": "2026-12-29T20:51:00.184Z"
   },
   "outschool": {
    "open": true,
@@ -226,7 +226,7 @@
      "url": "https://teach.outschool.com/"
     }
    ],
-   "checked": "2026-12-28T23:25:17.563Z"
+   "checked": "2026-12-29T20:51:00.482Z"
   },
   "smithsonian-transcription": {
    "open": true,
@@ -237,7 +237,7 @@
      "url": "https://transcription.si.edu/"
     }
    ],
-   "checked": "2026-12-28T23:25:17.680Z"
+   "checked": "2026-12-29T20:51:00.574Z"
   },
   "loc-by-the-people": {
    "open": true,
@@ -248,7 +248,7 @@
      "url": "https://crowd.loc.gov/"
     }
    ],
-   "checked": "2026-12-28T23:25:17.763Z"
+   "checked": "2026-12-29T20:51:00.629Z"
   },
   "zooniverse": {
    "open": true,
@@ -259,20 +259,20 @@
      "url": "https://www.zooniverse.org/projects?discipline=arts"
     }
    ],
-   "checked": "2026-12-28T23:25:25.347Z"
+   "checked": "2026-12-29T20:51:00.869Z"
   }
  },
  "removed": {
   "counts": {
    "no link to an actual application": 15,
-   "news round-up, not a listing": 14,
-   "scam red flags": 3,
-   "no sign on the page that it's open": 7,
+   "news round-up, not a listing": 13,
+   "scam red flags": 1,
+   "no sign on the page that it's open": 6,
    "application page says it's closed": 1,
    "application page is dead": 4,
    "page blocks automated checks and has no future deadline we can confirm": 2,
    "deadline passed": 3,
-   "scam cross-check not finished yet": 78
+   "scam cross-check not finished yet": 69
   },
   "flagged": [
    {
@@ -281,33 +281,63 @@
     "why": "scam red flags: interview or contact over a chat app"
    },
    {
-    "title": "Partner Program Manager",
-    "org": "Twilio",
-    "why": "scam red flags: asks you to buy things"
-   },
-   {
-    "title": "Manager, Software Engineering",
-    "org": "Twilio",
-    "why": "scam red flags: asks you to buy things"
-   },
-   {
-    "title": "Board Certified Behavior Analyst (BCBA) Tuition Reimbursement Offered!!",
-    "org": "Above and Beyond Therapy",
+    "title": "Counsel, Commercial & Product",
+    "org": "SeatGeek",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "AI Product Manager, Agents & Orchestration",
-    "org": "1mind",
+    "title": "Security Engineer, Detection and Response",
+    "org": "Baseten",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Security Engineer, AI Platform",
-    "org": "Brain Co.",
+    "title": "Manager, Professional Services Delivery",
+    "org": "Tenable",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Board Certified Behavior Analyst (BCBA) REMOTE",
-    "org": "Above and Beyond Therapy",
+    "title": "Health Project Planner V",
+    "org": "CannonDesign",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Solutions Engineer - Critical Infrastructure",
+    "org": "Echodyne",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Regional Sales Manager - U.S. Government Intelligence Community",
+    "org": "Echodyne",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Security Engineering Manager",
+    "org": "SkySlope",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Provider Data Operations Supervisor",
+    "org": "Oscar",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Project Manager, International Production",
+    "org": "BAMKO",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Logistics Coordinator",
+    "org": "BAMKO",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Threat Intelligence Analyst, Crypto (Transnational Crime Organizations)",
+    "org": "TRM Labs",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Social Media Contractor, Participant Community",
+    "org": "dscout",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
@@ -316,93 +346,8 @@
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Associate, Insurance Product Strategy & Innovation",
-    "org": "Oscar",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Machine Learning Engineer, Robotics",
-    "org": "Path Robotics",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Forward Deployed Software Engineer",
-    "org": "webAI",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Embedded Systems Engineer",
-    "org": "webAI",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Software Engineer",
-    "org": "Quest Analytics",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Machine Learning Engineer L3",
-    "org": "Twilio",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Machine Learning Engineer L2",
-    "org": "Twilio",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Field Customer/Tech Training Instructor",
-    "org": "Lightspeed DMS",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Creative Operations Manager",
-    "org": "Phantom",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Business Analyst",
-    "org": "webAI",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Brand Designer",
-    "org": "Phantom",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Mission Integration Engineer, Platform",
-    "org": "webAI",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Product Marketing Manager",
-    "org": "Renewed Vision",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Designer (Temporary)",
-    "org": "The New York Times",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Product Owner",
-    "org": "Makai Labs",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Content & Communications Manager (Contract)",
-    "org": "SafeBreach",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Channel Sales Engineer II",
-    "org": "Huntress",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Community Manager",
-    "org": "Boulevard",
+    "title": "Cloud Services Software Engineer",
+    "org": "NVIDIA",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
@@ -474,6 +419,61 @@
     "title": "Researcher",
     "org": "Civitech",
     "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Remote Office Assistant",
+    "org": "Coalition Technologies ",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Customer Service Representative",
+    "org": "ShyftOff",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Submissions Open for 2027 ATMI National Conference",
+    "org": "",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Founding Creative Lead — 3D Games, Robotics & Film (NYC; Equity Initially)",
+    "org": "",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Freelance Writer",
+    "org": "IAPWE",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Freelance Copywriter",
+    "org": "Coalition Technologies ",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Software Engineering Manager, Managed Gateways SREs",
+    "org": "Kong Inc.",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Audio Preference Evaluation Annotator - Swedish",
+    "org": "e2f",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Data Analyst - Nephrology",
+    "org": "Wash U",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Software Engineer 2 - AI-Native Development & Rapid Prototyping",
+    "org": "Lumen Technologies",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "PT Professional",
+    "org": "Southwire",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
    }
   ]
  },
@@ -513,8 +513,8 @@
     "writing"
    ],
    "rep": "job",
-   "verifyNote": "posted 6 day(s) ago and still listed as active",
-   "checked": "2026-12-28T23:25:42.448Z",
+   "verifyNote": "posted 7 day(s) ago and still listed as active",
+   "checked": "2026-12-29T20:51:21.415Z",
    "repNote": "no posts calling “Thomson Reuters” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-19)",
    "firstSeen": "2026-12-23T19:38:58.229Z"
   },
@@ -541,7 +541,7 @@
    "tags": [],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-28T23:25:52.567Z",
+   "checked": "2026-12-29T20:51:33.428Z",
    "repNote": "no posts calling “Weekday AI” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
    "firstSeen": "2026-12-21T21:43:30.358Z"
   },
@@ -571,7 +571,7 @@
    ],
    "rep": "call",
    "verifyNote": "application page is live and says it's open",
-   "checked": "2026-12-28T23:25:35.176Z",
+   "checked": "2026-12-29T20:51:10.748Z",
    "repNote": "no posts calling “proofpoint” a scam on Reddit (r/Scams, r/artbusiness) or Hacker News (checked 2026-12-19)",
    "firstSeen": "2026-12-19T18:13:04.557Z"
   },
@@ -602,7 +602,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-28T23:25:50.592Z",
+   "checked": "2026-12-29T20:51:31.346Z",
    "repNote": "no posts calling “Weekday AI” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
    "firstSeen": "2026-12-17T19:01:35.060Z"
   },
@@ -632,7 +632,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-28T23:25:48.694Z",
+   "checked": "2026-12-29T20:51:30.211Z",
    "repNote": "no posts calling “Weekday AI” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
    "firstSeen": "2026-12-15T11:24:02.514Z"
   },
@@ -663,7 +663,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-28T23:25:46.628Z",
+   "checked": "2026-12-29T20:51:25.066Z",
    "repNote": "no posts calling “Weekday AI” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
    "firstSeen": "2026-12-09T00:40:57.141Z"
   },
@@ -692,7 +692,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-28T23:25:46.049Z",
+   "checked": "2026-12-29T20:51:24.558Z",
    "repNote": "no posts calling “Grasshopper Bank” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-04)",
    "firstSeen": "2026-12-04T22:02:05.481Z"
   }
