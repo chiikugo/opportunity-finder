@@ -349,7 +349,7 @@
  "coalition technologies": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:42:05.685Z",
+  "checked": "2026-12-31T20:36:23.097Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
@@ -507,9 +507,9 @@
  "alimentiv": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-11-06T20:08:19.131Z",
+  "checked": "2026-12-31T20:36:12.660Z",
   "via": "Reddit (Arctic Shift archive)",
-  "throttled": true
+  "throttled": false
  },
  "spotify": {
   "verdict": "pending",
@@ -579,7 +579,7 @@
  "iapwe": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:42:07.969Z",
+  "checked": "2026-12-31T20:36:25.321Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
@@ -641,7 +641,7 @@
  "oddball": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:42:19.878Z",
+  "checked": "2026-12-31T20:36:33.914Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
@@ -836,7 +836,7 @@
  "1password": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:41:55.848Z",
+  "checked": "2026-12-31T20:36:11.049Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
@@ -871,7 +871,7 @@
  "juniper square": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:42:00.660Z",
+  "checked": "2026-12-31T20:36:19.913Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
@@ -883,9 +883,9 @@
   "throttled": true
  },
  "deleteme": {
-  "verdict": "clean",
+  "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-01T04:00:55.884Z",
+  "checked": "2026-12-31T20:36:11.633Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
@@ -920,7 +920,7 @@
  "neuroscale ai": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:41:56.338Z",
+  "checked": "2026-12-31T20:36:15.020Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
@@ -1223,7 +1223,7 @@
  "shyftoff": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:42:06.282Z",
+  "checked": "2026-12-31T20:36:23.598Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
@@ -1424,9 +1424,9 @@
  "samsara": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-08T03:10:03.880Z",
+  "checked": "2026-12-31T20:36:09.814Z",
   "via": "Reddit (Arctic Shift archive)",
-  "throttled": true
+  "throttled": false
  },
  "worldly": {
   "verdict": "pending",
@@ -1459,7 +1459,7 @@
  "affirm": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:42:24.525Z",
+  "checked": "2026-12-31T20:36:36.751Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
@@ -2033,7 +2033,7 @@
  "tenable": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-29T20:51:55.431Z",
+  "checked": "2026-12-31T20:36:12.149Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
@@ -2061,7 +2061,7 @@
  "vultr": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:42:01.222Z",
+  "checked": "2026-12-31T20:36:20.455Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
@@ -2075,7 +2075,7 @@
  "mirantis": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:41:58.018Z",
+  "checked": "2026-12-31T20:36:16.783Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
@@ -2096,7 +2096,7 @@
  "neurohire.ai": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:42:12.729Z",
+  "checked": "2026-12-31T20:36:28.638Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
@@ -2268,9 +2268,9 @@
   "throttled": false
  },
  "weekday ai": {
-  "verdict": "clean",
+  "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-01T04:22:08.728Z",
+  "checked": "2026-12-31T20:36:30.342Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
@@ -2312,9 +2312,9 @@
  "smartling": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-11-26T22:35:13.379Z",
+  "checked": "2026-12-31T20:36:12.988Z",
   "via": "Reddit (Arctic Shift archive)",
-  "throttled": true
+  "throttled": false
  },
  "quora": {
   "verdict": "pending",
@@ -2528,7 +2528,7 @@
  "nvidia": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:41:56.881Z",
+  "checked": "2026-12-31T20:36:15.887Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
@@ -2844,14 +2844,14 @@
  "sardine": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:42:02.495Z",
+  "checked": "2026-12-31T20:36:21.416Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
  "evio": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:42:17.377Z",
+  "checked": "2026-12-31T20:36:32.156Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
@@ -2921,14 +2921,14 @@
  "tinyurl": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:42:06.935Z",
+  "checked": "2026-12-31T20:36:24.152Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
  "founding creative lead": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:42:07.440Z",
+  "checked": "2026-12-31T20:36:24.822Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
@@ -3026,7 +3026,7 @@
  "pathward": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:42:23.268Z",
+  "checked": "2026-12-31T20:36:36.227Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
@@ -3158,7 +3158,7 @@
  "bnsf railway": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:42:22.804Z",
+  "checked": "2026-12-31T20:36:35.666Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
@@ -3361,9 +3361,9 @@
  "sapio sciences": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-16T21:56:32.249Z",
+  "checked": "2026-12-31T20:36:09.291Z",
   "via": "Reddit (Arctic Shift archive)",
-  "throttled": true
+  "throttled": false
  },
  "grove collaborative": {
   "verdict": "pending",
@@ -3466,7 +3466,7 @@
  "ynab": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:42:04.007Z",
+  "checked": "2026-12-31T20:36:21.938Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
@@ -3515,7 +3515,7 @@
  "trinet": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:42:15.855Z",
+  "checked": "2026-12-31T20:36:31.138Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
@@ -3543,9 +3543,9 @@
  "mom&#8217;s meals": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-20T17:57:01.131Z",
+  "checked": "2026-12-31T20:36:07.673Z",
   "via": "Reddit (Arctic Shift archive)",
-  "throttled": true
+  "throttled": false
  },
  "cdw": {
   "verdict": "pending",
@@ -3571,35 +3571,35 @@
  "centurylink": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:42:14.593Z",
+  "checked": "2026-12-31T20:36:29.866Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
  "elliott davis": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:42:15.109Z",
+  "checked": "2026-12-31T20:36:30.617Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
  "exl": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:42:18.058Z",
+  "checked": "2026-12-31T20:36:32.463Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
  "gauntlet networks": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:42:18.880Z",
+  "checked": "2026-12-31T20:36:33.091Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
  "whitematter": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:42:19.217Z",
+  "checked": "2026-12-31T20:36:33.604Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
@@ -3627,14 +3627,14 @@
  "impiricus": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:42:21.573Z",
+  "checked": "2026-12-31T20:36:34.607Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
  "vermeer": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:42:22.261Z",
+  "checked": "2026-12-31T20:36:35.128Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
@@ -3669,7 +3669,7 @@
  "crowdstrike": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:41:59.425Z",
+  "checked": "2026-12-31T20:36:18.856Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
@@ -3725,14 +3725,14 @@
  "alltrails": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:42:01.810Z",
+  "checked": "2026-12-31T20:36:20.935Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
  "aflac": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:42:13.422Z",
+  "checked": "2026-12-31T20:36:29.142Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
@@ -3816,7 +3816,7 @@
  "civitech": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:42:05.118Z",
+  "checked": "2026-12-31T20:36:22.453Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
@@ -3886,7 +3886,7 @@
  "gainwell technologies": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:42:11.986Z",
+  "checked": "2026-12-31T20:36:28.004Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
@@ -3949,28 +3949,28 @@
  "lumen technologies": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:42:09.514Z",
+  "checked": "2026-12-31T20:36:25.846Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
  "southwire": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:42:10.412Z",
+  "checked": "2026-12-31T20:36:26.399Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
  "salute": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:42:10.797Z",
+  "checked": "2026-12-31T20:36:26.938Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
  "landis+gyr": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:42:11.405Z",
+  "checked": "2026-12-31T20:36:27.507Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
@@ -4012,7 +4012,7 @@
  "skycell ag": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:42:00.051Z",
+  "checked": "2026-12-31T20:36:19.424Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
@@ -4033,7 +4033,7 @@
  "boehringer ingelheim": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:41:58.371Z",
+  "checked": "2026-12-31T20:36:17.800Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
@@ -4047,7 +4047,7 @@
  "the new york times": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-28T23:26:09.657Z",
+  "checked": "2026-12-31T20:36:08.265Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
@@ -4061,7 +4061,7 @@
  "mission inbox": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:41:58.915Z",
+  "checked": "2026-12-31T20:36:18.299Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
@@ -4096,14 +4096,42 @@
  "rubrik job board": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:41:57.494Z",
+  "checked": "2026-12-31T20:36:16.363Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  },
  "innodata": {
   "verdict": "pending",
   "reports": [],
-  "checked": "2026-12-30T23:42:16.376Z",
+  "checked": "2026-12-31T20:36:31.637Z",
+  "via": "Reddit (Arctic Shift archive)",
+  "throttled": false
+ },
+ "fieldai": {
+  "verdict": "pending",
+  "reports": [],
+  "checked": "2026-12-31T20:36:08.781Z",
+  "via": "Reddit (Arctic Shift archive)",
+  "throttled": false
+ },
+ "everlywell": {
+  "verdict": "pending",
+  "reports": [],
+  "checked": "2026-12-31T20:36:10.408Z",
+  "via": "Reddit (Arctic Shift archive)",
+  "throttled": false
+ },
+ "upchurch": {
+  "verdict": "pending",
+  "reports": [],
+  "checked": "2026-12-31T20:36:13.742Z",
+  "via": "Reddit (Arctic Shift archive)",
+  "throttled": false
+ },
+ "motorola solutions": {
+  "verdict": "pending",
+  "reports": [],
+  "checked": "2026-12-31T20:36:14.493Z",
   "via": "Reddit (Arctic Shift archive)",
   "throttled": false
  }

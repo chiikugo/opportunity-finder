@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:42:25.331Z",
+ "updated": "2026-12-31T20:36:36.751Z",
  "sources": [
   {
    "name": "NYU ITP / IMA opportunities",
@@ -47,7 +47,7 @@
    "name": "Remotive",
    "url": "https://remotive.com",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "name": "Jobicy",
@@ -59,13 +59,13 @@
    "name": "Remote OK",
    "url": "https://remoteok.com",
    "ok": true,
-   "count": 80
+   "count": 81
   },
   {
    "name": "SimplifyJobs new-grad list",
    "url": "https://github.com/SimplifyJobs/New-Grad-Positions",
    "ok": true,
-   "count": 105
+   "count": 102
   }
  ],
  "programs": {
@@ -89,17 +89,17 @@
      "location": "London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA"
     }
    ],
-   "checked": "2026-12-30T23:41:09.825Z"
+   "checked": "2026-12-31T20:35:32.125Z"
   },
   "outreachy": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-30T23:41:10.073Z"
+   "checked": "2026-12-31T20:35:32.607Z"
   },
   "gsoc": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-30T23:41:10.151Z"
+   "checked": "2026-12-31T20:35:32.702Z"
   },
   "mlh-fellowship": {
    "open": true,
@@ -111,7 +111,7 @@
      "url": "https://fellowship.mlh.com/"
     }
    ],
-   "checked": "2026-12-30T23:41:10.471Z"
+   "checked": "2026-12-31T20:35:33.125Z"
   },
   "codepath-instructor": {
    "open": true,
@@ -123,57 +123,57 @@
      "location": "Remote, United States"
     }
    ],
-   "checked": "2026-12-30T23:41:10.496Z"
+   "checked": "2026-12-31T20:35:33.150Z"
   },
   "venture-for-america": {
    "open": false,
    "reason": "page didn't load for our check (fetch failed)",
-   "checked": "2026-12-30T23:41:12.540Z"
+   "checked": "2026-12-31T20:35:35.231Z"
   },
   "techcongress": {
    "open": false,
    "reason": "page says it's closed",
-   "checked": "2026-12-30T23:41:12.692Z"
+   "checked": "2026-12-31T20:35:35.415Z"
   },
   "loc-junior-fellows": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-12-30T23:41:12.728Z"
+   "checked": "2026-12-31T20:35:35.468Z"
   },
   "smithsonian-internships": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-12-30T23:41:12.728Z"
+   "checked": "2026-12-31T20:35:35.469Z"
   },
   "fulbright": {
    "open": false,
    "reason": "page says it's closed",
-   "checked": "2026-12-30T23:41:12.859Z"
+   "checked": "2026-12-31T20:35:35.604Z"
   },
   "craft-research-fund": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-30T23:41:12.978Z"
+   "checked": "2026-12-31T20:35:35.743Z"
   },
   "warhol-arts-writers": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-30T23:41:13.278Z"
+   "checked": "2026-12-31T20:35:36.213Z"
   },
   "pasold": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-12-30T23:41:13.278Z"
+   "checked": "2026-12-31T20:35:36.213Z"
   },
   "met-costume-institute": {
    "open": false,
    "reason": "page didn't load for our check (429)",
-   "checked": "2026-12-30T23:41:13.407Z"
+   "checked": "2026-12-31T20:35:36.279Z"
   },
   "arttable-fellowship": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-12-30T23:41:13.504Z"
+   "checked": "2026-12-31T20:35:36.353Z"
   },
   "processing-fellowship": {
    "open": true,
@@ -185,37 +185,37 @@
      "url": "https://processingfoundation.org/programs/open-calls/"
     }
    ],
-   "checked": "2026-12-30T23:41:13.781Z"
+   "checked": "2026-12-31T20:35:36.612Z"
   },
   "eyebeam-agency": {
    "open": false,
    "reason": "deadline has passed",
-   "checked": "2026-12-30T23:41:13.989Z"
+   "checked": "2026-12-31T20:35:36.824Z"
   },
   "solitude-web-residencies": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-12-30T23:41:13.989Z"
+   "checked": "2026-12-31T20:35:36.824Z"
   },
   "lacma-art-tech": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-30T23:41:15.345Z"
+   "checked": "2026-12-31T20:35:36.957Z"
   },
   "rhizome-microgrants": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-12-30T23:41:15.397Z"
+   "checked": "2026-12-31T20:35:37.076Z"
   },
   "creative-capital": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-30T23:41:15.553Z"
+   "checked": "2026-12-31T20:35:37.203Z"
   },
   "fashion-trust-us": {
    "open": false,
    "reason": "deadline has passed",
-   "checked": "2026-12-30T23:41:15.673Z"
+   "checked": "2026-12-31T20:35:37.326Z"
   },
   "outschool": {
    "open": true,
@@ -226,7 +226,7 @@
      "url": "https://teach.outschool.com/"
     }
    ],
-   "checked": "2026-12-30T23:41:15.896Z"
+   "checked": "2026-12-31T20:35:37.583Z"
   },
   "smithsonian-transcription": {
    "open": true,
@@ -237,7 +237,7 @@
      "url": "https://transcription.si.edu/"
     }
    ],
-   "checked": "2026-12-30T23:41:15.962Z"
+   "checked": "2026-12-31T20:35:37.660Z"
   },
   "loc-by-the-people": {
    "open": true,
@@ -248,7 +248,7 @@
      "url": "https://crowd.loc.gov/"
     }
    ],
-   "checked": "2026-12-30T23:41:16.001Z"
+   "checked": "2026-12-31T20:35:37.706Z"
   },
   "zooniverse": {
    "open": true,
@@ -259,20 +259,20 @@
      "url": "https://www.zooniverse.org/projects?discipline=arts"
     }
    ],
-   "checked": "2026-12-30T23:41:16.253Z"
+   "checked": "2026-12-31T20:35:37.848Z"
   }
  },
  "removed": {
   "counts": {
-   "no link to an actual application": 15,
-   "news round-up, not a listing": 13,
+   "no link to an actual application": 14,
+   "news round-up, not a listing": 15,
    "scam red flags": 1,
    "no sign on the page that it's open": 6,
    "application page says it's closed": 1,
    "application page is dead": 4,
    "page blocks automated checks and has no future deadline we can confirm": 2,
    "deadline passed": 3,
-   "scam cross-check not finished yet": 78
+   "scam cross-check not finished yet": 69
   },
   "flagged": [
    {
@@ -281,108 +281,83 @@
     "why": "scam red flags: interview or contact over a chat app"
    },
    {
-    "title": "Cloud Field Engineering Manager",
-    "org": "Canonical",
+    "title": "Community Supports Coordinator-Fresno or San Bernadino County",
+    "org": "Mom&#8217;s Meals",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Security Engineer, Detection & Response",
-    "org": "Brain Co.",
+    "title": "Community Supports Coordinator-Bay Area",
+    "org": "Mom&#8217;s Meals",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Solutions Engineer, Federal",
-    "org": "Serval",
+    "title": "Editor, Local Newsletters",
+    "org": "The New York Times",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Cloud Field Engineer",
-    "org": "Canonical",
+    "title": "Field Application Engineer",
+    "org": "FieldAI",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "GTM Systems Engineer",
-    "org": "Roboflow",
+    "title": "Product Manager",
+    "org": "Sapio Sciences",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Manager, Technical Enablement",
-    "org": "Fivetran",
+    "title": "Applied Product Manager, AI Agents",
+    "org": "Samsara",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Full Stack Engineer",
-    "org": "Roboflow",
+    "title": "Medical Content Specialist (Contract)",
+    "org": "Everlywell",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Premier Corporate Travel Consultant, Fashion & Executive Travel",
-    "org": "TripActions",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Developer Advocate",
-    "org": "Roboflow",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Product Counsel",
-    "org": "YipitData",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Software Engineer II, Risk Engineering",
-    "org": "Flex",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Insights Associate - Retail",
-    "org": "YipitData",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Underwriter",
-    "org": "Resilience",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Marketing Analyst",
-    "org": "FloatMe",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Software Engineer I (Remote Eligible)",
-    "org": "Smartsheet",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Software Engineer II, AI Experience (Remote Eligible)",
-    "org": "Smartsheet",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Security Engineer, Infrastructure Security",
-    "org": "OpenAI",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Security Engineer, Agent Security",
-    "org": "OpenAI",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "ChatGPT Performance Engineer",
-    "org": "OpenAI",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Software Engineer, Modeling and Simulation",
-    "org": "Kairos Power",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Security Engineer, GRC",
+    "title": "Security Engineer, Threat Intelligence",
     "org": "1Password",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Product Manager, Consumer",
+    "org": "DeleteMe",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Security Engineer (Pre-Sales) DFW Area",
+    "org": "Tenable",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Product Manager - Hexa AI",
+    "org": "Tenable",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Clinical Database Programmer",
+    "org": "Alimentiv",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Web Integrations Support Engineer",
+    "org": "Smartling",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Business Development Executive, Data Center Markets",
+    "org": "Upchurch",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Engineering Manager - Mission Critical Systems Integration",
+    "org": "Upchurch",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "DevOps Engineer (US Remote)",
+    "org": "Motorola Solutions",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
@@ -471,18 +446,43 @@
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Video Editor",
-    "org": "Awe Inspired",
+    "title": "Relentlessly Curious Payments Operations Specialist",
+    "org": "YNAB",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Researcher",
+    "org": "Civitech",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Remote Office Assistant",
+    "org": "Coalition Technologies ",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Customer Service Representative",
+    "org": "ShyftOff",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Submissions Open for 2027 ATMI National Conference",
+    "org": "",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Founding Creative Lead — 3D Games, Robotics & Film (NYC; Equity Initially)",
+    "org": "",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    }
   ]
  },
  "items": [
   {
-   "id": "f-1355glh",
-   "title": "Manager, AI Implementation (Firm Library & Integrations)",
-   "org": "Thomson Reuters",
-   "url": "https://remoteOK.com/remote-jobs/remote-manager-ai-implementation-firm-library-integrations-thomson-reuters-1139421",
+   "id": "f-vk85vm",
+   "title": "Technical Writer (Remote Opportunity)",
+   "org": "Mind Computing",
+   "url": "https://remoteOK.com/remote-jobs/remote-technical-writer-remote-opportunity-mind-computing-1139600",
    "source": "Remote OK",
    "sourceUrl": "https://remoteok.com",
    "kind": "job",
@@ -495,55 +495,64 @@
    "pay": "paid",
    "where": "remote",
    "whereNote": "US Only",
-   "payNote": "",
+   "payNote": "$65,000–$75,000 / yr",
    "deadline": null,
-   "date": "2026-12-22T18:00:21+00:00",
-   "blurb": "Job Description The Manager, AI Implementation (Firm Library & Integrations) is the technical owner of how law firms connect their own documents to Noetica. This person leads Firm Library deployments on iManage Cloud, from self-serve…",
-   "fullText": "Job Description\nThe Manager, AI Implementation (Firm Library & Integrations) is the technical owner of how law firms connect their own documents to Noetica. This person leads Firm Library deployments on iManage Cloud, from self-serve Turnkey setups to earlier managed integrations and their move onto Turnkey, and makes sure each one reaches production with ethical walls and permissions enforced and holds up at scale.Â\nThe role sits between Customer Success, Product, and Engineering. It turns a firm's document management environment and security requirements into a working private library, and turns what we learn in the field into repeatable process and product feedback.Â\nThis is not an account management role; Its core purpose is to unblock customers on technical issues. Most of the work happens with firm IT, Engineering, and the AIM team, and the role joins customer calls when a setup or issue needs it, not on a standing cadence. EBRs, renewals, and account health stay with the AIM team.\nKey Responsibilities\n• Lead Firm Library implementations end to end, from technical scoping through production launch\n• Act as the technical counterpart for firm IT, InfoSec, and DMS admins on iManage and NetDocuments connections, SSO, user access, and security reviews\n• Own the technical setup for private data trials so trial firms reach a searchable library without day-to-day help from the AIM team\n• Serve as the escalation point for Firm Library issues and hand off clear, reproducible tickets to Engineering\n• Bring real customer environments back to Product and Engineering to shape the integration roadmap\n• Build the playbooks, templates, and training that let the wider team deliver standard setups\nRequired Qualifications\n• 5+ years in technical implementation, solutions engineering, or law firm IT, DMS administration, or software engineering, ideally in legal or professional services technology\n• Hands-on iManage Cloud administration: Control Center, service users and roles, app installs, workspace and matter structure, and security, ideally alongside Intapp Walls\n• Working knowledge of SSO (SAML, Microsoft Entra ID) and user provisioning, enough to work out why a user can log in but cannot see the library\n• Comfortable reading API errors and logs and reasoning about data sync and search indexing, enough to write tickets Engineering can act on without a follow-up call\n• Experience running customer projects end to end with multiple stakeholders: firm IT, KM, partners, and internal engineering\n• Strong written communication, with a track record of turning messy process into clear playbooks and training\nPreferred Qualifications\n• NetDocuments administration or integration experience\n• Experience with law firm knowledge management or precedent programs\n• Familiarity with genAI and retrieval concepts (RAG, embeddings, evaluation) as applied to legal documents\n• Experience with Linear or Jira, and with SQL or BI tools for usage data\n• Experience presenting to law firm InfoSec teams or completing security questionnaires\n#LI-AY1\nÂ\nÂ\nWhatâs in it For You?\n• Flexibility & Work-Life Balance: Flex My Way is a set of supportive workplace policies designed to help manage personal and professional responsibilities, whether caring for family, giving back to the community, or finding time to refresh and reset. This builds upon our flexible work arrangements, including work from anywhere for up to 8 weeks per year, empowering employees to achieve a better work-life balance.\n• Career Development and Growth: By fostering a culture of continuous learning and skill development, we prepare our talent to tackle tomorrowâs challenges and deliver real-world solutions. Our Grow My Way programming and skills-first approach ensures you have the tools and knowledge to grow, lead, and thrive in an AI-enabled future.\n• Industry Competitive Benefits: We offer comprehensive benefit plans to include flexible vacation, two company-wide Mental Health Days off, access to the Headspace app, retirement savings, tuition reimbursement, employee incentive programs, and resources for mental, physical, and financial wellbeing.\n• Culture: Globally recognized, award-winning reputation for inclusion and belonging, flexibility, work-life balance, and more. We live by our values: Obsess over our Customers, Compete to Win, Challenge (Y)our Thinking, Act Fast / Learn Fast, and Stronger Together.\n• Social Impact: Make an impact in your community with our Social Impact Institute. We offer employees two paid volunteer days off annually and opportunities to get involved with pro-bono consulting projects and Environmental, Social, and Governance (ESG) initiatives.\n• Making a Real-World Impact: â¯ We are one of the few companies globally that helps its customers pursue justice, truth, and transparency. Together, with the professionals and institutions we serve, we help uphold the rule of law, turn the wheels of commerce, catch bad actors, report the facts, and provide trusted, unbiased information to people all over the world.\nÂ\nÂ\nIn the United States, Thomson Reuters offers a comprehensive benefits package to our employees. Our benefit package includes market competitive health, dental, vision, disability, and life insurance programs, as well as a competitive 401k plan with company match. In addition, Thomson Reuters offers market leading work life benefits with competitive vacation, sick and safe paid time off, paid holidays (including two company mental health days off), parental leave, sabbatical leave. These benefits meet or exceeds the requirements of paid time off in accordance with any applicable state or municipal laws. Finally, Thomson Reuters offers the following additional benefits: optional hospital, accident and sickness insurance paid 100% by the employee; optional life and AD&D insurance paid 100% by the employee; Flexible Spending and Health Savings Accounts; fitness reimbursement; access to Employee Assistance Program; Group Legal Identity Theft Protection benefit paid 100% by employee; access to 529 Plan; commuter benefits; Adoption & Surrogacy Assistance; Tuition Reimbursement; and access to Employee Stock Purchase Plan. For Minnesota Applicants interested in the state benefit plan, please click here\nThomson Reuters complies with local laws that require upfront disclosure of the expected pay range for a position. The base compensation range varies across locations.&#xa;&#xa;For any eligible US locations, unless otherwise noted, the base compensation range for this role is $100,100 USD - $185,900 USD.&#xa;&#xa;Base pay is positioned within the range based on several factors including an individualâs knowledge, skills and experience with consideration given to internal equity. Base pay is one part of a comprehensive Total Reward program which also includes flexible and supportive benefits and other wellbeing programs.&#xa;This role may also be eligible for an Annual Bonus based on a combination of enterprise and individual performance.&#xa;\nThis job posting will close 01/30/2027.\nAbout Us\nThomson Reuters informs the way forward by bringing together the trusted content and technology that people and organizations need to make the right decisions. We serve professionals across legal, tax, accounting, compliance, government, and media. Our products combine highly specialized software and insights to empower professionals with the data, intelligence, and solutions needed to make informed decisions, and to help institutions in their pursuit of justice, truth, and transparency. Reuters, part of Thomson Reuters, is a world leading provider of trusted journalism and news.\nWe are powered by the talents of 26,000 employees across more than 70 countries, where everyone has a chance to contribute and grow professionally in flexible work environments. At a time when objectivity, accuracy, fairness, and transparency are under attack, we consider it our duty to pursue them. Sound exciting? Join us and help s",
+   "date": "2026-12-30T16:45:02+00:00",
+   "blurb": "Mind Computing is seeking a full-time, 100% remote Technical Writer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will have a strong technical background and experience developing, maintaining, and…",
+   "fullText": "Mind Computing is seeking a full-time, 100% remote Technical Writer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will have a strong technical background and experience developing, maintaining, and delivering high-quality technical documentation. This individual will collaborate closely with development teams, technical stakeholders, and end-users to translate complex technical concepts into clear, accurate, and actionable documentation that supports software development, deployment, and organizational knowledge management.\nThe candidate must reside within the continental US.\nResponsibilities:\n• Develop, edit, and maintain complex technical documentation, including user manuals, technical specifications, policies, procedures, reports, presentations, and training materials.\n• Research technical concepts and collaborate with developers, subject matter experts, and end-users to gather information and document functional requirements, workflows, and processes.\n• Support all phases of the Software Development Life Cycle (SDLC), including the development of User Requirements Documents, Functional Requirements Documents, and Design Documents.\n• Review and edit documentation to ensure accuracy, clarity, consistency, quality, and compliance with customer standards and guidelines.\n• Develop and distribute communications related to software releases, process improvements, policy updates, and organizational changes.\n• Document and communicate technical processes to support knowledge management, organizational training, and successful technology adoption.\n• Participate in documentation reviews and provide recommendations to improve technical content, processes, and deliverables.\n• Develop technical documentation and training materials to support software development, code deployment, and end-user adoption.\n• Take on additional tasks as needed to support team objectives and ensure the success of the project.\nQualifications:\n• Bachelor's degree in English, Journalism, Computer Science, or a related field.\n• 5+ years of relevant technical writing experience.\n• Experience developing and maintaining technical documentation throughout the SDLC.\n• Strong understanding of documentation standards and best practices, including translating technical and functional requirements into clear documentation.\n• Proficiency with Microsoft Office applications, including Word, Excel, PowerPoint, and Project, as well as SharePoint.\n• Experience working with technical teams and end-users to gather requirements and develop processes, procedures, and documentation.\n• Familiarity with change management processes, including functional, regression, and performance testing.\n• Previous software development experience or a strong understanding of software development concepts.\nAdditional Qualifications:\n• Experience supporting the Department of Veterans Affairs (VA) or other federal government agencies.\n• Experience working in SAFe/Agile software development environments.\n• Experience working in multi-stakeholder and DevSecOps environments.\n• Technical writing experience within the healthcare industry.\n• Ability to obtain government clearance.\nBenefits:\n• Medical/Dental/Vision\n• PTO + Federal Holidaysâ¯â¯\n• Corporate Laptopâ¯\n• Training opportunitiesâ¯â¯\n• 401(k) with employer match\n• Remote work options\nNote: Selected candidates will be required to complete fingerprinting at a government facility and undergo a background check as part of the hiring process.\nMind Computing is an equal opportunity employer. Qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, disability, or protected veteran status.\nAt this time, we are unable to offer sponsorship.\nPlease mention the word **PEPPY** and tag RMTI4Ljg1LjEzMi42 when applying to show you read the job post completely (#RMTI4Ljg1LjEzMi42). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "tags": [
-    "software engineering",
-    "ai",
+    "writing",
     "policy",
+    "software engineering",
     "coding",
-    "sql",
     "data",
-    "product",
-    "privacy",
-    "craft",
-    "writing"
+    "design",
+    "art criticism",
+    "research"
    ],
    "rep": "job",
-   "verifyNote": "posted 8 day(s) ago and still listed as active",
-   "checked": "2026-12-30T23:41:32.793Z",
-   "repNote": "no posts calling “Thomson Reuters” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-19)",
-   "firstSeen": "2026-12-23T19:38:58.229Z"
+   "verifyNote": "posted 1 day(s) ago and still listed as active",
+   "checked": "2026-12-31T20:35:57.802Z",
+   "repNote": "no posts calling “Mind Computing” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-06)",
+   "firstSeen": "2026-12-31T20:36:36.751Z"
   },
   {
-   "id": "f-1e4jd4o",
-   "title": "Associate Forward Deployed Engineer",
-   "org": "Weekday AI",
-   "url": "https://apply.workable.com/weekday-1/j/F7299B70B0/apply",
-   "source": "SimplifyJobs new-grad list",
-   "sourceUrl": "https://github.com/SimplifyJobs/New-Grad-Positions",
+   "id": "f-hmj9dc",
+   "title": "UI/UX Designer (Remote Opportunity)",
+   "org": "Mind Computing",
+   "url": "https://remoteOK.com/remote-jobs/remote-ui-ux-designer-remote-opportunity-mind-computing-1139595",
+   "source": "Remote OK",
+   "sourceUrl": "https://remoteok.com",
    "kind": "job",
    "jobType": "",
    "fields": [
-    "tech"
+    "tech",
+    "art",
+    "research"
    ],
    "pay": "paid",
    "where": "remote",
-   "whereNote": "Remote in USA",
-   "payNote": "",
+   "whereNote": "US Only",
+   "payNote": "$75,000–$85,000 / yr",
    "deadline": null,
-   "date": "2026-12-21T08:31:53.000Z",
-   "blurb": "Software role for new",
-   "fullText": "Software role for new grads.",
-   "tags": [],
+   "date": "2026-12-30T15:45:02+00:00",
+   "blurb": "Mind Computing is seeking a fulltime, 100% remote UI/UX Designer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will apply Human-Centered Design (HCD) principles to develop and enhance user-centric…",
+   "fullText": "Mind Computing is seeking a fulltime, 100% remote UI/UX Designer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will apply Human-Centered Design (HCD) principles to develop and enhance user-centric applications that prioritize usability, accessibility, and high availability.\nThe candidate must reside within the continental US.\nResponsibilities:\n• Collaborate with Business Analysts, developers, and stakeholders to translate requirements into intuitive design solutions.\n• Design wireframes, mockups, and prototypes using tools such as Figma to communicate design intent.\n• Translate complex workflows into user-friendly, accessible interfaces.\n• Contribute to and maintain design systems, UI patterns, and documentation.\n• Conduct user research, usability testing, and analysis to inform design decisions.\n• Formulate research-driven questions to support indirect user discovery when direct access is limited.\n• Synthesize research insights into actionable design improvements.\n• Design applications in alignment with Section 508 accessibility standards and best practices.\n• Serve as a resource for accessibility guidance across teams, including developers and testers.\n• Support accessibility testing, audits, and remediation efforts.\n• Translate accessibility requirements and findings into clear, actionable guidance.\n• Work within Agile teams, incorporating iterative feedback from stakeholders and developers.\n• Additional tasks as needed to support project success.\nQualifications:\n• Bachelorâs degree in Graphic Design, Interaction Design, HCI, or related field.\n• Minimum of 5 years of proven experience as a UI/UX Designer with a strong portfolio showcasing user-centered and accessible design work.\n• Strong understanding of Human-Centered Design (HCD) principles.\n• Demonstrated experience designing accessible interfaces and supporting Section 508 compliance.\n• Ability to collaborate cross-functionally and translate user needs into effective design solutions.\n• Proficiency in design and prototyping tools such as Figma.\n• Experience working in Agile environments with iterative development cycles.\nAdditional Qualifications:\n• Familiarity with VA Digital Service guidelines and USWDS (U.S. Web Design System).\n• Experience supporting federal or government projects (VA, DHA, HHS, etc.).\n• Knowledge of design systems, design tokens, and scalable UI frameworks.\n• Experience with additional tools such as Axure, Miro, Mural, Jira, or Confluence.\n• Experience supporting accessibility audits, testing, or remediation efforts.\n• Ability to obtain a government security clearance.\nBenefits:\n• Medical/Dental/Vision\n• 401k with Employer Match\n• PTO + Federal Holidays\n• Corporate Laptop\n• Training Opportunities\n• Remote Opportunity\nNote: Selected candidates will be required to complete fingerprinting at a government facility and undergo a background check as part of the hiring process.\nMind Computing is an equal opportunity employer. Qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, disability, or protected veteran status.\nAt this time, we are unable to offer sponsorship.\nPlease mention the word **EXUBERANT** and tag RMTI4Ljg1LjEzMi42 when applying to show you read the job post completely (#RMTI4Ljg1LjEzMi42). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "tags": [
+    "ux",
+    "figma",
+    "user research",
+    "design",
+    "policy",
+    "privacy",
+    "pattern making",
+    "research"
+   ],
    "rep": "job",
-   "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-30T23:41:38.282Z",
-   "repNote": "no posts calling “Weekday AI” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
-   "firstSeen": "2026-12-21T21:43:30.358Z"
+   "verifyNote": "posted 1 day(s) ago and still listed as active",
+   "checked": "2026-12-31T20:35:57.802Z",
+   "repNote": "no posts calling “Mind Computing” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-06)",
+   "firstSeen": "2026-12-31T20:36:36.751Z"
   },
   {
    "id": "f-kwyztd",
@@ -571,71 +580,9 @@
    ],
    "rep": "call",
    "verifyNote": "application page is live and says it's open",
-   "checked": "2026-12-30T23:41:26.422Z",
+   "checked": "2026-12-31T20:35:46.284Z",
    "repNote": "no posts calling “proofpoint” a scam on Reddit (r/Scams, r/artbusiness) or Hacker News (checked 2026-12-19)",
    "firstSeen": "2026-12-19T18:13:04.557Z"
-  },
-  {
-   "id": "f-5n1fq7",
-   "title": "Generalist AI Trainer - Visual Evaluator",
-   "org": "Weekday AI",
-   "url": "https://apply.workable.com/weekday-1/j/B479FCC76D/apply",
-   "source": "SimplifyJobs new-grad list",
-   "sourceUrl": "https://github.com/SimplifyJobs/New-Grad-Positions",
-   "kind": "job",
-   "jobType": "",
-   "fields": [
-    "tech"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Remote in USA",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-17T14:33:03.000Z",
-   "blurb": "AI/ML/Data role for new",
-   "fullText": "AI/ML/Data role for new grads.",
-   "tags": [
-    "data",
-    "ai",
-    "machine learning"
-   ],
-   "rep": "job",
-   "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-30T23:41:36.377Z",
-   "repNote": "no posts calling “Weekday AI” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
-   "firstSeen": "2026-12-17T19:01:35.060Z"
-  },
-  {
-   "id": "f-pv2vm0",
-   "title": "Generalist",
-   "org": "Weekday AI",
-   "url": "https://apply.workable.com/weekday-1/j/47790038EA/apply",
-   "source": "SimplifyJobs new-grad list",
-   "sourceUrl": "https://github.com/SimplifyJobs/New-Grad-Positions",
-   "kind": "job",
-   "jobType": "",
-   "fields": [
-    "tech"
-   ],
-   "pay": "paid",
-   "where": "remote",
-   "whereNote": "Remote in USA",
-   "payNote": "",
-   "deadline": null,
-   "date": "2026-12-08T13:36:22.000Z",
-   "blurb": "AI/ML/Data role for new",
-   "fullText": "AI/ML/Data role for new grads.",
-   "tags": [
-    "data",
-    "ai",
-    "machine learning"
-   ],
-   "rep": "job",
-   "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-30T23:41:34.375Z",
-   "repNote": "no posts calling “Weekday AI” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-01)",
-   "firstSeen": "2026-12-09T00:40:57.141Z"
   },
   {
    "id": "f-18kotst",
@@ -662,7 +609,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-30T23:41:33.761Z",
+   "checked": "2026-12-31T20:35:58.563Z",
    "repNote": "no posts calling “Grasshopper Bank” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-04)",
    "firstSeen": "2026-12-04T22:02:05.481Z"
   }
@@ -975,6 +922,8 @@
   "f-1vdf5xl": "2026-12-26T18:12:30.895Z",
   "f-1i98570": "2026-12-26T18:12:30.895Z",
   "f-88871n": "2026-12-27T18:32:34.897Z",
-  "f-9dbugf": "2026-12-27T18:32:34.897Z"
+  "f-9dbugf": "2026-12-27T18:32:34.897Z",
+  "f-vk85vm": "2026-12-31T20:36:36.751Z",
+  "f-hmj9dc": "2026-12-31T20:36:36.751Z"
  }
 }
