@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:36:36.751Z",
+ "updated": "2027-01-01T20:56:07.611Z",
  "sources": [
   {
    "name": "NYU ITP / IMA opportunities",
@@ -65,7 +65,7 @@
    "name": "SimplifyJobs new-grad list",
    "url": "https://github.com/SimplifyJobs/New-Grad-Positions",
    "ok": true,
-   "count": 102
+   "count": 101
   }
  ],
  "programs": {
@@ -89,17 +89,17 @@
      "location": "London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA"
     }
    ],
-   "checked": "2026-12-31T20:35:32.125Z"
+   "checked": "2027-01-01T20:54:43.941Z"
   },
   "outreachy": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-31T20:35:32.607Z"
+   "checked": "2027-01-01T20:54:44.425Z"
   },
   "gsoc": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-31T20:35:32.702Z"
+   "checked": "2027-01-01T20:54:44.536Z"
   },
   "mlh-fellowship": {
    "open": true,
@@ -111,7 +111,7 @@
      "url": "https://fellowship.mlh.com/"
     }
    ],
-   "checked": "2026-12-31T20:35:33.125Z"
+   "checked": "2027-01-01T20:54:45.089Z"
   },
   "codepath-instructor": {
    "open": true,
@@ -123,57 +123,57 @@
      "location": "Remote, United States"
     }
    ],
-   "checked": "2026-12-31T20:35:33.150Z"
+   "checked": "2027-01-01T20:54:45.127Z"
   },
   "venture-for-america": {
    "open": false,
    "reason": "page didn't load for our check (fetch failed)",
-   "checked": "2026-12-31T20:35:35.231Z"
+   "checked": "2027-01-01T20:54:47.308Z"
   },
   "techcongress": {
    "open": false,
    "reason": "page says it's closed",
-   "checked": "2026-12-31T20:35:35.415Z"
+   "checked": "2027-01-01T20:54:47.608Z"
   },
   "loc-junior-fellows": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-12-31T20:35:35.468Z"
+   "checked": "2027-01-01T20:54:47.661Z"
   },
   "smithsonian-internships": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-12-31T20:35:35.469Z"
+   "checked": "2027-01-01T20:54:47.661Z"
   },
   "fulbright": {
    "open": false,
    "reason": "page says it's closed",
-   "checked": "2026-12-31T20:35:35.604Z"
+   "checked": "2027-01-01T20:54:48.150Z"
   },
   "craft-research-fund": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-31T20:35:35.743Z"
+   "checked": "2027-01-01T20:54:48.250Z"
   },
   "warhol-arts-writers": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-31T20:35:36.213Z"
+   "checked": "2027-01-01T20:54:48.988Z"
   },
   "pasold": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-12-31T20:35:36.213Z"
+   "checked": "2027-01-01T20:54:48.988Z"
   },
   "met-costume-institute": {
    "open": false,
    "reason": "page didn't load for our check (429)",
-   "checked": "2026-12-31T20:35:36.279Z"
+   "checked": "2027-01-01T20:54:49.115Z"
   },
   "arttable-fellowship": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-12-31T20:35:36.353Z"
+   "checked": "2027-01-01T20:54:49.207Z"
   },
   "processing-fellowship": {
    "open": true,
@@ -185,37 +185,37 @@
      "url": "https://processingfoundation.org/programs/open-calls/"
     }
    ],
-   "checked": "2026-12-31T20:35:36.612Z"
+   "checked": "2027-01-01T20:54:49.380Z"
   },
   "eyebeam-agency": {
    "open": false,
    "reason": "deadline has passed",
-   "checked": "2026-12-31T20:35:36.824Z"
+   "checked": "2027-01-01T20:54:49.821Z"
   },
   "solitude-web-residencies": {
    "open": false,
    "reason": "can't be checked automatically",
-   "checked": "2026-12-31T20:35:36.824Z"
+   "checked": "2027-01-01T20:54:49.821Z"
   },
   "lacma-art-tech": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-31T20:35:36.957Z"
+   "checked": "2027-01-01T20:54:49.946Z"
   },
   "rhizome-microgrants": {
    "open": false,
    "reason": "page didn't load for our check (403)",
-   "checked": "2026-12-31T20:35:37.076Z"
+   "checked": "2027-01-01T20:54:50.032Z"
   },
   "creative-capital": {
    "open": false,
    "reason": "page doesn't say it's open",
-   "checked": "2026-12-31T20:35:37.203Z"
+   "checked": "2027-01-01T20:54:50.105Z"
   },
   "fashion-trust-us": {
    "open": false,
    "reason": "deadline has passed",
-   "checked": "2026-12-31T20:35:37.326Z"
+   "checked": "2027-01-01T20:54:50.411Z"
   },
   "outschool": {
    "open": true,
@@ -226,7 +226,7 @@
      "url": "https://teach.outschool.com/"
     }
    ],
-   "checked": "2026-12-31T20:35:37.583Z"
+   "checked": "2027-01-01T20:54:50.985Z"
   },
   "smithsonian-transcription": {
    "open": true,
@@ -237,7 +237,7 @@
      "url": "https://transcription.si.edu/"
     }
    ],
-   "checked": "2026-12-31T20:35:37.660Z"
+   "checked": "2027-01-01T20:54:51.107Z"
   },
   "loc-by-the-people": {
    "open": true,
@@ -248,7 +248,7 @@
      "url": "https://crowd.loc.gov/"
     }
    ],
-   "checked": "2026-12-31T20:35:37.706Z"
+   "checked": "2027-01-01T20:54:51.163Z"
   },
   "zooniverse": {
    "open": true,
@@ -259,20 +259,20 @@
      "url": "https://www.zooniverse.org/projects?discipline=arts"
     }
    ],
-   "checked": "2026-12-31T20:35:37.848Z"
+   "checked": "2027-01-01T20:54:51.870Z"
   }
  },
  "removed": {
   "counts": {
-   "no link to an actual application": 14,
-   "news round-up, not a listing": 15,
-   "scam red flags": 1,
+   "no link to an actual application": 15,
+   "news round-up, not a listing": 14,
+   "scam red flags": 2,
    "no sign on the page that it's open": 6,
    "application page says it's closed": 1,
    "application page is dead": 4,
    "page blocks automated checks and has no future deadline we can confirm": 2,
    "deadline passed": 3,
-   "scam cross-check not finished yet": 69
+   "scam cross-check not finished yet": 68
   },
   "flagged": [
    {
@@ -281,78 +281,88 @@
     "why": "scam red flags: interview or contact over a chat app"
    },
    {
-    "title": "Community Supports Coordinator-Fresno or San Bernadino County",
-    "org": "Mom&#8217;s Meals",
+    "title": "Mobile Engineer",
+    "org": "Fin",
+    "why": "scam red flags: unusual payment method"
+   },
+   {
+    "title": "Engineering Manager - Americas",
+    "org": "Ashby",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Community Supports Coordinator-Bay Area",
-    "org": "Mom&#8217;s Meals",
+    "title": "Engineering Manager",
+    "org": "Kin Insurance",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Editor, Local Newsletters",
-    "org": "The New York Times",
+    "title": "International Audio/Video Remote Mandarin/Cantonese Interpreter",
+    "org": "Language Services Associates",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Field Application Engineer",
-    "org": "FieldAI",
+    "title": "International Audio/Video Remote Karen and Thai Interpreter",
+    "org": "Language Services Associates",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Product Manager",
-    "org": "Sapio Sciences",
+    "title": "Summer Internship: Solutions Engineering",
+    "org": "Cologix, Inc.",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Applied Product Manager, AI Agents",
-    "org": "Samsara",
+    "title": "Summer Internship: Business Intelligence & Data Analytics",
+    "org": "Cologix, Inc.",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Medical Content Specialist (Contract)",
-    "org": "Everlywell",
+    "title": "Summer Internship - IT Project Management / Analyst",
+    "org": "Cologix, Inc.",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Security Engineer, Threat Intelligence",
-    "org": "1Password",
+    "title": "Summer Internship - Data Center AI and Software Development",
+    "org": "Cologix, Inc.",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Product Manager, Consumer",
-    "org": "DeleteMe",
+    "title": "Content Marketing Writer (Contract)",
+    "org": "Intro",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Security Engineer (Pre-Sales) DFW Area",
-    "org": "Tenable",
+    "title": "Community Engagement Manager, Data Centers (Ohio)",
+    "org": "Anthropic",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Product Manager - Hexa AI",
-    "org": "Tenable",
+    "title": "Community Engagement Manager, Data Centers (Montana & Utah)",
+    "org": "Anthropic",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Clinical Database Programmer",
-    "org": "Alimentiv",
+    "title": "Community Engagement Manager, Data Centers (Louisiana)",
+    "org": "Anthropic",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Web Integrations Support Engineer",
-    "org": "Smartling",
+    "title": "Product Designer, Money",
+    "org": "Consensys",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Business Development Executive, Data Center Markets",
-    "org": "Upchurch",
+    "title": "Product Marketing Manager",
+    "org": "ParetoHealth",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Engineering Manager - Mission Critical Systems Integration",
-    "org": "Upchurch",
+    "title": "Fleet Partnerships",
+    "org": "Meter",
+    "why": "scam cross-check not finished yet (retried tomorrow)"
+   },
+   {
+    "title": "Cybersecurity AI Product Engineer, Software Enterprise Products",
+    "org": "NVIDIA",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
@@ -441,11 +451,6 @@
     "why": "scam cross-check not finished yet (retried tomorrow)"
    },
    {
-    "title": "Fraud Ops Analyst",
-    "org": "Sardine",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
     "title": "Relentlessly Curious Payments Operations Specialist",
     "org": "YNAB",
     "why": "scam cross-check not finished yet (retried tomorrow)"
@@ -467,11 +472,6 @@
    },
    {
     "title": "Submissions Open for 2027 ATMI National Conference",
-    "org": "",
-    "why": "scam cross-check not finished yet (retried tomorrow)"
-   },
-   {
-    "title": "Founding Creative Lead — 3D Games, Robotics & Film (NYC; Equity Initially)",
     "org": "",
     "why": "scam cross-check not finished yet (retried tomorrow)"
    }
@@ -499,7 +499,7 @@
    "deadline": null,
    "date": "2026-12-30T16:45:02+00:00",
    "blurb": "Mind Computing is seeking a full-time, 100% remote Technical Writer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will have a strong technical background and experience developing, maintaining, and…",
-   "fullText": "Mind Computing is seeking a full-time, 100% remote Technical Writer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will have a strong technical background and experience developing, maintaining, and delivering high-quality technical documentation. This individual will collaborate closely with development teams, technical stakeholders, and end-users to translate complex technical concepts into clear, accurate, and actionable documentation that supports software development, deployment, and organizational knowledge management.\nThe candidate must reside within the continental US.\nResponsibilities:\n• Develop, edit, and maintain complex technical documentation, including user manuals, technical specifications, policies, procedures, reports, presentations, and training materials.\n• Research technical concepts and collaborate with developers, subject matter experts, and end-users to gather information and document functional requirements, workflows, and processes.\n• Support all phases of the Software Development Life Cycle (SDLC), including the development of User Requirements Documents, Functional Requirements Documents, and Design Documents.\n• Review and edit documentation to ensure accuracy, clarity, consistency, quality, and compliance with customer standards and guidelines.\n• Develop and distribute communications related to software releases, process improvements, policy updates, and organizational changes.\n• Document and communicate technical processes to support knowledge management, organizational training, and successful technology adoption.\n• Participate in documentation reviews and provide recommendations to improve technical content, processes, and deliverables.\n• Develop technical documentation and training materials to support software development, code deployment, and end-user adoption.\n• Take on additional tasks as needed to support team objectives and ensure the success of the project.\nQualifications:\n• Bachelor's degree in English, Journalism, Computer Science, or a related field.\n• 5+ years of relevant technical writing experience.\n• Experience developing and maintaining technical documentation throughout the SDLC.\n• Strong understanding of documentation standards and best practices, including translating technical and functional requirements into clear documentation.\n• Proficiency with Microsoft Office applications, including Word, Excel, PowerPoint, and Project, as well as SharePoint.\n• Experience working with technical teams and end-users to gather requirements and develop processes, procedures, and documentation.\n• Familiarity with change management processes, including functional, regression, and performance testing.\n• Previous software development experience or a strong understanding of software development concepts.\nAdditional Qualifications:\n• Experience supporting the Department of Veterans Affairs (VA) or other federal government agencies.\n• Experience working in SAFe/Agile software development environments.\n• Experience working in multi-stakeholder and DevSecOps environments.\n• Technical writing experience within the healthcare industry.\n• Ability to obtain government clearance.\nBenefits:\n• Medical/Dental/Vision\n• PTO + Federal Holidaysâ¯â¯\n• Corporate Laptopâ¯\n• Training opportunitiesâ¯â¯\n• 401(k) with employer match\n• Remote work options\nNote: Selected candidates will be required to complete fingerprinting at a government facility and undergo a background check as part of the hiring process.\nMind Computing is an equal opportunity employer. Qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, disability, or protected veteran status.\nAt this time, we are unable to offer sponsorship.\nPlease mention the word **PEPPY** and tag RMTI4Ljg1LjEzMi42 when applying to show you read the job post completely (#RMTI4Ljg1LjEzMi42). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "fullText": "Mind Computing is seeking a full-time, 100% remote Technical Writer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will have a strong technical background and experience developing, maintaining, and delivering high-quality technical documentation. This individual will collaborate closely with development teams, technical stakeholders, and end-users to translate complex technical concepts into clear, accurate, and actionable documentation that supports software development, deployment, and organizational knowledge management.\nThe candidate must reside within the continental US.\nResponsibilities:\n• Develop, edit, and maintain complex technical documentation, including user manuals, technical specifications, policies, procedures, reports, presentations, and training materials.\n• Research technical concepts and collaborate with developers, subject matter experts, and end-users to gather information and document functional requirements, workflows, and processes.\n• Support all phases of the Software Development Life Cycle (SDLC), including the development of User Requirements Documents, Functional Requirements Documents, and Design Documents.\n• Review and edit documentation to ensure accuracy, clarity, consistency, quality, and compliance with customer standards and guidelines.\n• Develop and distribute communications related to software releases, process improvements, policy updates, and organizational changes.\n• Document and communicate technical processes to support knowledge management, organizational training, and successful technology adoption.\n• Participate in documentation reviews and provide recommendations to improve technical content, processes, and deliverables.\n• Develop technical documentation and training materials to support software development, code deployment, and end-user adoption.\n• Take on additional tasks as needed to support team objectives and ensure the success of the project.\nQualifications:\n• Bachelor's degree in English, Journalism, Computer Science, or a related field.\n• 5+ years of relevant technical writing experience.\n• Experience developing and maintaining technical documentation throughout the SDLC.\n• Strong understanding of documentation standards and best practices, including translating technical and functional requirements into clear documentation.\n• Proficiency with Microsoft Office applications, including Word, Excel, PowerPoint, and Project, as well as SharePoint.\n• Experience working with technical teams and end-users to gather requirements and develop processes, procedures, and documentation.\n• Familiarity with change management processes, including functional, regression, and performance testing.\n• Previous software development experience or a strong understanding of software development concepts.\nAdditional Qualifications:\n• Experience supporting the Department of Veterans Affairs (VA) or other federal government agencies.\n• Experience working in SAFe/Agile software development environments.\n• Experience working in multi-stakeholder and DevSecOps environments.\n• Technical writing experience within the healthcare industry.\n• Ability to obtain government clearance.\nBenefits:\n• Medical/Dental/Vision\n• PTO + Federal Holidaysâ¯â¯\n• Corporate Laptopâ¯\n• Training opportunitiesâ¯â¯\n• 401(k) with employer match\n• Remote work options\nNote: Selected candidates will be required to complete fingerprinting at a government facility and undergo a background check as part of the hiring process.\nMind Computing is an equal opportunity employer. Qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, disability, or protected veteran status.\nAt this time, we are unable to offer sponsorship.\nPlease mention the word **PEPPY** and tag RMjAuNzIuMjE1Ljcz when applying to show you read the job post completely (#RMjAuNzIuMjE1Ljcz). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "tags": [
     "writing",
     "policy",
@@ -511,8 +511,8 @@
     "research"
    ],
    "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-31T20:35:57.802Z",
+   "verifyNote": "posted 2 day(s) ago and still listed as active",
+   "checked": "2027-01-01T20:55:16.527Z",
    "repNote": "no posts calling “Mind Computing” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-06)",
    "firstSeen": "2026-12-31T20:36:36.751Z"
   },
@@ -537,7 +537,7 @@
    "deadline": null,
    "date": "2026-12-30T15:45:02+00:00",
    "blurb": "Mind Computing is seeking a fulltime, 100% remote UI/UX Designer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will apply Human-Centered Design (HCD) principles to develop and enhance user-centric…",
-   "fullText": "Mind Computing is seeking a fulltime, 100% remote UI/UX Designer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will apply Human-Centered Design (HCD) principles to develop and enhance user-centric applications that prioritize usability, accessibility, and high availability.\nThe candidate must reside within the continental US.\nResponsibilities:\n• Collaborate with Business Analysts, developers, and stakeholders to translate requirements into intuitive design solutions.\n• Design wireframes, mockups, and prototypes using tools such as Figma to communicate design intent.\n• Translate complex workflows into user-friendly, accessible interfaces.\n• Contribute to and maintain design systems, UI patterns, and documentation.\n• Conduct user research, usability testing, and analysis to inform design decisions.\n• Formulate research-driven questions to support indirect user discovery when direct access is limited.\n• Synthesize research insights into actionable design improvements.\n• Design applications in alignment with Section 508 accessibility standards and best practices.\n• Serve as a resource for accessibility guidance across teams, including developers and testers.\n• Support accessibility testing, audits, and remediation efforts.\n• Translate accessibility requirements and findings into clear, actionable guidance.\n• Work within Agile teams, incorporating iterative feedback from stakeholders and developers.\n• Additional tasks as needed to support project success.\nQualifications:\n• Bachelorâs degree in Graphic Design, Interaction Design, HCI, or related field.\n• Minimum of 5 years of proven experience as a UI/UX Designer with a strong portfolio showcasing user-centered and accessible design work.\n• Strong understanding of Human-Centered Design (HCD) principles.\n• Demonstrated experience designing accessible interfaces and supporting Section 508 compliance.\n• Ability to collaborate cross-functionally and translate user needs into effective design solutions.\n• Proficiency in design and prototyping tools such as Figma.\n• Experience working in Agile environments with iterative development cycles.\nAdditional Qualifications:\n• Familiarity with VA Digital Service guidelines and USWDS (U.S. Web Design System).\n• Experience supporting federal or government projects (VA, DHA, HHS, etc.).\n• Knowledge of design systems, design tokens, and scalable UI frameworks.\n• Experience with additional tools such as Axure, Miro, Mural, Jira, or Confluence.\n• Experience supporting accessibility audits, testing, or remediation efforts.\n• Ability to obtain a government security clearance.\nBenefits:\n• Medical/Dental/Vision\n• 401k with Employer Match\n• PTO + Federal Holidays\n• Corporate Laptop\n• Training Opportunities\n• Remote Opportunity\nNote: Selected candidates will be required to complete fingerprinting at a government facility and undergo a background check as part of the hiring process.\nMind Computing is an equal opportunity employer. Qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, disability, or protected veteran status.\nAt this time, we are unable to offer sponsorship.\nPlease mention the word **EXUBERANT** and tag RMTI4Ljg1LjEzMi42 when applying to show you read the job post completely (#RMTI4Ljg1LjEzMi42). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "fullText": "Mind Computing is seeking a fulltime, 100% remote UI/UX Designer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will apply Human-Centered Design (HCD) principles to develop and enhance user-centric applications that prioritize usability, accessibility, and high availability.\nThe candidate must reside within the continental US.\nResponsibilities:\n• Collaborate with Business Analysts, developers, and stakeholders to translate requirements into intuitive design solutions.\n• Design wireframes, mockups, and prototypes using tools such as Figma to communicate design intent.\n• Translate complex workflows into user-friendly, accessible interfaces.\n• Contribute to and maintain design systems, UI patterns, and documentation.\n• Conduct user research, usability testing, and analysis to inform design decisions.\n• Formulate research-driven questions to support indirect user discovery when direct access is limited.\n• Synthesize research insights into actionable design improvements.\n• Design applications in alignment with Section 508 accessibility standards and best practices.\n• Serve as a resource for accessibility guidance across teams, including developers and testers.\n• Support accessibility testing, audits, and remediation efforts.\n• Translate accessibility requirements and findings into clear, actionable guidance.\n• Work within Agile teams, incorporating iterative feedback from stakeholders and developers.\n• Additional tasks as needed to support project success.\nQualifications:\n• Bachelorâs degree in Graphic Design, Interaction Design, HCI, or related field.\n• Minimum of 5 years of proven experience as a UI/UX Designer with a strong portfolio showcasing user-centered and accessible design work.\n• Strong understanding of Human-Centered Design (HCD) principles.\n• Demonstrated experience designing accessible interfaces and supporting Section 508 compliance.\n• Ability to collaborate cross-functionally and translate user needs into effective design solutions.\n• Proficiency in design and prototyping tools such as Figma.\n• Experience working in Agile environments with iterative development cycles.\nAdditional Qualifications:\n• Familiarity with VA Digital Service guidelines and USWDS (U.S. Web Design System).\n• Experience supporting federal or government projects (VA, DHA, HHS, etc.).\n• Knowledge of design systems, design tokens, and scalable UI frameworks.\n• Experience with additional tools such as Axure, Miro, Mural, Jira, or Confluence.\n• Experience supporting accessibility audits, testing, or remediation efforts.\n• Ability to obtain a government security clearance.\nBenefits:\n• Medical/Dental/Vision\n• 401k with Employer Match\n• PTO + Federal Holidays\n• Corporate Laptop\n• Training Opportunities\n• Remote Opportunity\nNote: Selected candidates will be required to complete fingerprinting at a government facility and undergo a background check as part of the hiring process.\nMind Computing is an equal opportunity employer. Qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, disability, or protected veteran status.\nAt this time, we are unable to offer sponsorship.\nPlease mention the word **EXUBERANT** and tag RMjAuNzIuMjE1Ljcz when applying to show you read the job post completely (#RMjAuNzIuMjE1Ljcz). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "tags": [
     "ux",
     "figma",
@@ -549,8 +549,8 @@
     "research"
    ],
    "rep": "job",
-   "verifyNote": "posted 1 day(s) ago and still listed as active",
-   "checked": "2026-12-31T20:35:57.802Z",
+   "verifyNote": "posted 2 day(s) ago and still listed as active",
+   "checked": "2027-01-01T20:55:16.527Z",
    "repNote": "no posts calling “Mind Computing” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-06)",
    "firstSeen": "2026-12-31T20:36:36.751Z"
   },
@@ -580,7 +580,7 @@
    ],
    "rep": "call",
    "verifyNote": "application page is live and says it's open",
-   "checked": "2026-12-31T20:35:46.284Z",
+   "checked": "2027-01-01T20:55:01.002Z",
    "repNote": "no posts calling “proofpoint” a scam on Reddit (r/Scams, r/artbusiness) or Hacker News (checked 2026-12-19)",
    "firstSeen": "2026-12-19T18:13:04.557Z"
   },
@@ -609,7 +609,7 @@
    ],
    "rep": "job",
    "verifyNote": "listed as active and the posting page is live",
-   "checked": "2026-12-31T20:35:58.563Z",
+   "checked": "2027-01-01T20:55:17.554Z",
    "repNote": "no posts calling “Grasshopper Bank” a scam on Reddit (r/Scams, r/recruitinghell) or Hacker News (checked 2026-12-04)",
    "firstSeen": "2026-12-04T22:02:05.481Z"
   }
